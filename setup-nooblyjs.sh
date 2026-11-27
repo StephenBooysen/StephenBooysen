@@ -5,7 +5,7 @@ git clone git@github.com:StephenBooysen/nooblyjs-core.git
 git clone git@github.com:StephenBooysen/nooblyjs-accl.git
 git clone git@github.com:StephenBooysen/nooblyjs-apps.git
 
-cd /workspaces/codespaces-blank/StephenBooysen/nooblyjs-core
+cd /workspaces/codespaces-blank/nooblyjs-core
 npm install
 
 cd /workspaces/codespaces-blank/nooblyjs-accl
