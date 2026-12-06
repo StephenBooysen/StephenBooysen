@@ -1,0 +1,31 @@
+[
+  {
+    "id": "sample-wiki-export",
+    "name": "Sample wiki export",
+    "kind": "folder",
+    "description": "A small export of the Enterprise Knowledge Repository for the PRD-031 story. Sample data.",
+    "from": "/home/stephen/Code/kraalco-coza/src/apps/knowledge/src/wiki/knowledge/sample-export",
+    "state": "Imported",
+    "lastRunAt": "2026-12-05T13:06:20.676Z",
+    "by": "system",
+    "spaces": [
+      {
+        "name": "Acme Space",
+        "documents": 5,
+        "created": true
+      },
+      {
+        "name": "Enterprise Space",
+        "documents": 13,
+        "created": true
+      }
+    ],
+    "documents": 18,
+    "redaction": "on",
+    "redacted": {
+      "id": 1,
+      "email": 1,
+      "phone": 1
+    }
+  }
+]

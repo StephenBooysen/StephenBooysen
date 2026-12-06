@@ -1,0 +1,253 @@
+day: 2026-11-25
+version: 4
+source: '1796475965686:9874'
+builtAt: 2026-12-05T20:42:41.252Z
+facts:
+  - t: 1795568400000
+    k: work
+    item: SMP-PRODUCT-050
+    who: person
+  - t: 1795568400000
+    k: stage
+    item: SMP-PRODUCT-050
+    from: product
+    to: design
+  - t: 1795568400000
+    k: work
+    item: SMP-ENGINEER-048
+    who: person
+  - t: 1795568400000
+    k: stage
+    item: SMP-ENGINEER-048
+    from: engineer
+    to: build
+  - t: 1795568400000
+    k: work
+    item: SMP-BUILD-050
+    who: person
+  - t: 1795568400000
+    k: stage
+    item: SMP-BUILD-050
+    from: build
+    to: engineer
+    back: true
+  - t: 1795568530909
+    k: work
+    item: SMP-BUILD-051
+    who: agent
+  - t: 1795574814545
+    k: work
+    item: SMP-BUILD-051
+    who: agent
+  - t: 1795579200000
+    k: work
+    item: SMP-PR-03
+    who: person
+  - t: 1795579200000
+    k: merge
+    key: smp_run_012
+    item: SMP-PR-03
+    cost: 6.67
+  - t: 1795581098182
+    k: work
+    item: SMP-BUILD-051
+    who: agent
+  - t: 1795582800000
+    k: work
+    item: SMP-PR-03
+    who: person
+  - t: 1795582800000
+    k: edit
+    key: smp_run_013
+    item: SMP-PR-03
+  - t: 1795586256000
+    k: work
+    item: SMP-PRODUCT-052
+    who: agent
+  - t: 1795587381818
+    k: work
+    item: SMP-BUILD-051
+    who: agent
+  - t: 1795593665455
+    k: work
+    item: SMP-BUILD-051
+    who: agent
+  - t: 1795599949091
+    k: work
+    item: SMP-BUILD-051
+    who: agent
+  - t: 1795600080000
+    k: work
+    item: SMP-PRODUCT-052
+    who: person
+  - t: 1795600080000
+    k: stage
+    item: SMP-PRODUCT-052
+    from: product
+    to: discover
+    back: true
+  - t: 1795600800000
+    k: work
+    item: SMP-PR-03
+    who: person
+  - t: 1795600800000
+    k: merge
+    key: smp_run_013
+    item: SMP-PR-03
+    cost: 7.04
+  - t: 1795603620000
+    k: work
+    item: SMP-DESIGN-044
+    who: person
+  - t: 1795603620000
+    k: decide
+    item: SMP-DESIGN-044
+    key: apr_SMP-DESIGN-044
+    type: adr
+  - t: 1795603680000
+    k: work
+    item: SMP-DESIGN-044
+    who: person
+  - t: 1795603680000
+    k: stage
+    item: SMP-DESIGN-044
+    from: design
+    to: engineer
+  - t: 1795603680000
+    k: work
+    item: SMP-TEST-042
+    who: person
+  - t: 1795603680000
+    k: done
+    item: SMP-TEST-042
+  - t: 1795608000000
+    k: spend
+    system: teammates
+    cost: 78.95
+  - t: 1795608000000
+    k: spend
+    system: compute
+    cost: 49.56
+  - t: 1795608000000
+    k: spend
+    system: product
+    cost: 17.91
+    item: PRD-027
+  - t: 1795608000000
+    k: run
+    key: smp_spend_factory_5
+    cost: 13.82
+  - t: 1795608000000
+    k: spend
+    system: factory
+    cost: 13.82
+  - t: 1795608000000
+    k: spend
+    system: knowledge
+    cost: 4.17
+  - t: 1795608364711
+    k: stage
+    item: IDEA-018
+    from: discover
+    to: discover
+  - t: 1795608720000
+    k: created
+    item: SMP-BUILD-052
+    stage: build
+  - t: 1795608720000
+    k: work
+    item: SMP-BUILD-052
+    who: agent
+  - t: 1795612320000
+    k: created
+    item: SMP-TEST-043
+    stage: test
+  - t: 1795613904000
+    k: work
+    item: SMP-PRODUCT-052
+    who: agent
+  - t: 1795614218182
+    k: work
+    item: SMP-BUILD-052
+    who: agent
+  - t: 1795615920000
+    k: created
+    item: SMP-PRODUCT-053
+    stage: product
+  - t: 1795615920000
+    k: work
+    item: SMP-PRODUCT-053
+    who: agent
+  - t: 1795618800000
+    k: work
+    item: SMP-PRODUCT-051
+    who: person
+  - t: 1795618800000
+    k: stage
+    item: SMP-PRODUCT-051
+    from: product
+    to: design
+  - t: 1795618800000
+    k: work
+    item: SMP-ENGINEER-049
+    who: person
+  - t: 1795618800000
+    k: stage
+    item: SMP-ENGINEER-049
+    from: engineer
+    to: design
+    back: true
+  - t: 1795618800000
+    k: work
+    item: SMP-BUILD-051
+    who: person
+  - t: 1795618800000
+    k: stage
+    item: SMP-BUILD-051
+    from: build
+    to: test
+  - t: 1795619716364
+    k: work
+    item: SMP-BUILD-052
+    who: agent
+  - t: 1795625214545
+    k: work
+    item: SMP-BUILD-052
+    who: agent
+  - t: 1795630712727
+    k: work
+    item: SMP-BUILD-052
+    who: agent
+  - t: 1795634640000
+    k: work
+    item: SMP-PRODUCT-052
+    who: person
+  - t: 1795634640000
+    k: stage
+    item: SMP-PRODUCT-052
+    from: discover
+    to: product
+  - t: 1795636210909
+    k: work
+    item: SMP-BUILD-052
+    who: agent
+  - t: 1795636656000
+    k: work
+    item: SMP-PRODUCT-053
+    who: agent
+  - t: 1795636800000
+    k: work
+    item: SMP-PR-02
+    who: agent
+  - t: 1795636800000
+    k: open
+    key: smp_run_006
+    item: SMP-PR-02
+  - t: 1795641709091
+    k: work
+    item: SMP-BUILD-052
+    who: agent
+  - t: 1795647207273
+    k: work
+    item: SMP-BUILD-052
+    who: agent

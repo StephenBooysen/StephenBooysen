@@ -1,0 +1,15 @@
+---
+id: scn_wh28vvcw9x
+at: 2026-12-05T13:38:34.590Z
+repo: slots-api
+itemId: null
+environment: pr-486
+prId: null
+scanner: mock
+real: false
+passed: true
+results:
+  - kind: dast
+    status: passed
+    findings: []
+components: 0

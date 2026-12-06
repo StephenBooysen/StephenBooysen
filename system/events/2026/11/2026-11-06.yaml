@@ -1,0 +1,616 @@
+---
+id: evt_smp00207
+type: agent.action
+at: '2026-11-06T00:58:38.182Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-009
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00208
+type: approval.requested
+at: '2026-11-06T01:12:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-014
+  system: product
+  approvalId: apr_SMP-DESIGN-014
+  type: adr
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00209
+type: agent.action
+at: '2026-11-06T01:12:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-014
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00210
+type: agent.action
+at: '2026-11-06T02:00:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-ENGINEER-013
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00211
+type: agent.action
+at: '2026-11-06T03:11:38.182Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-022
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00212
+type: agent.action
+at: '2026-11-06T04:39:38.182Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-010
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00213
+type: item.created
+at: '2026-11-06T04:48:00.000Z'
+actor: system
+payload:
+  itemId: SMP-TEST-010
+  system: product
+  stage: test
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00214
+type: agent.action
+at: '2026-11-06T05:14:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-013
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00215
+type: agent.action
+at: '2026-11-06T06:48:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-ENGINEER-015
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00216
+type: item.created
+at: '2026-11-06T06:50:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-011
+  system: product
+  stage: build
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00217
+type: agent.action
+at: '2026-11-06T07:58:36.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-013
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00218
+type: agent.action
+at: '2026-11-06T08:07:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-012
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00219
+type: item.created
+at: '2026-11-06T08:44:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-024
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00220
+type: agent.action
+at: '2026-11-06T09:07:12.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-015
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00221
+type: agent.action
+at: '2026-11-06T09:14:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-011
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00222
+type: agent.action
+at: '2026-11-06T10:11:36.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-011
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00223
+type: item.created
+at: '2026-11-06T10:42:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-014
+  system: product
+  stage: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00224
+type: agent.action
+at: '2026-11-06T11:38:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-011
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00225
+type: agent.action
+at: '2026-11-06T12:24:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-ENGINEER-014
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00226
+type: agent.action
+at: '2026-11-06T13:36:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-TEST-010
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00227
+type: item.created
+at: '2026-11-06T13:58:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-015
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00228
+type: agent.action
+at: '2026-11-06T14:02:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-011
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00229
+type: item.created
+at: '2026-11-06T15:19:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-012
+  system: product
+  stage: build
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00230
+type: item.sent_back
+at: '2026-11-06T15:36:00.000Z'
+actor: sample-person
+payload:
+  itemId: SMP-PRODUCT-015
+  system: product
+  from: product
+  to: discover
+  reason: sample
+  actorKind: person
+  actorName: Sample person
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00231
+type: item.created
+at: '2026-11-06T15:56:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-016
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00232
+type: agent.action
+at: '2026-11-06T16:08:12.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-013
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00233
+type: agent.action
+at: '2026-11-06T16:26:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-011
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00234
+type: agent.action
+at: '2026-11-06T16:48:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-014
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00235
+type: item.created
+at: '2026-11-06T16:48:00.000Z'
+actor: system
+payload:
+  itemId: SMP-TEST-011
+  system: product
+  stage: test
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00236
+type: agent.action
+at: '2026-11-06T17:16:49.091Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-012
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00237
+type: agent.action
+at: '2026-11-06T17:25:12.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-014
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00238
+type: agent.action
+at: '2026-11-06T17:43:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-012
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00239
+type: agent.action
+at: '2026-11-06T18:14:54.545Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-022
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00240
+type: agent.action
+at: '2026-11-06T18:50:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-011
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00241
+type: item.created
+at: '2026-11-06T19:12:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-015
+  system: product
+  stage: build
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00242
+type: agent.action
+at: '2026-11-06T19:14:38.182Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-012
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00243
+type: item.created
+at: '2026-11-06T19:23:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-023
+  system: product
+  stage: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00244
+type: agent.action
+at: '2026-11-06T21:12:27.273Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-012
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00245
+type: agent.action
+at: '2026-11-06T21:14:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-011
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00246
+type: item.created
+at: '2026-11-06T21:25:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-013
+  system: product
+  stage: build
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00247
+type: agent.action
+at: '2026-11-06T21:49:05.455Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-015
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00248
+type: agent.action
+at: '2026-11-06T22:04:48.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-015
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00249
+type: item.created
+at: '2026-11-06T22:41:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-017
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00250
+type: agent.action
+at: '2026-11-06T23:09:43.636Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-013
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00251
+type: agent.action
+at: '2026-11-06T23:10:16.364Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-012
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00252
+type: agent.action
+at: '2026-11-06T23:12:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-TEST-011
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00253
+type: approval.requested
+at: '2026-11-06T23:34:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-015
+  system: product
+  approvalId: apr_SMP-DESIGN-015
+  type: adr
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00254
+type: agent.action
+at: '2026-11-06T23:34:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-015
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00255
+type: agent.action
+at: '2026-11-06T23:38:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-011
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00256
+type: item.created
+at: '2026-11-06T23:47:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-022
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true

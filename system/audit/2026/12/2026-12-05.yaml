@@ -1,0 +1,136 @@
+---
+id: aud_2xoe7m5zt1
+at: 2026-12-05T16:19:29.032Z
+actor: system
+action: approval.reminded
+target: apr_slotsapi482
+itemId: slots-api-482
+to:
+  - stevie
+---
+id: aud_812kjs2zq7
+at: 2026-12-05T16:22:06.596Z
+actor: admin
+action: person.created
+target: admin
+accessRole: Viewer
+source: sign-in
+---
+id: aud_9lo60pydkg
+at: 2026-12-05T16:22:22.839Z
+actor: admin
+action: profile.onboarded
+target: admin
+status: 200
+workRole: product-manager
+teams: []
+---
+id: aud_05t6zu4dd8
+at: 2026-12-05T16:22:23.923Z
+actor: notify
+target: stevie
+approvalId: apr_hg9d16sw56
+itemId: PRD-031
+channel: teams
+action: notify.approval_skipped
+reason: they have not installed the NooblyJS app in Teams
+---
+id: aud_ewpkkig267
+at: 2026-12-05T16:22:23.926Z
+actor: notify
+target: stevie
+approvalId: apr_hg9d16sw56
+itemId: PRD-031
+channel: email
+action: notify.approval_skipped
+reason: email is not set up (MS_GRAPH_* in NooblyJS's environment)
+---
+id: aud_kv9qs0ypxt
+at: 2026-12-05T16:22:23.958Z
+actor: notify
+target: stevie
+approvalId: apr_pnxuqf17rj
+itemId: PRD-031
+channel: teams
+action: notify.approval_skipped
+reason: they have not installed the NooblyJS app in Teams
+---
+id: aud_gnthmuwcm3
+at: 2026-12-05T16:22:23.961Z
+actor: notify
+target: stevie
+approvalId: apr_pnxuqf17rj
+itemId: PRD-031
+channel: email
+action: notify.approval_skipped
+reason: email is not set up (MS_GRAPH_* in NooblyJS's environment)
+---
+id: aud_xc1hkkjtbc
+at: 2026-12-05T19:23:01.696Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200
+---
+id: aud_64qcfzjgw7
+at: 2026-12-05T19:23:01.744Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200
+---
+id: aud_842y2tffgc
+at: 2026-12-05T20:19:01.187Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200
+---
+id: aud_1nafgxmljj
+at: 2026-12-05T20:19:01.287Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200
+---
+id: aud_yf1ycdjqef
+at: 2026-12-05T20:19:01.291Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200
+---
+id: aud_lu3g3qzkfk
+at: 2026-12-05T20:19:01.335Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200
+---
+id: aud_c95qnqil73
+at: 2026-12-05T20:19:01.344Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200
+---
+id: aud_628fxm4w8d
+at: 2026-12-05T20:19:01.376Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200
+---
+id: aud_4onnbawa1m
+at: 2026-12-05T20:19:01.382Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200
+---
+id: aud_zyxsh9522c
+at: 2026-12-05T20:19:01.461Z
+actor: admin
+action: POST /wiki/api/v1/documents/exists
+target: /wiki/api/v1/documents/exists
+status: 200

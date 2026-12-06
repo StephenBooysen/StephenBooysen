@@ -1,0 +1,37 @@
+day: 2026-12-03
+version: 4
+source: '1796475965809:1060'
+builtAt: 2026-12-05T20:42:41.219Z
+facts:
+  - t: 1796307064513
+    k: work
+    item: PRD-027
+    who: person
+  - t: 1796307064513
+    k: decide
+    item: PRD-027
+    key: apr_prd027spec
+    type: spec
+  - t: 1796307065513
+    k: work
+    item: PRD-027
+    who: person
+  - t: 1796307065513
+    k: stage
+    item: PRD-027
+    from: product
+    to: design
+  - t: 1796322964513
+    k: work
+    item: PRD-031
+    who: person
+  - t: 1796322964513
+    k: decide
+    item: PRD-031
+    key: apr_adr013
+    type: adr
+  - t: 1796307064711
+    k: stage
+    item: PRD-027
+    from: product
+    to: design

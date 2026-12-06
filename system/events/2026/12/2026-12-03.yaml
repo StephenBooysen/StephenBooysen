@@ -1,0 +1,53 @@
+---
+id: evt_seed01
+type: approval.decided
+at: 2026-12-03T14:11:04.513Z
+actor: stevie
+payload:
+  itemId: PRD-027
+  approvalId: apr_prd027spec
+  type: spec
+  system: product
+  decision: approve
+  outcome: approved
+  summary: approved PRD-027 · Live order tracking map
+  sampleData: true
+---
+id: evt_seed02
+type: item.stage_changed
+at: 2026-12-03T14:11:05.513Z
+actor: stevie
+payload:
+  itemId: PRD-027
+  system: product
+  from: product
+  to: design
+  summary: moved PRD-027 · Live order tracking map to Design
+  sampleData: true
+---
+id: evt_seed03
+type: approval.decided
+at: 2026-12-03T18:36:04.513Z
+actor: stevie
+payload:
+  itemId: PRD-031
+  approvalId: apr_adr013
+  type: adr
+  subject: ADR-013
+  system: product
+  decision: approve
+  outcome: approved
+  summary: accepted ADR-013 · Release expired holds through events, not polling
+  sampleData: true
+---
+id: evt_smp01556
+type: item.stage_changed
+at: '2026-12-03T14:11:04.711Z'
+actor: system
+payload:
+  itemId: PRD-027
+  system: product
+  from: product
+  to: design
+  sampleHistory: true
+  sampleData: true

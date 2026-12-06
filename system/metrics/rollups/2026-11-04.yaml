@@ -1,0 +1,120 @@
+day: 2026-11-04
+version: 4
+source: '1796475965202:4997'
+builtAt: 2026-12-05T20:42:41.243Z
+facts:
+  - t: 1793757300000
+    k: work
+    item: SMP-DESIGN-011
+    who: agent
+  - t: 1793757300000
+    k: ask
+    item: SMP-DESIGN-011
+    key: apr_SMP-DESIGN-011
+    type: adr
+  - t: 1793757300000
+    k: work
+    item: SMP-DESIGN-011
+    who: agent
+  - t: 1793760894545
+    k: work
+    item: SMP-BUILD-010
+    who: agent
+  - t: 1793761776000
+    k: work
+    item: SMP-PRODUCT-035
+    who: agent
+  - t: 1793763360000
+    k: created
+    item: SMP-TEST-019
+    stage: test
+  - t: 1793766900000
+    k: work
+    item: SMP-DESIGN-009
+    who: agent
+  - t: 1793772109091
+    k: work
+    item: SMP-BUILD-022
+    who: agent
+  - t: 1793774880000
+    k: work
+    item: SMP-ENGINEER-009
+    who: agent
+  - t: 1793782620000
+    k: work
+    item: SMP-DESIGN-010
+    who: agent
+  - t: 1793789280000
+    k: work
+    item: SMP-ENGINEER-010
+    who: agent
+  - t: 1793792405455
+    k: work
+    item: SMP-BUILD-009
+    who: agent
+  - t: 1793803800000
+    k: created
+    item: SMP-DESIGN-013
+    stage: design
+  - t: 1793803800000
+    k: work
+    item: SMP-DESIGN-013
+    who: agent
+  - t: 1793805665455
+    k: work
+    item: SMP-BUILD-010
+    who: agent
+  - t: 1793811840000
+    k: work
+    item: SMP-DESIGN-012
+    who: agent
+  - t: 1793811840000
+    k: ask
+    item: SMP-DESIGN-012
+    key: apr_SMP-DESIGN-012
+    type: adr
+  - t: 1793811840000
+    k: work
+    item: SMP-DESIGN-012
+    who: agent
+  - t: 1793812320000
+    k: created
+    item: SMP-ENGINEER-011
+    stage: engineer
+  - t: 1793812320000
+    k: work
+    item: SMP-ENGINEER-011
+    who: agent
+  - t: 1793826305455
+    k: work
+    item: SMP-BUILD-022
+    who: agent
+  - t: 1793826720000
+    k: created
+    item: SMP-ENGINEER-012
+    stage: engineer
+  - t: 1793826720000
+    k: work
+    item: SMP-ENGINEER-012
+    who: agent
+  - t: 1793834040000
+    k: work
+    item: SMP-DESIGN-020
+    who: agent
+  - t: 1793834040000
+    k: ask
+    item: SMP-DESIGN-020
+    key: apr_SMP-DESIGN-020
+    type: adr
+  - t: 1793834040000
+    k: work
+    item: SMP-DESIGN-020
+    who: agent
+  - t: 1793835480000
+    k: created
+    item: SMP-PRODUCT-011
+    stage: product
+  - t: 1793835480000
+    k: work
+    item: SMP-PRODUCT-011
+    who: agent

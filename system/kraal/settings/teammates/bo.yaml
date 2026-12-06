@@ -1,0 +1,20 @@
+id: bo
+name: Bo
+job_title: Coding teammate
+studio: build
+model:
+  default: sonnet
+  escalate_to: opus
+owner: priya-s
+avatar:
+  ground: mint
+  hair: crop
+skills:
+  - contract-first-apis
+  - tests-from-ac
+  - small-prs
+stage: active
+budget:
+  daily: 8
+  monthly: 160
+revision: 1

@@ -1,0 +1,49 @@
+gates:
+  product-package:
+    route:
+      from: product
+      to: design
+    target_hours: 24
+    checks:
+      - name: PRD complete with goals and non-goals
+        must_pass: true
+      - name: Every story has acceptance criteria
+        must_pass: true
+      - name: UX flows and prototype attached
+        must_pass: false
+      - name: 'Accessibility review: no open AA issues'
+        must_pass: true
+  design-package:
+    route:
+      from: design
+      to: build
+    target_hours: 24
+    checks:
+      - name: Every story has a technical design
+        must_pass: true
+      - name: Architecture decisions accepted
+        must_pass: true
+      - name: Threat model accepted
+        must_pass: true
+  build-package:
+    route:
+      from: build
+      to: ops
+    target_hours: 24
+    checks:
+      - name: Every required test passes
+        must_pass: true
+      - name: No Critical security finding open
+        must_pass: true
+  go-live:
+    route:
+      from: ops
+      to: production
+    target_hours: 8
+    approvals_needed: 2
+    checks:
+      - name: Rollback tested
+        must_pass: true
+      - name: No Critical security finding open
+        must_pass: true
+revision: 1

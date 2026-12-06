@@ -1,0 +1,11 @@
+workspace: acme
+token_ref: BITBUCKET_API_TOKEN
+write_token_ref: BITBUCKET_WRITE_API_TOKEN
+owns:
+  factory:
+    - acceptance_criteria
+    - approvals
+  bitbucket:
+    - pull_request_state
+    - build_status
+revision: 1

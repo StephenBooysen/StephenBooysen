@@ -1,0 +1,24 @@
+---
+id: evt_smp01553
+type: item.stage_changed
+at: '2026-12-01T12:06:04.711Z'
+actor: system
+payload:
+  itemId: PRD-030
+  system: product
+  from: discover
+  to: product
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp01554
+type: item.stage_changed
+at: '2026-12-01T17:06:04.711Z'
+actor: system
+payload:
+  itemId: PRD-028
+  system: product
+  from: product
+  to: design
+  sampleHistory: true
+  sampleData: true

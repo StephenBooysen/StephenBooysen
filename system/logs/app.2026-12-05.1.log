@@ -1,0 +1,202 @@
+2026-12-05T13:06:06.071Z - INFO - stephen-air - wrote the seed into /home/stephen/Code/kraalco-coza/data (93 files)
+2026-12-05T13:06:07.466Z - INFO - stephen-air - Sign-in method: local
+2026-12-05T13:06:11.554Z - INFO - stephen-air - created sign-in accounts for lerato-m@noobly.local, naledi-k@noobly.local, priya-s@noobly.local, stevie@noobly.local, thabo-n@noobly.local
+2026-12-05T13:06:11.589Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
+2026-12-05T13:06:14.421Z - INFO - stephen-air - mounted product at /product
+2026-12-05T13:06:14.572Z - INFO - stephen-air - mounted design at /design
+2026-12-05T13:06:15.685Z - INFO - stephen-air - mounted factory at /factory
+2026-12-05T13:06:15.861Z - INFO - stephen-air - mounted security at /security
+2026-12-05T13:06:15.968Z - INFO - stephen-air - mounted operations at /operations
+2026-12-05T13:06:18.883Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-05T13:06:20.778Z - INFO - stephen-air - mounted wiki at /wiki
+2026-12-05T13:06:21.170Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-05T13:06:21.172Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 13.70s
+2026-12-05T13:06:21.189Z - INFO - stephen-air - NooblyJS is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/kraalco-coza/data)
+2026-12-05T13:06:21.690Z - INFO - stephen-air - ==============================================================================
+2026-12-05T13:06:21.691Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-05T13:06:21.691Z - INFO - stephen-air - ==============================================================================
+2026-12-05T13:06:21.691Z - INFO - stephen-air -   modules loaded + logger ready                  4.75s
+2026-12-05T13:06:21.691Z - INFO - stephen-air -   core services + sign-in ready                  6.15s
+2026-12-05T13:06:21.691Z - INFO - stephen-air -   port bound                                    19.87s
+2026-12-05T13:06:21.691Z - INFO - stephen-air -   last startup task settled                     19.85s
+2026-12-05T13:06:21.691Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T13:06:21.692Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-05T13:06:21.692Z - INFO - stephen-air - + noobly:mount                            ready          6.15s      13.70s
+2026-12-05T13:06:21.692Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T13:06:21.692Z - INFO - stephen-air -   Slowest: noobly:mount 13.70s
+2026-12-05T13:06:21.692Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-05T13:06:21.692Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-05T13:06:21.692Z - INFO - stephen-air - ==============================================================================
+2026-12-05T13:38:27.865Z - INFO - stephen-air - Sign-in method: local
+2026-12-05T13:38:27.901Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
+2026-12-05T13:38:28.097Z - INFO - stephen-air - mounted product at /product
+2026-12-05T13:38:28.119Z - INFO - stephen-air - mounted design at /design
+2026-12-05T13:38:28.367Z - INFO - stephen-air - mounted factory at /factory
+2026-12-05T13:38:28.388Z - INFO - stephen-air - mounted security at /security
+2026-12-05T13:38:28.415Z - INFO - stephen-air - mounted operations at /operations
+2026-12-05T13:38:28.576Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-05T13:38:30.582Z - INFO - stephen-air - mounted wiki at /wiki
+2026-12-05T13:38:30.778Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-05T13:38:30.782Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 2.92s
+2026-12-05T13:38:30.799Z - INFO - stephen-air - NooblyJS is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/kraalco-coza/data)
+2026-12-05T13:38:31.299Z - INFO - stephen-air - ==============================================================================
+2026-12-05T13:38:31.300Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-05T13:38:31.300Z - INFO - stephen-air - ==============================================================================
+2026-12-05T13:38:31.300Z - INFO - stephen-air -   modules loaded + logger ready                  1.33s
+2026-12-05T13:38:31.300Z - INFO - stephen-air -   core services + sign-in ready                  1.55s
+2026-12-05T13:38:31.300Z - INFO - stephen-air -   port bound                                     4.48s
+2026-12-05T13:38:31.300Z - INFO - stephen-air -   last startup task settled                      4.46s
+2026-12-05T13:38:31.300Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T13:38:31.301Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-05T13:38:31.301Z - INFO - stephen-air - + noobly:mount                            ready          1.55s       2.92s
+2026-12-05T13:38:31.301Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T13:38:31.301Z - INFO - stephen-air -   Slowest: noobly:mount 2.92s
+2026-12-05T13:38:31.301Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-05T13:38:31.301Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-05T13:38:31.301Z - INFO - stephen-air - ==============================================================================
+2026-12-05T16:18:28.883Z - INFO - stephen-air - Sign-in method: local
+2026-12-05T16:18:28.937Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
+2026-12-05T16:18:29.232Z - INFO - stephen-air - mounted product at /product
+2026-12-05T16:18:29.262Z - INFO - stephen-air - mounted design at /design
+2026-12-05T16:18:30.034Z - INFO - stephen-air - mounted factory at /factory
+2026-12-05T16:18:30.078Z - INFO - stephen-air - mounted security at /security
+2026-12-05T16:18:30.130Z - INFO - stephen-air - mounted operations at /operations
+2026-12-05T16:18:30.567Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-05T16:18:32.615Z - INFO - stephen-air - mounted wiki at /wiki
+2026-12-05T16:18:32.828Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-05T16:18:32.830Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 3.95s
+2026-12-05T16:18:32.844Z - INFO - stephen-air - NooblyJS is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/kraalco-coza/data)
+2026-12-05T16:18:33.347Z - INFO - stephen-air - ==============================================================================
+2026-12-05T16:18:33.347Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-05T16:18:33.347Z - INFO - stephen-air - ==============================================================================
+2026-12-05T16:18:33.347Z - INFO - stephen-air -   modules loaded + logger ready                  2.23s
+2026-12-05T16:18:33.348Z - INFO - stephen-air -   core services + sign-in ready                  2.80s
+2026-12-05T16:18:33.348Z - INFO - stephen-air -   port bound                                     6.76s
+2026-12-05T16:18:33.348Z - INFO - stephen-air -   last startup task settled                      6.75s
+2026-12-05T16:18:33.348Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T16:18:33.348Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-05T16:18:33.348Z - INFO - stephen-air - + noobly:mount                            ready          2.80s       3.95s
+2026-12-05T16:18:33.348Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T16:18:33.348Z - INFO - stephen-air -   Slowest: noobly:mount 3.95s
+2026-12-05T16:18:33.351Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-05T16:18:33.351Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-05T16:18:33.351Z - INFO - stephen-air - ==============================================================================
+2026-12-05T16:22:06.600Z - INFO - stephen-air - created the NooblyJS record for admin@localhost (admin, Viewer) on first sign-in
+2026-12-05T19:22:18.975Z - INFO - stephen-air - Sign-in method: local
+2026-12-05T19:22:19.965Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
+2026-12-05T19:22:20.131Z - INFO - stephen-air - mounted product at /product
+2026-12-05T19:22:20.147Z - INFO - stephen-air - mounted design at /design
+2026-12-05T19:22:20.519Z - INFO - stephen-air - mounted factory at /factory
+2026-12-05T19:22:20.538Z - INFO - stephen-air - mounted security at /security
+2026-12-05T19:22:20.567Z - INFO - stephen-air - mounted operations at /operations
+2026-12-05T19:22:20.811Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-05T19:22:22.605Z - INFO - stephen-air - mounted wiki at /wiki
+2026-12-05T19:22:22.800Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-05T19:22:22.803Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 3.83s
+2026-12-05T19:22:22.827Z - INFO - stephen-air - NooblyJS is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/kraalco-coza/data)
+2026-12-05T19:22:23.329Z - INFO - stephen-air - ==============================================================================
+2026-12-05T19:22:23.329Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-05T19:22:23.329Z - INFO - stephen-air - ==============================================================================
+2026-12-05T19:22:23.329Z - INFO - stephen-air -   modules loaded + logger ready                  1.02s
+2026-12-05T19:22:23.329Z - INFO - stephen-air -   core services + sign-in ready                  1.21s
+2026-12-05T19:22:23.329Z - INFO - stephen-air -   port bound                                     5.06s
+2026-12-05T19:22:23.330Z - INFO - stephen-air -   last startup task settled                      5.04s
+2026-12-05T19:22:23.330Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T19:22:23.330Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-05T19:22:23.330Z - INFO - stephen-air - + noobly:mount                            ready          1.21s       3.83s
+2026-12-05T19:22:23.330Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T19:22:23.330Z - INFO - stephen-air -   Slowest: noobly:mount 3.83s
+2026-12-05T19:22:23.330Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-05T19:22:23.330Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-05T19:22:23.330Z - INFO - stephen-air - ==============================================================================
+2026-12-05T20:11:23.974Z - WARN - stephen-air - status() of home left out: took longer than 1 s
+2026-12-05T20:11:23.979Z - WARN - stephen-air - status() of product left out: took longer than 1 s
+2026-12-05T20:11:23.987Z - WARN - stephen-air - status() of design left out: took longer than 1 s
+2026-12-05T20:11:23.987Z - WARN - stephen-air - status() of factory left out: took longer than 1 s
+2026-12-05T20:11:23.988Z - WARN - stephen-air - status() of security left out: took longer than 1 s
+2026-12-05T20:11:24.001Z - WARN - stephen-air - status() of teammates left out: took longer than 1 s
+2026-12-05T20:11:24.001Z - WARN - stephen-air - status() of infrastructure left out: took longer than 1 s
+2026-12-05T20:11:24.002Z - WARN - stephen-air - status() of platform left out: took longer than 1 s
+2026-12-05T20:17:51.583Z - INFO - stephen-air - Sign-in method: local
+2026-12-05T20:17:51.813Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
+2026-12-05T20:17:51.985Z - INFO - stephen-air - mounted product at /product
+2026-12-05T20:17:52.010Z - INFO - stephen-air - mounted design at /design
+2026-12-05T20:17:52.387Z - INFO - stephen-air - mounted factory at /factory
+2026-12-05T20:17:52.429Z - INFO - stephen-air - mounted security at /security
+2026-12-05T20:17:52.496Z - INFO - stephen-air - mounted operations at /operations
+2026-12-05T20:17:52.781Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-05T20:17:54.595Z - INFO - stephen-air - mounted wiki at /wiki
+2026-12-05T20:17:55.010Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-05T20:17:55.023Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 3.44s
+2026-12-05T20:17:55.073Z - INFO - stephen-air - Kraal is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/kraalco-coza/data)
+2026-12-05T20:17:55.589Z - INFO - stephen-air - ==============================================================================
+2026-12-05T20:17:55.591Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-05T20:17:55.591Z - INFO - stephen-air - ==============================================================================
+2026-12-05T20:17:55.592Z - INFO - stephen-air -   modules loaded + logger ready                  1.09s
+2026-12-05T20:17:55.592Z - INFO - stephen-air -   core services + sign-in ready                  1.29s
+2026-12-05T20:17:55.592Z - INFO - stephen-air -   port bound                                     4.78s
+2026-12-05T20:17:55.592Z - INFO - stephen-air -   last startup task settled                      4.73s
+2026-12-05T20:17:55.595Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T20:17:55.595Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-05T20:17:55.595Z - INFO - stephen-air - + noobly:mount                            ready          1.29s       3.44s
+2026-12-05T20:17:55.596Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T20:17:55.596Z - INFO - stephen-air -   Slowest: noobly:mount 3.44s
+2026-12-05T20:17:55.596Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-05T20:17:55.596Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-05T20:17:55.596Z - INFO - stephen-air - ==============================================================================
+2026-12-05T20:28:41.380Z - INFO - stephen-air - Sign-in method: local
+2026-12-05T20:28:41.530Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
+2026-12-05T20:28:41.676Z - INFO - stephen-air - mounted product at /product
+2026-12-05T20:28:41.709Z - INFO - stephen-air - mounted design at /design
+2026-12-05T20:28:41.975Z - INFO - stephen-air - mounted factory at /factory
+2026-12-05T20:28:42.000Z - INFO - stephen-air - mounted security at /security
+2026-12-05T20:28:42.031Z - INFO - stephen-air - mounted operations at /operations
+2026-12-05T20:28:42.222Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-05T20:28:43.926Z - INFO - stephen-air - mounted wiki at /wiki
+2026-12-05T20:28:44.165Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-05T20:28:44.170Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 2.79s
+2026-12-05T20:28:44.195Z - INFO - stephen-air - Kraal is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/kraalco-coza/data)
+2026-12-05T20:28:44.695Z - INFO - stephen-air - ==============================================================================
+2026-12-05T20:28:44.695Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-05T20:28:44.695Z - INFO - stephen-air - ==============================================================================
+2026-12-05T20:28:44.696Z - INFO - stephen-air -   modules loaded + logger ready                  1.07s
+2026-12-05T20:28:44.696Z - INFO - stephen-air -   core services + sign-in ready                  1.28s
+2026-12-05T20:28:44.696Z - INFO - stephen-air -   port bound                                     4.10s
+2026-12-05T20:28:44.696Z - INFO - stephen-air -   last startup task settled                      4.07s
+2026-12-05T20:28:44.696Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T20:28:44.696Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-05T20:28:44.696Z - INFO - stephen-air - + noobly:mount                            ready          1.28s       2.79s
+2026-12-05T20:28:44.697Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T20:28:44.697Z - INFO - stephen-air -   Slowest: noobly:mount 2.79s
+2026-12-05T20:28:44.697Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-05T20:28:44.697Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-05T20:28:44.697Z - INFO - stephen-air - ==============================================================================
+2026-12-05T20:42:08.538Z - INFO - stephen-air - Sign-in method: local
+2026-12-05T20:42:08.692Z - WARN - stephen-air - kraal: KRAAL_TOKEN_SECRET is not set, so factory tokens last until this process stops (development only).
+2026-12-05T20:42:08.709Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
+2026-12-05T20:42:08.890Z - INFO - stephen-air - mounted product at /product
+2026-12-05T20:42:08.908Z - INFO - stephen-air - mounted design at /design
+2026-12-05T20:42:09.378Z - INFO - stephen-air - mounted factory at /factory
+2026-12-05T20:42:09.406Z - INFO - stephen-air - mounted security at /security
+2026-12-05T20:42:09.432Z - INFO - stephen-air - mounted operations at /operations
+2026-12-05T20:42:09.695Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-05T20:42:11.547Z - INFO - stephen-air - mounted wiki at /wiki
+2026-12-05T20:42:11.801Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-05T20:42:11.804Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 3.26s
+2026-12-05T20:42:11.826Z - INFO - stephen-air - Kraal is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/kraalco-coza/data)
+2026-12-05T20:42:12.326Z - INFO - stephen-air - ==============================================================================
+2026-12-05T20:42:12.326Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-05T20:42:12.326Z - INFO - stephen-air - ==============================================================================
+2026-12-05T20:42:12.327Z - INFO - stephen-air -   modules loaded + logger ready                  966ms
+2026-12-05T20:42:12.327Z - INFO - stephen-air -   core services + sign-in ready                  1.17s
+2026-12-05T20:42:12.327Z - INFO - stephen-air -   port bound                                     4.45s
+2026-12-05T20:42:12.327Z - INFO - stephen-air -   last startup task settled                      4.43s
+2026-12-05T20:42:12.327Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T20:42:12.327Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-05T20:42:12.327Z - INFO - stephen-air - + noobly:mount                            ready          1.17s       3.26s
+2026-12-05T20:42:12.328Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-05T20:42:12.328Z - INFO - stephen-air -   Slowest: noobly:mount 3.26s
+2026-12-05T20:42:12.328Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-05T20:42:12.328Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-05T20:42:12.328Z - INFO - stephen-air - ==============================================================================
+2026-12-06T01:23:55.675Z - WARN - stephen-air - status() of home left out: took longer than 1 s

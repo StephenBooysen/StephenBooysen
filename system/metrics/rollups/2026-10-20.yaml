@@ -1,0 +1,94 @@
+day: 2026-10-20
+version: 4
+source: '1796475964894:2868'
+builtAt: 2026-12-05T20:42:41.220Z
+facts:
+  - t: 1792471680000
+    k: created
+    item: SMP-ENGINEER-004
+    stage: engineer
+  - t: 1792471680000
+    k: work
+    item: SMP-ENGINEER-004
+    who: agent
+  - t: 1792471680000
+    k: created
+    item: SMP-TEST-003
+    stage: test
+  - t: 1792497540000
+    k: work
+    item: SMP-DESIGN-002
+    who: person
+  - t: 1792497540000
+    k: decide
+    item: SMP-DESIGN-002
+    key: apr_SMP-DESIGN-002
+    type: adr
+  - t: 1792497600000
+    k: work
+    item: SMP-PRODUCT-002
+    who: person
+  - t: 1792497600000
+    k: stage
+    item: SMP-PRODUCT-002
+    from: product
+    to: design
+  - t: 1792497600000
+    k: work
+    item: SMP-DESIGN-002
+    who: person
+  - t: 1792497600000
+    k: stage
+    item: SMP-DESIGN-002
+    from: design
+    to: engineer
+  - t: 1792497600000
+    k: work
+    item: SMP-ENGINEER-002
+    who: person
+  - t: 1792497600000
+    k: stage
+    item: SMP-ENGINEER-002
+    from: engineer
+    to: build
+  - t: 1792497600000
+    k: work
+    item: SMP-BUILD-002
+    who: person
+  - t: 1792497600000
+    k: stage
+    item: SMP-BUILD-002
+    from: build
+    to: test
+  - t: 1792497600000
+    k: work
+    item: SMP-TEST-002
+    who: person
+  - t: 1792497600000
+    k: done
+    item: SMP-TEST-002
+  - t: 1792497600000
+    k: work
+    item: SMP-PR-B2
+    who: person
+  - t: 1792497600000
+    k: merge
+    key: smp_run_039
+    item: SMP-PR-B2
+    cost: 6.4
+  - t: 1792506240000
+    k: created
+    item: SMP-BUILD-004
+    stage: build
+  - t: 1792506240000
+    k: work
+    item: SMP-BUILD-004
+    who: agent
+  - t: 1792512000000
+    k: work
+    item: SMP-PR-B3
+    who: agent
+  - t: 1792512000000
+    k: open
+    key: smp_run_040
+    item: SMP-PR-B3

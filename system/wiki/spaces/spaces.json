@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "Default Project Space",
+    "description": "Default space for projects and workflows",
+    "type": "project",
+    "visibility": "team",
+    "permissions": "read-write",
+    "allowedUsers": [],
+    "configuration": {
+      "filing": {
+        "provider": "local",
+        "baseDir": "/home/stephen/Code/kraalco-coza/data/wiki/spaces/1/files",
+        "maxFileSize": 10485760,
+        "allowedExtensions": [
+          "*"
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T13:06:19.233Z",
+    "createdBy": "system",
+    "updatedAt": "2026-12-05T13:06:19.233Z",
+    "updatedBy": "system",
+    "metadata": {
+      "archived": false
+    }
+  },
+  {
+    "id": 2,
+    "name": "Acme Space",
+    "description": "Digital products, engineering decisions, specs and runbooks",
+    "type": "project",
+    "visibility": "team",
+    "permissions": "read-write",
+    "allowedUsers": [],
+    "configuration": {
+      "filing": {
+        "provider": "local",
+        "baseDir": "/home/stephen/Code/kraalco-coza/data/wiki/spaces/acme-space/files",
+        "maxFileSize": 10485760,
+        "allowedExtensions": [
+          "*"
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T13:06:20.679Z",
+    "createdBy": "system",
+    "updatedAt": "2026-12-05T13:06:20.679Z",
+    "updatedBy": "system",
+    "metadata": {
+      "archived": false
+    }
+  },
+  {
+    "id": 3,
+    "name": "Enterprise Space",
+    "description": "Group architecture, the enterprise process model, standards, infrastructure",
+    "type": "project",
+    "visibility": "team",
+    "permissions": "read-write",
+    "allowedUsers": [],
+    "configuration": {
+      "filing": {
+        "provider": "local",
+        "baseDir": "/home/stephen/Code/kraalco-coza/data/wiki/spaces/enterprise-space/files",
+        "maxFileSize": 10485760,
+        "allowedExtensions": [
+          "*"
+        ]
+      }
+    },
+    "createdAt": "2026-12-05T13:06:20.722Z",
+    "createdBy": "system",
+    "updatedAt": "2026-12-05T13:06:20.722Z",
+    "updatedBy": "system",
+    "metadata": {
+      "archived": false
+    }
+  }
+]

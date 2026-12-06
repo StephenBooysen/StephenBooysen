@@ -1,0 +1,20 @@
+id: juno
+name: Juno
+job_title: UX Lead
+studio: product
+model:
+  default: sonnet
+  escalate_to: opus
+owner: naledi-k
+avatar:
+  ground: lilac
+  hair: bun
+skills:
+  - user-flows
+  - html-prototypes
+  - accessibility-review
+stage: active
+budget:
+  daily: 8
+  monthly: 160
+revision: 1

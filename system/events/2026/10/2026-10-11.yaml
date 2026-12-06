@@ -1,0 +1,26 @@
+---
+id: evt_smp00003
+type: item.created
+at: '2026-10-11T04:48:00.000Z'
+actor: sample-person
+payload:
+  itemId: SMP-PR-B3
+  system: product
+  stage: product
+  actorKind: person
+  actorName: Sample person
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00004
+type: item.created
+at: '2026-10-11T14:24:00.000Z'
+actor: sample-person
+payload:
+  itemId: SMP-PR-B4
+  system: product
+  stage: product
+  actorKind: person
+  actorName: Sample person
+  sampleHistory: true
+  sampleData: true

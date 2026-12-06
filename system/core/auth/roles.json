@@ -1,0 +1,14 @@
+{
+  "admin": [
+    "admin@localhost",
+    "stevie@noobly.local"
+  ],
+  "editor": [],
+  "user": [
+    "lerato-m@noobly.local",
+    "naledi-k@noobly.local",
+    "priya-s@noobly.local",
+    "thabo-n@noobly.local"
+  ],
+  "guest": []
+}

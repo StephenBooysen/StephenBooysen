@@ -1,0 +1,10 @@
+day: 2026-12-02
+version: 4
+source: '1796475965792:208'
+builtAt: 2026-12-05T20:42:41.267Z
+facts:
+  - t: 1796210164711
+    k: stage
+    item: PRD-031
+    from: discover
+    to: product

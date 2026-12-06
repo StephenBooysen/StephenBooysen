@@ -1,0 +1,112 @@
+---
+id: evt_smp00127
+type: item.created
+at: '2026-11-01T02:12:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-035
+  system: product
+  stage: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00128
+type: agent.action
+at: '2026-11-01T03:17:24.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-009
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00129
+type: item.created
+at: '2026-11-01T06:59:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-009
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00130
+type: agent.action
+at: '2026-11-01T08:24:48.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-010
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00131
+type: item.created
+at: '2026-11-01T09:03:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-009
+  system: product
+  stage: build
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00132
+type: item.created
+at: '2026-11-01T11:21:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-010
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00133
+type: item.created
+at: '2026-11-01T12:44:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-010
+  system: product
+  stage: build
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00134
+type: item.created
+at: '2026-11-01T14:24:00.000Z'
+actor: system
+payload:
+  itemId: SMP-TEST-009
+  system: product
+  stage: test
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00135
+type: agent.action
+at: '2026-11-01T21:29:10.909Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-009
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true

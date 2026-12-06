@@ -1,0 +1,32 @@
+month: 2026-12
+sampleData: true
+days:
+  2026-12-01:
+    systems:
+      teammates: 454
+      product: 103
+      factory: 91.5
+      knowledge: 24
+    routes: {}
+  2026-12-02:
+    systems:
+      teammates: 454
+      product: 103
+      factory: 91.5
+      knowledge: 24
+    routes: {}
+  2026-12-03:
+    systems:
+      teammates: 454
+      product: 103
+      factory: 91.5
+      knowledge: 24
+    routes: {}
+  2026-12-04:
+    systems:
+      teammates: 454
+      product: 103
+      factory: 91.5
+      knowledge: 24
+    routes: {}
+reached: {}

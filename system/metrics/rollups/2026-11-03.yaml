@@ -1,0 +1,65 @@
+day: 2026-11-03
+version: 4
+source: '1796475965180:2796'
+builtAt: 2026-12-05T20:42:41.143Z
+facts:
+  - t: 1793668320000
+    k: created
+    item: SMP-ENGINEER-010
+    stage: engineer
+  - t: 1793668320000
+    k: work
+    item: SMP-ENGINEER-010
+    who: agent
+  - t: 1793671352727
+    k: work
+    item: SMP-BUILD-010
+    who: agent
+  - t: 1793674116000
+    k: work
+    item: SMP-PRODUCT-009
+    who: agent
+  - t: 1793690832000
+    k: work
+    item: SMP-PRODUCT-010
+    who: agent
+  - t: 1793701440000
+    k: work
+    item: SMP-TEST-009
+    who: agent
+  - t: 1793702863636
+    k: work
+    item: SMP-BUILD-009
+    who: agent
+  - t: 1793708016000
+    k: work
+    item: SMP-PRODUCT-022
+    who: agent
+  - t: 1793708760000
+    k: created
+    item: SMP-DESIGN-020
+    stage: design
+  - t: 1793708760000
+    k: work
+    item: SMP-DESIGN-020
+    who: agent
+  - t: 1793716123636
+    k: work
+    item: SMP-BUILD-010
+    who: agent
+  - t: 1793717912727
+    k: work
+    item: SMP-BUILD-022
+    who: agent
+  - t: 1793727600000
+    k: created
+    item: SMP-DESIGN-012
+    stage: design
+  - t: 1793727600000
+    k: work
+    item: SMP-DESIGN-012
+    who: agent
+  - t: 1793747634545
+    k: work
+    item: SMP-BUILD-009
+    who: agent

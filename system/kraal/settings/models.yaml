@@ -1,0 +1,19 @@
+provider: '[PLACEHOLDER]'
+tiers:
+  haiku:
+    route: '[PLACEHOLDER]'
+    use: quick checks, routing, summaries
+  sonnet:
+    route: '[PLACEHOLDER]'
+    use: drafting, coding, reviews
+  opus:
+    route: '[PLACEHOLDER]'
+    use: architecture, security, escalations
+escalation:
+  from: sonnet
+  to: opus
+  when: a check fails twice or a teammate asks
+budgets:
+  factory_daily: 60
+  currency: USD
+revision: 1

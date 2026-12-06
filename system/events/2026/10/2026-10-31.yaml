@@ -1,0 +1,12 @@
+---
+id: evt_smp00126
+type: agent.action
+at: '2026-10-31T15:06:24.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-022
+  system: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true

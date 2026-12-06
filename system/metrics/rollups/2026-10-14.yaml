@@ -1,0 +1,29 @@
+day: 2026-10-14
+version: 4
+source: '1796475964809:732'
+builtAt: 2026-12-05T20:42:41.213Z
+facts:
+  - t: 1791987840000
+    k: created
+    item: SMP-PR-B7
+    stage: product
+  - t: 1791987840000
+    k: work
+    item: SMP-PR-B7
+    who: person
+  - t: 1791996480000
+    k: created
+    item: SMP-PR-B5
+    stage: product
+  - t: 1791996480000
+    k: work
+    item: SMP-PR-B5
+    who: person
+  - t: 1792013760000
+    k: created
+    item: SMP-PR-B6
+    stage: product
+  - t: 1792013760000
+    k: work
+    item: SMP-PR-B6
+    who: person

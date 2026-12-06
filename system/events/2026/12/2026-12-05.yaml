@@ -1,0 +1,8290 @@
+---
+id: evt_seed14
+type: approval.requested
+at: 2026-12-05T09:36:04.513Z
+actor: rhea-voss
+payload:
+  itemId: PRD-028
+  approvalId: apr_slotpickerdesign
+  type: design-handoff
+  system: product
+  summary: asked for the Design handoff of Slot picker screens · 6 work items across 4 repos
+  sampleData: true
+---
+id: evt_seed15
+type: approval.decided
+at: 2026-12-05T10:46:04.513Z
+actor: lerato-m
+payload:
+  itemId: PRD-031
+  approvalId: apr_prd031spec
+  type: spec
+  system: product
+  decision: approve
+  outcome: pending
+  summary: approved PRD-031 and left 2 comments
+  sampleData: true
+---
+id: evt_seed16
+type: knowledge.indexed
+at: 2026-12-05T11:06:04.513Z
+actor: otis-fern
+payload:
+  system: knowledge
+  costUsd: 0.31
+  summary: re-indexed 3 repositories into Knowledge
+  sampleData: true
+---
+id: evt_seed17
+type: approval.requested
+at: 2026-12-05T11:36:04.513Z
+actor: juno-park
+payload:
+  itemId: slots-api-482
+  approvalId: apr_slotsapi482
+  type: build-approval
+  system: factory
+  summary: 'asked for the Build approval of slots-api #482 · Slot hold & release endpoints'
+  sampleData: true
+---
+id: evt_seed18
+type: gate.retried
+at: 2026-12-05T12:14:04.513Z
+actor: system
+payload:
+  system: factory
+  actorName: Run 213
+  outcome: passed on retry
+  summary: failed the contract-test gate on slots-api and retried
+  sampleData: true
+---
+id: evt_seed19
+type: agent.action
+at: 2026-12-05T12:54:04.513Z
+actor: ada-quill
+payload:
+  system: product
+  costUsd: 0.84
+  summary: clustered 412 support tickets into 5 themes
+  sampleData: true
+---
+id: evt_uyfwce2t7r
+type: wiki.broadcast_sent
+at: 2026-12-05T13:06:20.879Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T13:06:20.876Z
+    durationMs: 1997
+    attempts: 1
+---
+id: evt_0hx9y10iia
+type: wiki.broadcast_sent
+at: 2026-12-05T13:06:50.130Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T13:06:50.129Z
+    durationMs: 1260
+    attempts: 1
+---
+id: evt_uebag22eyh
+type: wiki.broadcast_sent
+at: 2026-12-05T13:07:19.872Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T13:07:19.868Z
+    durationMs: 1002
+    attempts: 1
+---
+id: evt_33w5amssac
+type: environment.provisioning_started
+at: 2026-12-05T13:38:30.845Z
+actor: ines-tau
+payload:
+  system: infrastructure
+  runId: run_seedpr486
+  environment: pr-486
+  kind: preview
+  designId: INF-031
+  designVersion: 2
+  summary: started provisioning pr-486 from INF-031 v2
+---
+id: evt_ofsozv007b
+type: wiki.broadcast_sent
+at: 2026-12-05T13:38:31.071Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T13:38:31.068Z
+    durationMs: 2495
+    attempts: 1
+---
+id: evt_lumc5vn75g
+type: environment.provisioning_progressed
+at: 2026-12-05T13:38:32.069Z
+actor: ines-tau
+payload:
+  system: infrastructure
+  runId: run_seedpr486
+  environment: pr-486
+  kind: preview
+  designId: INF-031
+  designVersion: 2
+  progress: 80
+---
+id: evt_4d8c3eek55
+type: environment.provisioning_progressed
+at: 2026-12-05T13:38:33.287Z
+actor: ines-tau
+payload:
+  system: infrastructure
+  runId: run_seedpr486
+  environment: pr-486
+  kind: preview
+  designId: INF-031
+  designVersion: 2
+  progress: 90
+---
+id: evt_j29tnbiqhu
+type: environment.provisioning_progressed
+at: 2026-12-05T13:38:34.508Z
+actor: ines-tau
+payload:
+  system: infrastructure
+  runId: run_seedpr486
+  environment: pr-486
+  kind: preview
+  designId: INF-031
+  designVersion: 2
+  progress: 100
+---
+id: evt_vzghigmtg3
+type: environment.provisioned
+at: 2026-12-05T13:38:34.557Z
+actor: ines-tau
+payload:
+  system: infrastructure
+  runId: run_seedpr486
+  environment: pr-486
+  kind: preview
+  designId: INF-031
+  designVersion: 2
+  summary: provisioned pr-486 from INF-031 v2
+---
+id: evt_n3lnzwfrgd
+type: scan.finished
+at: 2026-12-05T13:38:34.595Z
+actor: null
+payload:
+  system: security
+  scanId: scn_wh28vvcw9x
+  itemId: null
+  repo: slots-api
+  environment: pr-486
+  prId: null
+  scanner: mock
+  passed: true
+  summary: 'scanned pr-486 (Dynamic scan) with the mock scanner: passed'
+---
+id: evt_xnm00yyyfr
+type: test_run.recorded
+at: 2026-12-05T13:38:34.619Z
+actor: null
+payload:
+  system: factory
+  section: quality
+  itemId: null
+  testRunId: TRN-pr-486-1
+  environment: pr-486
+  level: preview
+  status: passed
+  prId: null
+  summary: >-
+    recorded TRN-pr-486-1: Passed in pr-486 (mock runner): 0 of 0 e2e smoke · No accessibility
+    violations (axe, keyboard) · Dynamic scan: nothing found (mock scanner: not a real scan)
+---
+id: evt_fkoybgwy0b
+type: environment.tested
+at: 2026-12-05T13:38:34.637Z
+actor: null
+payload:
+  system: infrastructure
+  environment: pr-486
+  kind: preview
+  testRunId: TRN-pr-486-1
+  passed: true
+  itemId: null
+  pullRequestId: null
+  summary: 'pr-486''s suites ran: e2e smoke passed · accessibility passed · DAST passed'
+---
+id: evt_8f8cex0bna
+type: wiki.broadcast_sent
+at: 2026-12-05T13:38:58.902Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T13:38:58.901Z
+    durationMs: 342
+    attempts: 1
+---
+id: evt_42n0ing046
+type: wiki.broadcast_sent
+at: 2026-12-05T13:39:28.923Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T13:39:28.920Z
+    durationMs: 362
+    attempts: 1
+---
+id: evt_1e32qommfj
+type: wiki.broadcast_sent
+at: 2026-12-05T16:18:33.094Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:18:33.090Z
+    durationMs: 2528
+    attempts: 1
+---
+id: evt_x2xen7hu0u
+type: wiki.broadcast_sent
+at: 2026-12-05T16:19:00.961Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:19:00.958Z
+    durationMs: 412
+    attempts: 1
+---
+id: evt_ksucmpce5b
+type: approval.reminded
+at: 2026-12-05T16:19:29.036Z
+actor: system
+payload:
+  approvalId: apr_slotsapi482
+  itemId: slots-api-482
+  type: build-approval
+  to:
+    - stevie
+  actorName: Lifecycle
+  summary: 'reminded stevie that slots-api #482''s build approval is past its target (4 hours)'
+---
+id: evt_tlfj8npofc
+type: wiki.broadcast_sent
+at: 2026-12-05T16:19:30.957Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:19:30.956Z
+    durationMs: 409
+    attempts: 1
+---
+id: evt_zahbhnaz2t
+type: wiki.broadcast_sent
+at: 2026-12-05T16:20:01.312Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:20:01.311Z
+    durationMs: 763
+    attempts: 1
+---
+id: evt_5rlaelemik
+type: wiki.broadcast_sent
+at: 2026-12-05T16:20:30.968Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:20:30.966Z
+    durationMs: 417
+    attempts: 1
+---
+id: evt_evtqgh969f
+type: wiki.broadcast_sent
+at: 2026-12-05T16:21:01.284Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:21:01.279Z
+    durationMs: 734
+    attempts: 1
+---
+id: evt_6skbiw58fd
+type: wiki.broadcast_sent
+at: 2026-12-05T16:21:30.989Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:21:30.987Z
+    durationMs: 437
+    attempts: 1
+---
+id: evt_hh4xliukim
+type: wiki.broadcast_sent
+at: 2026-12-05T16:22:01.372Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:22:01.371Z
+    durationMs: 821
+    attempts: 1
+---
+id: evt_2qcgwjqz9n
+type: person.created
+at: 2026-12-05T16:22:06.598Z
+actor: admin
+payload:
+  personId: admin
+  email: admin@localhost
+  accessRole: Viewer
+  source: sign-in
+---
+id: evt_j3qhjke9d0
+type: profile.onboarded
+at: 2026-12-05T16:22:22.820Z
+actor: admin
+payload:
+  personId: admin
+  workRole: product-manager
+  teams: []
+  changedRole: false
+---
+id: evt_a3l7289r7h
+type: profile.first_week_progressed
+at: 2026-12-05T16:22:22.872Z
+actor: admin
+payload:
+  personId: admin
+  tasks:
+    - pick-role-and-teams
+  done: 1
+  total: 4
+---
+id: evt_ckl6nl6v9l
+type: approval.requested
+at: 2026-12-05T16:22:23.911Z
+actor: ines-tau
+payload:
+  approvalId: apr_hg9d16sw56
+  itemId: PRD-031
+  type: infra-design
+  system: infrastructure
+  reviewerIds:
+    - stevie
+  version: 2
+  ref:
+    app: infrastructure
+    designId: INF-031
+    version: 2
+    kind: test
+    kindLabel: Test
+  summary: asked for approval of INF-031 v2 for Test
+---
+id: evt_rf61xsb8fa
+type: approval.requested
+at: 2026-12-05T16:22:23.945Z
+actor: ines-tau
+payload:
+  approvalId: apr_pnxuqf17rj
+  itemId: PRD-031
+  type: infra-design
+  system: infrastructure
+  reviewerIds:
+    - stevie
+  version: 2
+  ref:
+    app: infrastructure
+    designId: INF-031
+    version: 2
+    kind: staging
+    kindLabel: Staging
+  summary: asked for approval of INF-031 v2 for Staging
+---
+id: evt_nun74p87j6
+type: wiki.broadcast_sent
+at: 2026-12-05T16:22:31.239Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:22:31.235Z
+    durationMs: 687
+    attempts: 1
+---
+id: evt_8cmqdp1z5b
+type: wiki.broadcast_sent
+at: 2026-12-05T16:23:01.434Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:23:01.432Z
+    durationMs: 881
+    attempts: 1
+---
+id: evt_n6k0cl044a
+type: wiki.broadcast_sent
+at: 2026-12-05T16:23:31.213Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:23:31.212Z
+    durationMs: 661
+    attempts: 1
+---
+id: evt_4w58jwjw4m
+type: wiki.broadcast_sent
+at: 2026-12-05T16:24:01.307Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:24:01.303Z
+    durationMs: 754
+    attempts: 1
+---
+id: evt_zf6zoqvvcf
+type: wiki.broadcast_sent
+at: 2026-12-05T16:24:31.251Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:24:31.250Z
+    durationMs: 699
+    attempts: 1
+---
+id: evt_42emj73r1l
+type: wiki.broadcast_sent
+at: 2026-12-05T16:25:01.312Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:25:01.310Z
+    durationMs: 759
+    attempts: 1
+---
+id: evt_62duq43gdx
+type: wiki.broadcast_sent
+at: 2026-12-05T16:25:31.309Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:25:31.308Z
+    durationMs: 757
+    attempts: 1
+---
+id: evt_hl10nsjcvt
+type: wiki.broadcast_sent
+at: 2026-12-05T16:26:01.315Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:26:01.314Z
+    durationMs: 763
+    attempts: 1
+---
+id: evt_1crjbli5wp
+type: wiki.broadcast_sent
+at: 2026-12-05T16:26:31.311Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:26:31.307Z
+    durationMs: 758
+    attempts: 1
+---
+id: evt_mu17c907i8
+type: wiki.broadcast_sent
+at: 2026-12-05T16:27:01.319Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:27:01.318Z
+    durationMs: 766
+    attempts: 1
+---
+id: evt_uocrbw5i5d
+type: wiki.broadcast_sent
+at: 2026-12-05T16:27:31.387Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:27:31.382Z
+    durationMs: 832
+    attempts: 1
+---
+id: evt_exj240cvpv
+type: wiki.broadcast_sent
+at: 2026-12-05T16:28:01.355Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:28:01.354Z
+    durationMs: 801
+    attempts: 1
+---
+id: evt_i3un8q13c5
+type: wiki.broadcast_sent
+at: 2026-12-05T16:28:31.374Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:28:31.373Z
+    durationMs: 820
+    attempts: 1
+---
+id: evt_hcgr2lfmal
+type: wiki.broadcast_sent
+at: 2026-12-05T16:29:01.374Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:29:01.373Z
+    durationMs: 819
+    attempts: 1
+---
+id: evt_p8o3tmlfne
+type: wiki.broadcast_sent
+at: 2026-12-05T16:29:31.399Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:29:31.398Z
+    durationMs: 844
+    attempts: 1
+---
+id: evt_0209zu4f1m
+type: wiki.broadcast_sent
+at: 2026-12-05T16:30:01.427Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:30:01.423Z
+    durationMs: 869
+    attempts: 1
+---
+id: evt_nz9pmpt7tj
+type: wiki.broadcast_sent
+at: 2026-12-05T16:30:31.447Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:30:31.443Z
+    durationMs: 888
+    attempts: 1
+---
+id: evt_ec42gbz5dl
+type: wiki.broadcast_sent
+at: 2026-12-05T16:31:01.571Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:31:01.570Z
+    durationMs: 1013
+    attempts: 1
+---
+id: evt_vc3i9axpg0
+type: wiki.broadcast_sent
+at: 2026-12-05T16:31:31.590Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:31:31.587Z
+    durationMs: 1032
+    attempts: 1
+---
+id: evt_jyvd959er8
+type: wiki.broadcast_sent
+at: 2026-12-05T16:32:01.502Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:32:01.501Z
+    durationMs: 943
+    attempts: 1
+---
+id: evt_82amie8zvd
+type: wiki.broadcast_sent
+at: 2026-12-05T16:32:31.495Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:32:31.493Z
+    durationMs: 937
+    attempts: 1
+---
+id: evt_qu66mnf7dr
+type: wiki.broadcast_sent
+at: 2026-12-05T16:33:01.528Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:33:01.526Z
+    durationMs: 968
+    attempts: 1
+---
+id: evt_jb9rjdwgqp
+type: wiki.broadcast_sent
+at: 2026-12-05T16:33:31.548Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:33:31.545Z
+    durationMs: 988
+    attempts: 1
+---
+id: evt_79hvukvam6
+type: wiki.broadcast_sent
+at: 2026-12-05T16:34:01.558Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:34:01.555Z
+    durationMs: 997
+    attempts: 1
+---
+id: evt_9yral14c62
+type: wiki.broadcast_sent
+at: 2026-12-05T16:34:31.561Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:34:31.560Z
+    durationMs: 1000
+    attempts: 1
+---
+id: evt_4yxt23ml5s
+type: wiki.broadcast_sent
+at: 2026-12-05T16:35:01.641Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:35:01.641Z
+    durationMs: 1079
+    attempts: 1
+---
+id: evt_ge2ja439ll
+type: wiki.broadcast_sent
+at: 2026-12-05T16:35:31.656Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:35:31.655Z
+    durationMs: 1094
+    attempts: 1
+---
+id: evt_2e7g5dh1hj
+type: wiki.broadcast_sent
+at: 2026-12-05T16:36:01.661Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:36:01.659Z
+    durationMs: 1099
+    attempts: 1
+---
+id: evt_y33xnmlamz
+type: wiki.broadcast_sent
+at: 2026-12-05T16:36:31.691Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:36:31.689Z
+    durationMs: 1128
+    attempts: 1
+---
+id: evt_sz8cfzb408
+type: wiki.broadcast_sent
+at: 2026-12-05T16:37:01.674Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:37:01.671Z
+    durationMs: 1111
+    attempts: 1
+---
+id: evt_6gldmqvfak
+type: wiki.broadcast_sent
+at: 2026-12-05T16:37:31.683Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:37:31.680Z
+    durationMs: 1119
+    attempts: 1
+---
+id: evt_1wfv9cyt0u
+type: wiki.broadcast_sent
+at: 2026-12-05T16:38:01.706Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:38:01.705Z
+    durationMs: 1140
+    attempts: 1
+---
+id: evt_eh8jwk006c
+type: wiki.broadcast_sent
+at: 2026-12-05T16:38:31.696Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:38:31.694Z
+    durationMs: 1129
+    attempts: 1
+---
+id: evt_i1bcxd659a
+type: wiki.broadcast_sent
+at: 2026-12-05T16:39:01.729Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:39:01.725Z
+    durationMs: 1161
+    attempts: 1
+---
+id: evt_0f4bik9ig1
+type: wiki.broadcast_sent
+at: 2026-12-05T16:39:31.731Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:39:31.730Z
+    durationMs: 1162
+    attempts: 1
+---
+id: evt_a3gc10074l
+type: wiki.broadcast_sent
+at: 2026-12-05T16:40:01.747Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:40:01.743Z
+    durationMs: 1178
+    attempts: 1
+---
+id: evt_6abrdn7y4l
+type: wiki.broadcast_sent
+at: 2026-12-05T16:40:31.773Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:40:31.770Z
+    durationMs: 1204
+    attempts: 1
+---
+id: evt_7lb3kv5q7k
+type: wiki.broadcast_sent
+at: 2026-12-05T16:41:01.783Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:41:01.782Z
+    durationMs: 1213
+    attempts: 1
+---
+id: evt_l0ze97kvox
+type: wiki.broadcast_sent
+at: 2026-12-05T16:41:31.801Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:41:31.800Z
+    durationMs: 1231
+    attempts: 1
+---
+id: evt_opdtdmd8u4
+type: wiki.broadcast_sent
+at: 2026-12-05T16:42:01.813Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:42:01.810Z
+    durationMs: 1242
+    attempts: 1
+---
+id: evt_vmd2p3wqoa
+type: wiki.broadcast_sent
+at: 2026-12-05T16:42:31.826Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:42:31.822Z
+    durationMs: 1255
+    attempts: 1
+---
+id: evt_uvt8s5bdai
+type: wiki.broadcast_sent
+at: 2026-12-05T16:43:01.828Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:43:01.826Z
+    durationMs: 1256
+    attempts: 1
+---
+id: evt_2xx7d5t12x
+type: wiki.broadcast_sent
+at: 2026-12-05T16:43:31.857Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:43:31.856Z
+    durationMs: 1284
+    attempts: 1
+---
+id: evt_itgazlk1bi
+type: wiki.broadcast_sent
+at: 2026-12-05T16:44:01.870Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:44:01.868Z
+    durationMs: 1296
+    attempts: 1
+---
+id: evt_2i3a7s8wt1
+type: wiki.broadcast_sent
+at: 2026-12-05T16:44:31.885Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:44:31.884Z
+    durationMs: 1311
+    attempts: 1
+---
+id: evt_1s4b74meqh
+type: wiki.broadcast_sent
+at: 2026-12-05T16:45:00.898Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:45:00.894Z
+    durationMs: 323
+    attempts: 1
+---
+id: evt_uus9smzigf
+type: wiki.broadcast_sent
+at: 2026-12-05T16:45:30.920Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:45:30.918Z
+    durationMs: 345
+    attempts: 1
+---
+id: evt_s6wi5aomov
+type: wiki.broadcast_sent
+at: 2026-12-05T16:46:00.920Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:46:00.918Z
+    durationMs: 344
+    attempts: 1
+---
+id: evt_8zygdhadai
+type: wiki.broadcast_sent
+at: 2026-12-05T16:46:30.915Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:46:30.913Z
+    durationMs: 338
+    attempts: 1
+---
+id: evt_tcdx6rse6z
+type: wiki.broadcast_sent
+at: 2026-12-05T16:47:00.938Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:47:00.936Z
+    durationMs: 362
+    attempts: 1
+---
+id: evt_m8s1dg2r0m
+type: wiki.broadcast_sent
+at: 2026-12-05T16:47:30.951Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:47:30.950Z
+    durationMs: 373
+    attempts: 1
+---
+id: evt_xdpgr1lnon
+type: wiki.broadcast_sent
+at: 2026-12-05T16:48:00.963Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:48:00.960Z
+    durationMs: 385
+    attempts: 1
+---
+id: evt_80lpsjl7j9
+type: wiki.broadcast_sent
+at: 2026-12-05T16:48:30.982Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:48:30.982Z
+    durationMs: 404
+    attempts: 1
+---
+id: evt_0v4gpbzlp4
+type: wiki.broadcast_sent
+at: 2026-12-05T16:49:01.010Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:49:01.009Z
+    durationMs: 431
+    attempts: 1
+---
+id: evt_5jo4iv01om
+type: wiki.broadcast_sent
+at: 2026-12-05T16:49:31.034Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:49:31.031Z
+    durationMs: 455
+    attempts: 1
+---
+id: evt_hmnpn4byax
+type: wiki.broadcast_sent
+at: 2026-12-05T16:50:01.060Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:50:01.057Z
+    durationMs: 480
+    attempts: 1
+---
+id: evt_akj7dimp08
+type: wiki.broadcast_sent
+at: 2026-12-05T16:50:31.065Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:50:31.064Z
+    durationMs: 485
+    attempts: 1
+---
+id: evt_lxfdv5dqu0
+type: wiki.broadcast_sent
+at: 2026-12-05T16:51:01.087Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:51:01.084Z
+    durationMs: 508
+    attempts: 1
+---
+id: evt_mz7k2eem9y
+type: wiki.broadcast_sent
+at: 2026-12-05T16:51:31.097Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:51:31.096Z
+    durationMs: 516
+    attempts: 1
+---
+id: evt_75tihft7i8
+type: wiki.broadcast_sent
+at: 2026-12-05T16:52:01.118Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:52:01.118Z
+    durationMs: 536
+    attempts: 1
+---
+id: evt_xn89ro3ef6
+type: wiki.broadcast_sent
+at: 2026-12-05T16:52:31.123Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:52:31.120Z
+    durationMs: 540
+    attempts: 1
+---
+id: evt_ijazq9kftn
+type: wiki.broadcast_sent
+at: 2026-12-05T16:53:01.167Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:53:01.162Z
+    durationMs: 584
+    attempts: 1
+---
+id: evt_8t10hgvff7
+type: wiki.broadcast_sent
+at: 2026-12-05T16:53:31.168Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:53:31.166Z
+    durationMs: 585
+    attempts: 1
+---
+id: evt_j3ebtc8onk
+type: wiki.broadcast_sent
+at: 2026-12-05T16:54:01.243Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:54:01.239Z
+    durationMs: 659
+    attempts: 1
+---
+id: evt_7k6555e18a
+type: wiki.broadcast_sent
+at: 2026-12-05T16:54:31.262Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:54:31.258Z
+    durationMs: 678
+    attempts: 1
+---
+id: evt_vbvpwkljnx
+type: wiki.broadcast_sent
+at: 2026-12-05T16:55:01.255Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:55:01.251Z
+    durationMs: 671
+    attempts: 1
+---
+id: evt_r3z3ff5c29
+type: wiki.broadcast_sent
+at: 2026-12-05T16:55:31.585Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:55:31.582Z
+    durationMs: 1000
+    attempts: 1
+---
+id: evt_vtnre5fyee
+type: wiki.broadcast_sent
+at: 2026-12-05T16:56:01.306Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:56:01.305Z
+    durationMs: 721
+    attempts: 1
+---
+id: evt_z4qlgfief5
+type: wiki.broadcast_sent
+at: 2026-12-05T16:56:31.263Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:56:31.260Z
+    durationMs: 676
+    attempts: 1
+---
+id: evt_sjmrdi5y6m
+type: wiki.broadcast_sent
+at: 2026-12-05T16:57:01.273Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:57:01.272Z
+    durationMs: 688
+    attempts: 1
+---
+id: evt_ti1x4hgt7w
+type: wiki.broadcast_sent
+at: 2026-12-05T16:57:31.404Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:57:31.402Z
+    durationMs: 818
+    attempts: 1
+---
+id: evt_3jwm8hshb6
+type: wiki.broadcast_sent
+at: 2026-12-05T16:58:01.421Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:58:01.420Z
+    durationMs: 834
+    attempts: 1
+---
+id: evt_apjfe93grl
+type: wiki.broadcast_sent
+at: 2026-12-05T16:58:31.336Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:58:31.335Z
+    durationMs: 749
+    attempts: 1
+---
+id: evt_u0xcrvocqb
+type: wiki.broadcast_sent
+at: 2026-12-05T16:59:01.497Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:59:01.495Z
+    durationMs: 910
+    attempts: 1
+---
+id: evt_4gik1h7kir
+type: wiki.broadcast_sent
+at: 2026-12-05T16:59:31.382Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T16:59:31.380Z
+    durationMs: 795
+    attempts: 1
+---
+id: evt_52us9tjdsg
+type: wiki.broadcast_sent
+at: 2026-12-05T17:00:01.417Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:00:01.416Z
+    durationMs: 829
+    attempts: 1
+---
+id: evt_nmzce7rxlw
+type: wiki.broadcast_sent
+at: 2026-12-05T17:00:31.433Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:00:31.429Z
+    durationMs: 845
+    attempts: 1
+---
+id: evt_werwf8zlh8
+type: wiki.broadcast_sent
+at: 2026-12-05T17:01:01.441Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:01:01.439Z
+    durationMs: 852
+    attempts: 1
+---
+id: evt_ogjxy95wfj
+type: wiki.broadcast_sent
+at: 2026-12-05T17:01:31.415Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:01:31.414Z
+    durationMs: 826
+    attempts: 1
+---
+id: evt_sc4smnfr5e
+type: wiki.broadcast_sent
+at: 2026-12-05T17:02:01.436Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:02:01.436Z
+    durationMs: 847
+    attempts: 1
+---
+id: evt_13q9ieyq4l
+type: wiki.broadcast_sent
+at: 2026-12-05T17:02:31.495Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:02:31.494Z
+    durationMs: 905
+    attempts: 1
+---
+id: evt_9fuunjiwap
+type: wiki.broadcast_sent
+at: 2026-12-05T17:03:01.473Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:03:01.472Z
+    durationMs: 883
+    attempts: 1
+---
+id: evt_b3pbx5iefq
+type: wiki.broadcast_sent
+at: 2026-12-05T17:03:31.490Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:03:31.489Z
+    durationMs: 900
+    attempts: 1
+---
+id: evt_6am3tjsx49
+type: wiki.broadcast_sent
+at: 2026-12-05T17:04:01.502Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:04:01.501Z
+    durationMs: 912
+    attempts: 1
+---
+id: evt_bo4v0csmwn
+type: wiki.broadcast_sent
+at: 2026-12-05T17:04:31.524Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:04:31.522Z
+    durationMs: 933
+    attempts: 1
+---
+id: evt_sudowigdcc
+type: wiki.broadcast_sent
+at: 2026-12-05T17:05:01.539Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:05:01.536Z
+    durationMs: 948
+    attempts: 1
+---
+id: evt_bdz8d9bwiu
+type: wiki.broadcast_sent
+at: 2026-12-05T17:05:31.570Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:05:31.566Z
+    durationMs: 978
+    attempts: 1
+---
+id: evt_x6sz6i6a50
+type: wiki.broadcast_sent
+at: 2026-12-05T17:06:01.581Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:06:01.580Z
+    durationMs: 989
+    attempts: 1
+---
+id: evt_7t5u9vhrgw
+type: wiki.broadcast_sent
+at: 2026-12-05T17:06:31.637Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:06:31.633Z
+    durationMs: 1038
+    attempts: 1
+---
+id: evt_4o878gjb0c
+type: wiki.broadcast_sent
+at: 2026-12-05T17:07:01.683Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:07:01.679Z
+    durationMs: 1091
+    attempts: 1
+---
+id: evt_mranc7sj80
+type: wiki.broadcast_sent
+at: 2026-12-05T17:07:31.649Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:07:31.647Z
+    durationMs: 1056
+    attempts: 1
+---
+id: evt_s98ud0znhs
+type: wiki.broadcast_sent
+at: 2026-12-05T17:08:01.676Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:08:01.674Z
+    durationMs: 1083
+    attempts: 1
+---
+id: evt_4n8grqcvq4
+type: wiki.broadcast_sent
+at: 2026-12-05T17:08:31.705Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:08:31.701Z
+    durationMs: 1111
+    attempts: 1
+---
+id: evt_6yw4dhmu4r
+type: wiki.broadcast_sent
+at: 2026-12-05T17:09:01.722Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:09:01.718Z
+    durationMs: 1126
+    attempts: 1
+---
+id: evt_dp9w7x8ywu
+type: wiki.broadcast_sent
+at: 2026-12-05T17:09:31.710Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:09:31.709Z
+    durationMs: 1113
+    attempts: 1
+---
+id: evt_pwgfk1vt1f
+type: wiki.broadcast_sent
+at: 2026-12-05T17:10:01.745Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:10:01.743Z
+    durationMs: 1147
+    attempts: 1
+---
+id: evt_5efwcn0386
+type: wiki.broadcast_sent
+at: 2026-12-05T17:10:31.762Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:10:31.761Z
+    durationMs: 1166
+    attempts: 1
+---
+id: evt_tiktp4mqlp
+type: wiki.broadcast_sent
+at: 2026-12-05T17:11:01.800Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:11:01.796Z
+    durationMs: 1203
+    attempts: 1
+---
+id: evt_btgbjncfll
+type: wiki.broadcast_sent
+at: 2026-12-05T17:11:31.787Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:11:31.785Z
+    durationMs: 1189
+    attempts: 1
+---
+id: evt_xgxxj1r4rh
+type: wiki.broadcast_sent
+at: 2026-12-05T17:12:01.822Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:12:01.821Z
+    durationMs: 1225
+    attempts: 1
+---
+id: evt_zbm5b8f9bi
+type: wiki.broadcast_sent
+at: 2026-12-05T17:12:31.843Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:12:31.842Z
+    durationMs: 1246
+    attempts: 1
+---
+id: evt_9tdq3uj6e1
+type: wiki.broadcast_sent
+at: 2026-12-05T17:13:01.861Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:13:01.860Z
+    durationMs: 1263
+    attempts: 1
+---
+id: evt_wxgctvh5ve
+type: wiki.broadcast_sent
+at: 2026-12-05T17:13:31.849Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:13:31.845Z
+    durationMs: 1252
+    attempts: 1
+---
+id: evt_gltlum5u56
+type: wiki.broadcast_sent
+at: 2026-12-05T17:14:01.859Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:14:01.858Z
+    durationMs: 1261
+    attempts: 1
+---
+id: evt_sirxu5j742
+type: wiki.broadcast_sent
+at: 2026-12-05T17:14:31.916Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:14:31.915Z
+    durationMs: 1317
+    attempts: 1
+---
+id: evt_k0w0d6v8s6
+type: wiki.broadcast_sent
+at: 2026-12-05T17:15:01.891Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:15:01.890Z
+    durationMs: 1291
+    attempts: 1
+---
+id: evt_y9rdk7dv7l
+type: wiki.broadcast_sent
+at: 2026-12-05T17:15:31.906Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:15:31.905Z
+    durationMs: 1306
+    attempts: 1
+---
+id: evt_7xx6kfv9jf
+type: wiki.broadcast_sent
+at: 2026-12-05T17:16:00.909Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:16:00.905Z
+    durationMs: 309
+    attempts: 1
+---
+id: evt_9mkbchyndk
+type: wiki.broadcast_sent
+at: 2026-12-05T17:16:30.915Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:16:30.912Z
+    durationMs: 316
+    attempts: 1
+---
+id: evt_gnsojgylbk
+type: wiki.broadcast_sent
+at: 2026-12-05T17:17:00.961Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:17:00.958Z
+    durationMs: 362
+    attempts: 1
+---
+id: evt_0h66wzya8r
+type: wiki.broadcast_sent
+at: 2026-12-05T17:17:30.954Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:17:30.950Z
+    durationMs: 353
+    attempts: 1
+---
+id: evt_0i5dc0hkso
+type: wiki.broadcast_sent
+at: 2026-12-05T17:18:00.980Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:18:00.976Z
+    durationMs: 380
+    attempts: 1
+---
+id: evt_k1ox0jhldg
+type: wiki.broadcast_sent
+at: 2026-12-05T17:18:31.001Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:18:31.001Z
+    durationMs: 402
+    attempts: 1
+---
+id: evt_1sio9z755g
+type: wiki.broadcast_sent
+at: 2026-12-05T17:19:01.016Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:19:01.014Z
+    durationMs: 416
+    attempts: 1
+---
+id: evt_rof9rglzjp
+type: wiki.broadcast_sent
+at: 2026-12-05T17:19:31.059Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:19:31.057Z
+    durationMs: 458
+    attempts: 1
+---
+id: evt_234tp3s3we
+type: wiki.broadcast_sent
+at: 2026-12-05T17:20:01.040Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:20:01.039Z
+    durationMs: 440
+    attempts: 1
+---
+id: evt_rdc0x4jgtr
+type: wiki.broadcast_sent
+at: 2026-12-05T17:20:31.039Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:20:31.036Z
+    durationMs: 437
+    attempts: 1
+---
+id: evt_rny4c72phn
+type: wiki.broadcast_sent
+at: 2026-12-05T17:21:01.065Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:21:01.064Z
+    durationMs: 464
+    attempts: 1
+---
+id: evt_jq945p0xss
+type: wiki.broadcast_sent
+at: 2026-12-05T17:21:31.088Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:21:31.087Z
+    durationMs: 486
+    attempts: 1
+---
+id: evt_q5co86vd2l
+type: wiki.broadcast_sent
+at: 2026-12-05T17:22:01.091Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:22:01.090Z
+    durationMs: 489
+    attempts: 1
+---
+id: evt_3b6sa2xghs
+type: wiki.broadcast_sent
+at: 2026-12-05T17:22:31.125Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:22:31.123Z
+    durationMs: 523
+    attempts: 1
+---
+id: evt_p3lcpvi89e
+type: wiki.broadcast_sent
+at: 2026-12-05T17:23:01.132Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:23:01.129Z
+    durationMs: 530
+    attempts: 1
+---
+id: evt_8vih27e5et
+type: wiki.broadcast_sent
+at: 2026-12-05T17:23:31.150Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:23:31.147Z
+    durationMs: 548
+    attempts: 1
+---
+id: evt_mfkfspbhea
+type: wiki.broadcast_sent
+at: 2026-12-05T17:24:01.177Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:24:01.176Z
+    durationMs: 575
+    attempts: 1
+---
+id: evt_paz6qlxjpu
+type: wiki.broadcast_sent
+at: 2026-12-05T17:24:31.194Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:24:31.193Z
+    durationMs: 591
+    attempts: 1
+---
+id: evt_xxmj4m0eq7
+type: wiki.broadcast_sent
+at: 2026-12-05T17:25:01.195Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:25:01.192Z
+    durationMs: 592
+    attempts: 1
+---
+id: evt_3aeemdt8fw
+type: wiki.broadcast_sent
+at: 2026-12-05T17:25:31.221Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:25:31.220Z
+    durationMs: 617
+    attempts: 1
+---
+id: evt_5jk3tw4xzl
+type: wiki.broadcast_sent
+at: 2026-12-05T17:26:01.246Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:26:01.242Z
+    durationMs: 641
+    attempts: 1
+---
+id: evt_v0oy7dik0e
+type: wiki.broadcast_sent
+at: 2026-12-05T17:26:31.251Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:26:31.250Z
+    durationMs: 648
+    attempts: 1
+---
+id: evt_0c8raau05m
+type: wiki.broadcast_sent
+at: 2026-12-05T17:27:01.267Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:27:01.264Z
+    durationMs: 663
+    attempts: 1
+---
+id: evt_2f43uri546
+type: wiki.broadcast_sent
+at: 2026-12-05T17:27:31.261Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:27:31.260Z
+    durationMs: 657
+    attempts: 1
+---
+id: evt_4b7ebu63eb
+type: wiki.broadcast_sent
+at: 2026-12-05T17:28:01.289Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:28:01.286Z
+    durationMs: 684
+    attempts: 1
+---
+id: evt_088njf3mv7
+type: wiki.broadcast_sent
+at: 2026-12-05T17:28:31.304Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:28:31.304Z
+    durationMs: 699
+    attempts: 1
+---
+id: evt_wjxd1uknhn
+type: wiki.broadcast_sent
+at: 2026-12-05T17:29:01.321Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:29:01.320Z
+    durationMs: 716
+    attempts: 1
+---
+id: evt_samhzjphzo
+type: wiki.broadcast_sent
+at: 2026-12-05T17:29:31.335Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:29:31.332Z
+    durationMs: 731
+    attempts: 1
+---
+id: evt_c8nkzbk2sl
+type: wiki.broadcast_sent
+at: 2026-12-05T17:30:01.358Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:30:01.356Z
+    durationMs: 754
+    attempts: 1
+---
+id: evt_fhh6kl8a2m
+type: wiki.broadcast_sent
+at: 2026-12-05T17:30:31.369Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:30:31.368Z
+    durationMs: 763
+    attempts: 1
+---
+id: evt_wh0n54eiyo
+type: wiki.broadcast_sent
+at: 2026-12-05T17:31:01.375Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:31:01.374Z
+    durationMs: 768
+    attempts: 1
+---
+id: evt_3yxv3b1plq
+type: wiki.broadcast_sent
+at: 2026-12-05T17:31:31.400Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:31:31.398Z
+    durationMs: 793
+    attempts: 1
+---
+id: evt_2w7adtvqtu
+type: wiki.broadcast_sent
+at: 2026-12-05T17:32:01.412Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:32:01.411Z
+    durationMs: 805
+    attempts: 1
+---
+id: evt_pre0rzllq3
+type: wiki.broadcast_sent
+at: 2026-12-05T17:32:31.432Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:32:31.431Z
+    durationMs: 825
+    attempts: 1
+---
+id: evt_vnko8oecro
+type: wiki.broadcast_sent
+at: 2026-12-05T17:33:01.441Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:33:01.440Z
+    durationMs: 833
+    attempts: 1
+---
+id: evt_o0e8wbzev4
+type: wiki.broadcast_sent
+at: 2026-12-05T17:33:31.466Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:33:31.464Z
+    durationMs: 858
+    attempts: 1
+---
+id: evt_59x8fvrna7
+type: wiki.broadcast_sent
+at: 2026-12-05T17:34:01.475Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:34:01.471Z
+    durationMs: 865
+    attempts: 1
+---
+id: evt_ldhac2xnp3
+type: wiki.broadcast_sent
+at: 2026-12-05T17:34:31.475Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:34:31.473Z
+    durationMs: 865
+    attempts: 1
+---
+id: evt_bv1jfyrhsz
+type: wiki.broadcast_sent
+at: 2026-12-05T17:35:01.538Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:35:01.536Z
+    durationMs: 927
+    attempts: 1
+---
+id: evt_uonxy99uws
+type: wiki.broadcast_sent
+at: 2026-12-05T17:35:31.512Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:35:31.510Z
+    durationMs: 901
+    attempts: 1
+---
+id: evt_f30f95bz50
+type: wiki.broadcast_sent
+at: 2026-12-05T17:36:01.516Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:36:01.512Z
+    durationMs: 904
+    attempts: 1
+---
+id: evt_aulc15fc75
+type: wiki.broadcast_sent
+at: 2026-12-05T17:36:31.553Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:36:31.550Z
+    durationMs: 941
+    attempts: 1
+---
+id: evt_gdjy7wo6dd
+type: wiki.broadcast_sent
+at: 2026-12-05T17:37:01.559Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:37:01.557Z
+    durationMs: 946
+    attempts: 1
+---
+id: evt_fj45eei31m
+type: wiki.broadcast_sent
+at: 2026-12-05T17:37:31.573Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:37:31.572Z
+    durationMs: 960
+    attempts: 1
+---
+id: evt_oqjzhuczzy
+type: wiki.broadcast_sent
+at: 2026-12-05T17:38:01.574Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:38:01.572Z
+    durationMs: 960
+    attempts: 1
+---
+id: evt_hj1z45a9jn
+type: wiki.broadcast_sent
+at: 2026-12-05T17:38:31.595Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:38:31.591Z
+    durationMs: 980
+    attempts: 1
+---
+id: evt_1d28mn3z2p
+type: wiki.broadcast_sent
+at: 2026-12-05T17:39:01.619Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:39:01.618Z
+    durationMs: 1005
+    attempts: 1
+---
+id: evt_f7td8s48lo
+type: wiki.broadcast_sent
+at: 2026-12-05T17:39:31.626Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:39:31.625Z
+    durationMs: 1013
+    attempts: 1
+---
+id: evt_ubbfzpzdfk
+type: wiki.broadcast_sent
+at: 2026-12-05T17:40:01.666Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:40:01.665Z
+    durationMs: 1052
+    attempts: 1
+---
+id: evt_aynqbragvh
+type: wiki.broadcast_sent
+at: 2026-12-05T17:40:31.690Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:40:31.690Z
+    durationMs: 1075
+    attempts: 1
+---
+id: evt_1kv07uhomr
+type: wiki.broadcast_sent
+at: 2026-12-05T17:41:01.698Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:41:01.694Z
+    durationMs: 1082
+    attempts: 1
+---
+id: evt_t6li1pty0p
+type: wiki.broadcast_sent
+at: 2026-12-05T17:41:31.751Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:41:31.750Z
+    durationMs: 1135
+    attempts: 1
+---
+id: evt_fnhtzc5ctt
+type: wiki.broadcast_sent
+at: 2026-12-05T17:42:01.734Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:42:01.732Z
+    durationMs: 1118
+    attempts: 1
+---
+id: evt_2dv2vxgnp0
+type: wiki.broadcast_sent
+at: 2026-12-05T17:42:31.732Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:42:31.731Z
+    durationMs: 1115
+    attempts: 1
+---
+id: evt_so9a76thxe
+type: wiki.broadcast_sent
+at: 2026-12-05T17:43:01.756Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:43:01.755Z
+    durationMs: 1140
+    attempts: 1
+---
+id: evt_lemn2deeed
+type: wiki.broadcast_sent
+at: 2026-12-05T17:43:31.764Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:43:31.763Z
+    durationMs: 1147
+    attempts: 1
+---
+id: evt_o52qtkg5jk
+type: wiki.broadcast_sent
+at: 2026-12-05T17:44:01.794Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:44:01.792Z
+    durationMs: 1177
+    attempts: 1
+---
+id: evt_bhfi7knid4
+type: wiki.broadcast_sent
+at: 2026-12-05T17:44:31.804Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:44:31.802Z
+    durationMs: 1185
+    attempts: 1
+---
+id: evt_eawlkkx293
+type: wiki.broadcast_sent
+at: 2026-12-05T17:45:01.813Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:45:01.810Z
+    durationMs: 1194
+    attempts: 1
+---
+id: evt_2bpwyprd7l
+type: wiki.broadcast_sent
+at: 2026-12-05T17:45:31.828Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:45:31.825Z
+    durationMs: 1209
+    attempts: 1
+---
+id: evt_3f5317bx0f
+type: wiki.broadcast_sent
+at: 2026-12-05T17:46:01.850Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:46:01.846Z
+    durationMs: 1229
+    attempts: 1
+---
+id: evt_xpdcz62sqa
+type: wiki.broadcast_sent
+at: 2026-12-05T17:46:31.863Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:46:31.861Z
+    durationMs: 1241
+    attempts: 1
+---
+id: evt_ng57kwr43t
+type: wiki.broadcast_sent
+at: 2026-12-05T17:47:01.875Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:47:01.872Z
+    durationMs: 1254
+    attempts: 1
+---
+id: evt_w0969250mr
+type: wiki.broadcast_sent
+at: 2026-12-05T17:47:31.897Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:47:31.895Z
+    durationMs: 1275
+    attempts: 1
+---
+id: evt_b78kmfvo1z
+type: wiki.broadcast_sent
+at: 2026-12-05T17:48:01.909Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:48:01.908Z
+    durationMs: 1286
+    attempts: 1
+---
+id: evt_oqkjmo9oc4
+type: wiki.broadcast_sent
+at: 2026-12-05T17:48:31.918Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:48:31.917Z
+    durationMs: 1294
+    attempts: 1
+---
+id: evt_2546awwwuy
+type: wiki.broadcast_sent
+at: 2026-12-05T17:49:01.931Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:49:01.930Z
+    durationMs: 1307
+    attempts: 1
+---
+id: evt_g60du7a71r
+type: wiki.broadcast_sent
+at: 2026-12-05T17:49:30.935Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:49:30.932Z
+    durationMs: 310
+    attempts: 1
+---
+id: evt_t4oybzspry
+type: wiki.broadcast_sent
+at: 2026-12-05T17:50:00.941Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:50:00.939Z
+    durationMs: 315
+    attempts: 1
+---
+id: evt_59bf2gc7ij
+type: wiki.broadcast_sent
+at: 2026-12-05T17:50:30.968Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:50:30.965Z
+    durationMs: 342
+    attempts: 1
+---
+id: evt_rr7p6cy2lc
+type: wiki.broadcast_sent
+at: 2026-12-05T17:51:00.968Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:51:00.966Z
+    durationMs: 340
+    attempts: 1
+---
+id: evt_0y97umfvax
+type: wiki.broadcast_sent
+at: 2026-12-05T17:51:30.999Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:51:30.998Z
+    durationMs: 370
+    attempts: 1
+---
+id: evt_rp38fp4wus
+type: wiki.broadcast_sent
+at: 2026-12-05T17:52:00.993Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:52:00.992Z
+    durationMs: 363
+    attempts: 1
+---
+id: evt_3ukncm5lqc
+type: wiki.broadcast_sent
+at: 2026-12-05T17:52:31.011Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:52:31.010Z
+    durationMs: 381
+    attempts: 1
+---
+id: evt_v1wefxx5hf
+type: wiki.broadcast_sent
+at: 2026-12-05T17:53:01.031Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:53:01.029Z
+    durationMs: 400
+    attempts: 1
+---
+id: evt_xchs9llhd8
+type: wiki.broadcast_sent
+at: 2026-12-05T17:53:31.053Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:53:31.050Z
+    durationMs: 421
+    attempts: 1
+---
+id: evt_472pgwfk70
+type: wiki.broadcast_sent
+at: 2026-12-05T17:54:01.061Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:54:01.061Z
+    durationMs: 428
+    attempts: 1
+---
+id: evt_wjfbgjc2qt
+type: wiki.broadcast_sent
+at: 2026-12-05T17:54:31.075Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:54:31.072Z
+    durationMs: 442
+    attempts: 1
+---
+id: evt_kfx28nbrg7
+type: wiki.broadcast_sent
+at: 2026-12-05T17:55:01.083Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:55:01.081Z
+    durationMs: 450
+    attempts: 1
+---
+id: evt_ez1genxukt
+type: wiki.broadcast_sent
+at: 2026-12-05T17:55:31.100Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:55:31.099Z
+    durationMs: 466
+    attempts: 1
+---
+id: evt_6hzc4cnqge
+type: wiki.broadcast_sent
+at: 2026-12-05T17:56:01.151Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:56:01.150Z
+    durationMs: 517
+    attempts: 1
+---
+id: evt_rjb15qdiwy
+type: wiki.broadcast_sent
+at: 2026-12-05T17:56:31.142Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:56:31.141Z
+    durationMs: 508
+    attempts: 1
+---
+id: evt_1bephly9ll
+type: wiki.broadcast_sent
+at: 2026-12-05T17:57:01.152Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:57:01.149Z
+    durationMs: 519
+    attempts: 1
+---
+id: evt_h4g92c5ql5
+type: wiki.broadcast_sent
+at: 2026-12-05T17:57:31.176Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:57:31.175Z
+    durationMs: 542
+    attempts: 1
+---
+id: evt_c5apwkr5qj
+type: wiki.broadcast_sent
+at: 2026-12-05T17:58:01.187Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:58:01.185Z
+    durationMs: 552
+    attempts: 1
+---
+id: evt_kt4x9mzbhf
+type: wiki.broadcast_sent
+at: 2026-12-05T17:58:31.205Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:58:31.204Z
+    durationMs: 569
+    attempts: 1
+---
+id: evt_olrmgyb73r
+type: wiki.broadcast_sent
+at: 2026-12-05T17:59:01.224Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:59:01.223Z
+    durationMs: 588
+    attempts: 1
+---
+id: evt_3799at3o8b
+type: wiki.broadcast_sent
+at: 2026-12-05T17:59:31.258Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T17:59:31.255Z
+    durationMs: 620
+    attempts: 1
+---
+id: evt_bu2kutabyx
+type: wiki.broadcast_sent
+at: 2026-12-05T18:00:01.259Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:00:01.256Z
+    durationMs: 622
+    attempts: 1
+---
+id: evt_68pzkbho7n
+type: wiki.broadcast_sent
+at: 2026-12-05T18:00:31.282Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:00:31.278Z
+    durationMs: 643
+    attempts: 1
+---
+id: evt_t71usgpadi
+type: wiki.broadcast_sent
+at: 2026-12-05T18:01:01.291Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:01:01.289Z
+    durationMs: 652
+    attempts: 1
+---
+id: evt_fgeg6olwwt
+type: wiki.broadcast_sent
+at: 2026-12-05T18:01:31.302Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:01:31.301Z
+    durationMs: 664
+    attempts: 1
+---
+id: evt_2mvksk4sbk
+type: wiki.broadcast_sent
+at: 2026-12-05T18:02:01.316Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:02:01.313Z
+    durationMs: 677
+    attempts: 1
+---
+id: evt_auqgx78ivi
+type: wiki.broadcast_sent
+at: 2026-12-05T18:02:31.333Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:02:31.331Z
+    durationMs: 693
+    attempts: 1
+---
+id: evt_0vasqdd98z
+type: wiki.broadcast_sent
+at: 2026-12-05T18:03:01.347Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:03:01.346Z
+    durationMs: 706
+    attempts: 1
+---
+id: evt_3rdsmcvmsg
+type: wiki.broadcast_sent
+at: 2026-12-05T18:03:31.362Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:03:31.359Z
+    durationMs: 720
+    attempts: 1
+---
+id: evt_7swx9q88a3
+type: wiki.broadcast_sent
+at: 2026-12-05T18:04:01.384Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:04:01.383Z
+    durationMs: 742
+    attempts: 1
+---
+id: evt_lfzroh7o0f
+type: wiki.broadcast_sent
+at: 2026-12-05T18:04:31.387Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:04:31.384Z
+    durationMs: 746
+    attempts: 1
+---
+id: evt_ze77m5d7zm
+type: wiki.broadcast_sent
+at: 2026-12-05T18:05:01.408Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:05:01.405Z
+    durationMs: 766
+    attempts: 1
+---
+id: evt_kgihhgqdlk
+type: wiki.broadcast_sent
+at: 2026-12-05T18:05:31.415Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:05:31.414Z
+    durationMs: 772
+    attempts: 1
+---
+id: evt_mut8ydpdcf
+type: wiki.broadcast_sent
+at: 2026-12-05T18:06:01.432Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:06:01.429Z
+    durationMs: 788
+    attempts: 1
+---
+id: evt_4k6hcju93r
+type: wiki.broadcast_sent
+at: 2026-12-05T18:06:31.460Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:06:31.459Z
+    durationMs: 815
+    attempts: 1
+---
+id: evt_iec2ytzocl
+type: wiki.broadcast_sent
+at: 2026-12-05T18:07:01.472Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:07:01.471Z
+    durationMs: 826
+    attempts: 1
+---
+id: evt_xaqd20y5sp
+type: wiki.broadcast_sent
+at: 2026-12-05T18:07:31.468Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:07:31.467Z
+    durationMs: 821
+    attempts: 1
+---
+id: evt_9bvzbbdmya
+type: wiki.broadcast_sent
+at: 2026-12-05T18:08:01.473Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:08:01.471Z
+    durationMs: 826
+    attempts: 1
+---
+id: evt_67la4cbw21
+type: wiki.broadcast_sent
+at: 2026-12-05T18:08:31.503Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:08:31.500Z
+    durationMs: 855
+    attempts: 1
+---
+id: evt_hk4i5ewdcc
+type: wiki.broadcast_sent
+at: 2026-12-05T18:09:01.523Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:09:01.520Z
+    durationMs: 875
+    attempts: 1
+---
+id: evt_9qditldg7v
+type: wiki.broadcast_sent
+at: 2026-12-05T18:09:31.538Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:09:31.535Z
+    durationMs: 891
+    attempts: 1
+---
+id: evt_ehcehz079s
+type: wiki.broadcast_sent
+at: 2026-12-05T18:10:01.549Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:10:01.548Z
+    durationMs: 901
+    attempts: 1
+---
+id: evt_fu2ou2vqay
+type: wiki.broadcast_sent
+at: 2026-12-05T18:10:31.570Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:10:31.566Z
+    durationMs: 922
+    attempts: 1
+---
+id: evt_ujphsc6oe9
+type: wiki.broadcast_sent
+at: 2026-12-05T18:11:01.586Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:11:01.583Z
+    durationMs: 936
+    attempts: 1
+---
+id: evt_q7er0licub
+type: wiki.broadcast_sent
+at: 2026-12-05T18:11:31.605Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:11:31.603Z
+    durationMs: 955
+    attempts: 1
+---
+id: evt_6kr09zc9zz
+type: wiki.broadcast_sent
+at: 2026-12-05T18:12:01.630Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:12:01.626Z
+    durationMs: 979
+    attempts: 1
+---
+id: evt_xn1r2btqno
+type: wiki.broadcast_sent
+at: 2026-12-05T18:12:31.631Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:12:31.628Z
+    durationMs: 980
+    attempts: 1
+---
+id: evt_no2eyvzoia
+type: wiki.broadcast_sent
+at: 2026-12-05T18:13:01.647Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:13:01.643Z
+    durationMs: 995
+    attempts: 1
+---
+id: evt_2kbcjlxbtg
+type: wiki.broadcast_sent
+at: 2026-12-05T18:13:31.652Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:13:31.651Z
+    durationMs: 1002
+    attempts: 1
+---
+id: evt_hs3b291g5t
+type: wiki.broadcast_sent
+at: 2026-12-05T18:14:01.691Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:14:01.689Z
+    durationMs: 1040
+    attempts: 1
+---
+id: evt_xsm31hlygr
+type: wiki.broadcast_sent
+at: 2026-12-05T18:14:31.704Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:14:31.704Z
+    durationMs: 1054
+    attempts: 1
+---
+id: evt_dy6b1e3pva
+type: wiki.broadcast_sent
+at: 2026-12-05T18:15:01.706Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:15:01.702Z
+    durationMs: 1056
+    attempts: 1
+---
+id: evt_svnaaxg7rh
+type: wiki.broadcast_sent
+at: 2026-12-05T18:15:31.727Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:15:31.726Z
+    durationMs: 1076
+    attempts: 1
+---
+id: evt_xxukhmxg6f
+type: wiki.broadcast_sent
+at: 2026-12-05T18:16:01.751Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:16:01.750Z
+    durationMs: 1099
+    attempts: 1
+---
+id: evt_d80hvjzhnp
+type: wiki.broadcast_sent
+at: 2026-12-05T18:16:31.765Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:16:31.761Z
+    durationMs: 1112
+    attempts: 1
+---
+id: evt_h1iuweh6mm
+type: wiki.broadcast_sent
+at: 2026-12-05T18:17:01.797Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:17:01.796Z
+    durationMs: 1144
+    attempts: 1
+---
+id: evt_t20sto69k1
+type: wiki.broadcast_sent
+at: 2026-12-05T18:17:31.811Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:17:31.810Z
+    durationMs: 1158
+    attempts: 1
+---
+id: evt_3pdd1c51gh
+type: wiki.broadcast_sent
+at: 2026-12-05T18:18:01.816Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:18:01.815Z
+    durationMs: 1161
+    attempts: 1
+---
+id: evt_jnllqky946
+type: wiki.broadcast_sent
+at: 2026-12-05T18:18:31.844Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:18:31.840Z
+    durationMs: 1188
+    attempts: 1
+---
+id: evt_c1jw1rcsmb
+type: wiki.broadcast_sent
+at: 2026-12-05T18:19:01.850Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:19:01.846Z
+    durationMs: 1194
+    attempts: 1
+---
+id: evt_78tf9rnkrq
+type: wiki.broadcast_sent
+at: 2026-12-05T18:19:31.863Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:19:31.862Z
+    durationMs: 1207
+    attempts: 1
+---
+id: evt_x9op3ufvna
+type: wiki.broadcast_sent
+at: 2026-12-05T18:20:01.880Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:20:01.876Z
+    durationMs: 1224
+    attempts: 1
+---
+id: evt_k7wrqh0iqw
+type: wiki.broadcast_sent
+at: 2026-12-05T18:20:31.900Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:20:31.897Z
+    durationMs: 1244
+    attempts: 1
+---
+id: evt_qyo1c48y85
+type: wiki.broadcast_sent
+at: 2026-12-05T18:21:01.907Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:21:01.906Z
+    durationMs: 1250
+    attempts: 1
+---
+id: evt_aizb5z73ld
+type: wiki.broadcast_sent
+at: 2026-12-05T18:21:31.927Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:21:31.924Z
+    durationMs: 1269
+    attempts: 1
+---
+id: evt_ih3fubc48w
+type: wiki.broadcast_sent
+at: 2026-12-05T18:22:01.958Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:22:01.957Z
+    durationMs: 1299
+    attempts: 1
+---
+id: evt_j3zk25zit4
+type: wiki.broadcast_sent
+at: 2026-12-05T18:22:31.956Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:22:31.955Z
+    durationMs: 1296
+    attempts: 1
+---
+id: evt_7m7urbfq66
+type: wiki.broadcast_sent
+at: 2026-12-05T18:23:01.956Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:23:01.953Z
+    durationMs: 1296
+    attempts: 1
+---
+id: evt_cw7opp5qug
+type: wiki.broadcast_sent
+at: 2026-12-05T18:23:30.961Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:23:30.960Z
+    durationMs: 301
+    attempts: 1
+---
+id: evt_umwviqnf6a
+type: wiki.broadcast_sent
+at: 2026-12-05T18:24:00.991Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:24:00.989Z
+    durationMs: 330
+    attempts: 1
+---
+id: evt_51fnnjtj4y
+type: wiki.broadcast_sent
+at: 2026-12-05T18:24:30.991Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:24:30.990Z
+    durationMs: 331
+    attempts: 1
+---
+id: evt_un915fvbs8
+type: wiki.broadcast_sent
+at: 2026-12-05T18:25:01.016Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:25:01.015Z
+    durationMs: 355
+    attempts: 1
+---
+id: evt_qzh3jy9m9l
+type: wiki.broadcast_sent
+at: 2026-12-05T18:25:31.045Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:25:31.042Z
+    durationMs: 384
+    attempts: 1
+---
+id: evt_zi2jg78zb6
+type: wiki.broadcast_sent
+at: 2026-12-05T18:26:01.065Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:26:01.062Z
+    durationMs: 404
+    attempts: 1
+---
+id: evt_qytjaats7r
+type: wiki.broadcast_sent
+at: 2026-12-05T18:26:31.074Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:26:31.071Z
+    durationMs: 411
+    attempts: 1
+---
+id: evt_8or7hzxqh9
+type: wiki.broadcast_sent
+at: 2026-12-05T18:27:01.077Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:27:01.073Z
+    durationMs: 413
+    attempts: 1
+---
+id: evt_36uhs4z75m
+type: wiki.broadcast_sent
+at: 2026-12-05T18:27:31.102Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:27:31.099Z
+    durationMs: 438
+    attempts: 1
+---
+id: evt_csdx3drls8
+type: wiki.broadcast_sent
+at: 2026-12-05T18:28:01.114Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:28:01.113Z
+    durationMs: 450
+    attempts: 1
+---
+id: evt_8y6byclcb3
+type: wiki.broadcast_sent
+at: 2026-12-05T18:28:31.135Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:28:31.131Z
+    durationMs: 470
+    attempts: 1
+---
+id: evt_0r03904xnm
+type: wiki.broadcast_sent
+at: 2026-12-05T18:29:01.150Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:29:01.149Z
+    durationMs: 486
+    attempts: 1
+---
+id: evt_n6xnvor3r4
+type: wiki.broadcast_sent
+at: 2026-12-05T18:29:31.151Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:29:31.149Z
+    durationMs: 486
+    attempts: 1
+---
+id: evt_g1vgoteua3
+type: wiki.broadcast_sent
+at: 2026-12-05T18:30:01.184Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:30:01.181Z
+    durationMs: 518
+    attempts: 1
+---
+id: evt_60dzmmwv7f
+type: wiki.broadcast_sent
+at: 2026-12-05T18:30:31.191Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:30:31.190Z
+    durationMs: 525
+    attempts: 1
+---
+id: evt_kkvvzwm028
+type: wiki.broadcast_sent
+at: 2026-12-05T18:31:01.207Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:31:01.205Z
+    durationMs: 541
+    attempts: 1
+---
+id: evt_45ljyshf79
+type: wiki.broadcast_sent
+at: 2026-12-05T18:31:31.218Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:31:31.215Z
+    durationMs: 551
+    attempts: 1
+---
+id: evt_8k8gadvae6
+type: wiki.broadcast_sent
+at: 2026-12-05T18:32:01.240Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:32:01.239Z
+    durationMs: 573
+    attempts: 1
+---
+id: evt_wc4d2c94z8
+type: wiki.broadcast_sent
+at: 2026-12-05T18:32:31.249Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:32:31.245Z
+    durationMs: 582
+    attempts: 1
+---
+id: evt_k3gc1rymfn
+type: wiki.broadcast_sent
+at: 2026-12-05T18:33:01.274Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:33:01.271Z
+    durationMs: 608
+    attempts: 1
+---
+id: evt_fx9w0yfzle
+type: wiki.broadcast_sent
+at: 2026-12-05T18:33:31.286Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:33:31.283Z
+    durationMs: 618
+    attempts: 1
+---
+id: evt_ncplq16ix0
+type: wiki.broadcast_sent
+at: 2026-12-05T18:34:01.299Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:34:01.296Z
+    durationMs: 631
+    attempts: 1
+---
+id: evt_vb6jurs8p9
+type: wiki.broadcast_sent
+at: 2026-12-05T18:34:31.313Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:34:31.310Z
+    durationMs: 644
+    attempts: 1
+---
+id: evt_xniqcxz6xp
+type: wiki.broadcast_sent
+at: 2026-12-05T18:35:01.379Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:35:01.378Z
+    durationMs: 709
+    attempts: 1
+---
+id: evt_wj63sixayg
+type: wiki.broadcast_sent
+at: 2026-12-05T18:35:31.345Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:35:31.344Z
+    durationMs: 677
+    attempts: 1
+---
+id: evt_u9vqm1v07p
+type: wiki.broadcast_sent
+at: 2026-12-05T18:36:01.369Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:36:01.367Z
+    durationMs: 700
+    attempts: 1
+---
+id: evt_jdoltpeza1
+type: wiki.broadcast_sent
+at: 2026-12-05T18:36:31.378Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:36:31.375Z
+    durationMs: 709
+    attempts: 1
+---
+id: evt_9unznik4ga
+type: wiki.broadcast_sent
+at: 2026-12-05T18:37:01.395Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:37:01.393Z
+    durationMs: 725
+    attempts: 1
+---
+id: evt_kzzx489wsv
+type: wiki.broadcast_sent
+at: 2026-12-05T18:37:31.415Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:37:31.412Z
+    durationMs: 745
+    attempts: 1
+---
+id: evt_txaaoxcr0i
+type: wiki.broadcast_sent
+at: 2026-12-05T18:38:01.429Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:38:01.428Z
+    durationMs: 759
+    attempts: 1
+---
+id: evt_2uhienhd6y
+type: wiki.broadcast_sent
+at: 2026-12-05T18:38:31.441Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:38:31.440Z
+    durationMs: 770
+    attempts: 1
+---
+id: evt_h9g7bw5j58
+type: wiki.broadcast_sent
+at: 2026-12-05T18:39:01.471Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:39:01.470Z
+    durationMs: 799
+    attempts: 1
+---
+id: evt_ro6kw0qeft
+type: wiki.broadcast_sent
+at: 2026-12-05T18:39:31.491Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:39:31.488Z
+    durationMs: 819
+    attempts: 1
+---
+id: evt_usz9slu7q9
+type: wiki.broadcast_sent
+at: 2026-12-05T18:40:01.482Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:40:01.481Z
+    durationMs: 809
+    attempts: 1
+---
+id: evt_5fj741oiow
+type: wiki.broadcast_sent
+at: 2026-12-05T18:40:31.515Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:40:31.513Z
+    durationMs: 841
+    attempts: 1
+---
+id: evt_ris4e3k0wp
+type: wiki.broadcast_sent
+at: 2026-12-05T18:41:01.526Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:41:01.525Z
+    durationMs: 852
+    attempts: 1
+---
+id: evt_twdy9xi3uh
+type: wiki.broadcast_sent
+at: 2026-12-05T18:41:31.556Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:41:31.553Z
+    durationMs: 882
+    attempts: 1
+---
+id: evt_arwm8224sn
+type: wiki.broadcast_sent
+at: 2026-12-05T18:42:01.562Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:42:01.560Z
+    durationMs: 887
+    attempts: 1
+---
+id: evt_bvipkbwg4h
+type: wiki.broadcast_sent
+at: 2026-12-05T18:42:31.577Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:42:31.575Z
+    durationMs: 901
+    attempts: 1
+---
+id: evt_dslyzdhiu6
+type: wiki.broadcast_sent
+at: 2026-12-05T18:43:01.590Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:43:01.589Z
+    durationMs: 914
+    attempts: 1
+---
+id: evt_28qld4hdgr
+type: wiki.broadcast_sent
+at: 2026-12-05T18:43:31.601Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:43:31.600Z
+    durationMs: 924
+    attempts: 1
+---
+id: evt_ifpzjesb0v
+type: wiki.broadcast_sent
+at: 2026-12-05T18:44:01.634Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:44:01.633Z
+    durationMs: 956
+    attempts: 1
+---
+id: evt_5yln5pn1dn
+type: wiki.broadcast_sent
+at: 2026-12-05T18:44:31.631Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:44:31.630Z
+    durationMs: 953
+    attempts: 1
+---
+id: evt_hsacig954z
+type: wiki.broadcast_sent
+at: 2026-12-05T18:45:01.647Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:45:01.646Z
+    durationMs: 968
+    attempts: 1
+---
+id: evt_vp6cvubkvy
+type: wiki.broadcast_sent
+at: 2026-12-05T18:45:31.670Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:45:31.669Z
+    durationMs: 990
+    attempts: 1
+---
+id: evt_qv13pyf4nk
+type: wiki.broadcast_sent
+at: 2026-12-05T18:46:01.691Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:46:01.690Z
+    durationMs: 1011
+    attempts: 1
+---
+id: evt_y4a1k55usx
+type: wiki.broadcast_sent
+at: 2026-12-05T18:46:31.685Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:46:31.684Z
+    durationMs: 1004
+    attempts: 1
+---
+id: evt_ix22qqm6nc
+type: wiki.broadcast_sent
+at: 2026-12-05T18:47:01.717Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:47:01.714Z
+    durationMs: 1035
+    attempts: 1
+---
+id: evt_bp0zc79kfz
+type: wiki.broadcast_sent
+at: 2026-12-05T18:47:31.723Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:47:31.719Z
+    durationMs: 1040
+    attempts: 1
+---
+id: evt_cbzuo21o7m
+type: wiki.broadcast_sent
+at: 2026-12-05T18:48:01.736Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:48:01.735Z
+    durationMs: 1053
+    attempts: 1
+---
+id: evt_hc7iosl5lx
+type: wiki.broadcast_sent
+at: 2026-12-05T18:48:31.742Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:48:31.738Z
+    durationMs: 1058
+    attempts: 1
+---
+id: evt_czzdeb2scv
+type: wiki.broadcast_sent
+at: 2026-12-05T18:49:01.769Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:49:01.768Z
+    durationMs: 1085
+    attempts: 1
+---
+id: evt_87bfsk1dwk
+type: wiki.broadcast_sent
+at: 2026-12-05T18:49:31.782Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:49:31.780Z
+    durationMs: 1097
+    attempts: 1
+---
+id: evt_pb7g8g3yee
+type: wiki.broadcast_sent
+at: 2026-12-05T18:50:01.802Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:50:01.801Z
+    durationMs: 1117
+    attempts: 1
+---
+id: evt_8ax942y5sa
+type: wiki.broadcast_sent
+at: 2026-12-05T18:50:31.813Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:50:31.811Z
+    durationMs: 1127
+    attempts: 1
+---
+id: evt_7ravcotx9o
+type: wiki.broadcast_sent
+at: 2026-12-05T18:51:01.825Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:51:01.821Z
+    durationMs: 1138
+    attempts: 1
+---
+id: evt_0ndbjty49s
+type: wiki.broadcast_sent
+at: 2026-12-05T18:51:31.866Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:51:31.865Z
+    durationMs: 1179
+    attempts: 1
+---
+id: evt_toceptjyq9
+type: wiki.broadcast_sent
+at: 2026-12-05T18:52:01.871Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:52:01.868Z
+    durationMs: 1184
+    attempts: 1
+---
+id: evt_lhkozqr237
+type: wiki.broadcast_sent
+at: 2026-12-05T18:52:31.874Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:52:31.871Z
+    durationMs: 1187
+    attempts: 1
+---
+id: evt_bpe4jgbmeu
+type: wiki.broadcast_sent
+at: 2026-12-05T18:53:01.891Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:53:01.889Z
+    durationMs: 1204
+    attempts: 1
+---
+id: evt_vnktzgv9l4
+type: wiki.broadcast_sent
+at: 2026-12-05T18:53:31.908Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:53:31.907Z
+    durationMs: 1221
+    attempts: 1
+---
+id: evt_y0yzerwcdj
+type: wiki.broadcast_sent
+at: 2026-12-05T18:54:01.955Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:54:01.951Z
+    durationMs: 1266
+    attempts: 1
+---
+id: evt_5cmdcz34za
+type: wiki.broadcast_sent
+at: 2026-12-05T18:54:31.947Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:54:31.946Z
+    durationMs: 1258
+    attempts: 1
+---
+id: evt_be2yqqabaj
+type: wiki.broadcast_sent
+at: 2026-12-05T18:55:01.955Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:55:01.953Z
+    durationMs: 1265
+    attempts: 1
+---
+id: evt_8pyv5dcjyn
+type: wiki.broadcast_sent
+at: 2026-12-05T18:55:31.959Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:55:31.958Z
+    durationMs: 1268
+    attempts: 1
+---
+id: evt_b6shz5jxlf
+type: wiki.broadcast_sent
+at: 2026-12-05T18:56:01.978Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:56:01.975Z
+    durationMs: 1286
+    attempts: 1
+---
+id: evt_okg4kdo9xd
+type: wiki.broadcast_sent
+at: 2026-12-05T18:56:31.986Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:56:31.985Z
+    durationMs: 1293
+    attempts: 1
+---
+id: evt_dhpu3i67kv
+type: wiki.broadcast_sent
+at: 2026-12-05T18:57:01.999Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:57:01.995Z
+    durationMs: 1305
+    attempts: 1
+---
+id: evt_i1v7xup762
+type: wiki.broadcast_sent
+at: 2026-12-05T18:57:31.017Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:57:31.013Z
+    durationMs: 322
+    attempts: 1
+---
+id: evt_ip89p2mrje
+type: wiki.broadcast_sent
+at: 2026-12-05T18:58:01.030Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:58:01.028Z
+    durationMs: 334
+    attempts: 1
+---
+id: evt_fd4i3eccx7
+type: wiki.broadcast_sent
+at: 2026-12-05T18:58:31.032Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:58:31.032Z
+    durationMs: 336
+    attempts: 1
+---
+id: evt_ckmcvab71j
+type: wiki.broadcast_sent
+at: 2026-12-05T18:59:01.064Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:59:01.062Z
+    durationMs: 368
+    attempts: 1
+---
+id: evt_58blq3ec5l
+type: wiki.broadcast_sent
+at: 2026-12-05T18:59:31.620Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T18:59:31.619Z
+    durationMs: 918
+    attempts: 1
+---
+id: evt_2hu4uvxktw
+type: wiki.broadcast_sent
+at: 2026-12-05T19:22:23.076Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:22:23.069Z
+    durationMs: 2264
+    attempts: 1
+---
+id: evt_fga7i63zcl
+type: wiki.broadcast_sent
+at: 2026-12-05T19:22:51.946Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:22:51.942Z
+    durationMs: 1150
+    attempts: 1
+---
+id: evt_u1ocx8s0uv
+type: wiki.broadcast_sent
+at: 2026-12-05T19:23:22.000Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:23:21.997Z
+    durationMs: 1203
+    attempts: 1
+---
+id: evt_00826qzuf1
+type: drift.sweep_finished
+at: 2026-12-05T19:23:22.727Z
+actor: null
+payload:
+  system: infrastructure
+  checked: 5
+  found: 0
+  summary: 'checked 5 environments for drift: nothing new'
+---
+id: evt_j1qlh9q3to
+type: wiki.broadcast_sent
+at: 2026-12-05T19:23:51.991Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:23:51.987Z
+    durationMs: 1195
+    attempts: 1
+---
+id: evt_aasffmqele
+type: wiki.broadcast_sent
+at: 2026-12-05T19:24:22.036Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:24:22.034Z
+    durationMs: 1237
+    attempts: 1
+---
+id: evt_9khnsvfbej
+type: wiki.broadcast_sent
+at: 2026-12-05T19:24:52.003Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:24:52.001Z
+    durationMs: 1204
+    attempts: 1
+---
+id: evt_8q2vn8azbc
+type: wiki.broadcast_sent
+at: 2026-12-05T19:25:22.175Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:25:22.171Z
+    durationMs: 1376
+    attempts: 1
+---
+id: evt_ax3iyxcllb
+type: wiki.broadcast_sent
+at: 2026-12-05T19:25:52.482Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:25:52.481Z
+    durationMs: 1684
+    attempts: 1
+---
+id: evt_qnbou7jcxk
+type: wiki.broadcast_sent
+at: 2026-12-05T19:26:22.221Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:26:22.219Z
+    durationMs: 1423
+    attempts: 1
+---
+id: evt_evak7lshjm
+type: wiki.broadcast_sent
+at: 2026-12-05T19:26:52.075Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:26:52.072Z
+    durationMs: 1276
+    attempts: 1
+---
+id: evt_xjwoyovf3g
+type: wiki.broadcast_sent
+at: 2026-12-05T19:27:22.189Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:27:22.185Z
+    durationMs: 1389
+    attempts: 1
+---
+id: evt_036s8yeykz
+type: wiki.broadcast_sent
+at: 2026-12-05T19:27:52.531Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:27:52.529Z
+    durationMs: 1731
+    attempts: 1
+---
+id: evt_xb05n4t1qs
+type: wiki.broadcast_sent
+at: 2026-12-05T19:28:22.547Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:28:22.546Z
+    durationMs: 1747
+    attempts: 1
+---
+id: evt_ahb3thc04m
+type: wiki.broadcast_sent
+at: 2026-12-05T19:28:52.653Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:28:52.652Z
+    durationMs: 1851
+    attempts: 1
+---
+id: evt_p5gugvayaj
+type: wiki.broadcast_sent
+at: 2026-12-05T19:29:22.273Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:29:22.272Z
+    durationMs: 1473
+    attempts: 1
+---
+id: evt_l7tg1vnczz
+type: wiki.broadcast_sent
+at: 2026-12-05T19:29:52.208Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:29:52.208Z
+    durationMs: 1408
+    attempts: 1
+---
+id: evt_qhdgyjvpwj
+type: wiki.broadcast_sent
+at: 2026-12-05T19:30:21.134Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:30:21.133Z
+    durationMs: 333
+    attempts: 1
+---
+id: evt_we713ufuu8
+type: wiki.broadcast_sent
+at: 2026-12-05T19:30:51.302Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:30:51.298Z
+    durationMs: 500
+    attempts: 1
+---
+id: evt_zw0wjua8z6
+type: wiki.broadcast_sent
+at: 2026-12-05T19:31:21.393Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:31:21.392Z
+    durationMs: 593
+    attempts: 1
+---
+id: evt_bb1vklcqxd
+type: wiki.broadcast_sent
+at: 2026-12-05T19:31:51.349Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:31:51.344Z
+    durationMs: 547
+    attempts: 1
+---
+id: evt_62j35s2ze7
+type: wiki.broadcast_sent
+at: 2026-12-05T19:32:21.340Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:32:21.339Z
+    durationMs: 538
+    attempts: 1
+---
+id: evt_eu3nx0eu1f
+type: wiki.broadcast_sent
+at: 2026-12-05T19:32:51.330Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:32:51.328Z
+    durationMs: 529
+    attempts: 1
+---
+id: evt_djqdmx4oox
+type: wiki.broadcast_sent
+at: 2026-12-05T19:33:21.409Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:33:21.406Z
+    durationMs: 606
+    attempts: 1
+---
+id: evt_0ffg1hdebo
+type: wiki.broadcast_sent
+at: 2026-12-05T19:33:51.479Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:33:51.478Z
+    durationMs: 677
+    attempts: 1
+---
+id: evt_q7w9yuk0x1
+type: wiki.broadcast_sent
+at: 2026-12-05T19:34:21.550Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:34:21.549Z
+    durationMs: 748
+    attempts: 1
+---
+id: evt_3nloaxt0wi
+type: wiki.broadcast_sent
+at: 2026-12-05T19:34:51.423Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:34:51.421Z
+    durationMs: 620
+    attempts: 1
+---
+id: evt_ll9rjy02go
+type: wiki.broadcast_sent
+at: 2026-12-05T19:35:21.422Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:35:21.418Z
+    durationMs: 618
+    attempts: 1
+---
+id: evt_8227mui9th
+type: wiki.broadcast_sent
+at: 2026-12-05T19:35:51.429Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:35:51.425Z
+    durationMs: 625
+    attempts: 1
+---
+id: evt_cin9picyon
+type: wiki.broadcast_sent
+at: 2026-12-05T19:36:21.419Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:36:21.418Z
+    durationMs: 615
+    attempts: 1
+---
+id: evt_e8h5vfvaz7
+type: wiki.broadcast_sent
+at: 2026-12-05T19:36:51.505Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:36:51.501Z
+    durationMs: 701
+    attempts: 1
+---
+id: evt_gdzq1sbyt5
+type: wiki.broadcast_sent
+at: 2026-12-05T19:37:21.464Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:37:21.460Z
+    durationMs: 660
+    attempts: 1
+---
+id: evt_jkgkrq53yo
+type: wiki.broadcast_sent
+at: 2026-12-05T19:37:51.453Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:37:51.452Z
+    durationMs: 647
+    attempts: 1
+---
+id: evt_2aucguxb82
+type: wiki.broadcast_sent
+at: 2026-12-05T19:38:21.407Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:38:21.406Z
+    durationMs: 602
+    attempts: 1
+---
+id: evt_zhrs7jntyf
+type: wiki.broadcast_sent
+at: 2026-12-05T19:38:51.411Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:38:51.410Z
+    durationMs: 606
+    attempts: 1
+---
+id: evt_ns4gvs571m
+type: wiki.broadcast_sent
+at: 2026-12-05T19:39:21.362Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:39:21.361Z
+    durationMs: 556
+    attempts: 1
+---
+id: evt_yg5bb7dfj5
+type: wiki.broadcast_sent
+at: 2026-12-05T19:39:51.470Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:39:51.470Z
+    durationMs: 663
+    attempts: 1
+---
+id: evt_xzlpkn855c
+type: wiki.broadcast_sent
+at: 2026-12-05T19:40:21.394Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:40:21.393Z
+    durationMs: 588
+    attempts: 1
+---
+id: evt_jgh3p8y5e9
+type: wiki.broadcast_sent
+at: 2026-12-05T19:40:51.596Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:40:51.594Z
+    durationMs: 789
+    attempts: 1
+---
+id: evt_maiisw4ccu
+type: wiki.broadcast_sent
+at: 2026-12-05T19:41:21.694Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:41:21.692Z
+    durationMs: 886
+    attempts: 1
+---
+id: evt_kc9367lz6p
+type: wiki.broadcast_sent
+at: 2026-12-05T19:41:51.488Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:41:51.487Z
+    durationMs: 680
+    attempts: 1
+---
+id: evt_idjjb3n7i8
+type: wiki.broadcast_sent
+at: 2026-12-05T19:42:21.492Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:42:21.489Z
+    durationMs: 684
+    attempts: 1
+---
+id: evt_dolqgzohp1
+type: wiki.broadcast_sent
+at: 2026-12-05T19:42:52.172Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:42:52.170Z
+    durationMs: 1363
+    attempts: 1
+---
+id: evt_tkt3k45ftc
+type: wiki.broadcast_sent
+at: 2026-12-05T19:43:21.478Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:43:21.476Z
+    durationMs: 668
+    attempts: 1
+---
+id: evt_xy9dj7yomr
+type: wiki.broadcast_sent
+at: 2026-12-05T19:43:51.510Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:43:51.509Z
+    durationMs: 700
+    attempts: 1
+---
+id: evt_8451cr2pvw
+type: wiki.broadcast_sent
+at: 2026-12-05T19:44:21.517Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:44:21.513Z
+    durationMs: 706
+    attempts: 1
+---
+id: evt_sd2zdn0y9u
+type: wiki.broadcast_sent
+at: 2026-12-05T19:44:51.527Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:44:51.526Z
+    durationMs: 717
+    attempts: 1
+---
+id: evt_vv0un7xsa1
+type: wiki.broadcast_sent
+at: 2026-12-05T19:45:21.545Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:45:21.544Z
+    durationMs: 734
+    attempts: 1
+---
+id: evt_rkn98xkdda
+type: wiki.broadcast_sent
+at: 2026-12-05T19:45:51.558Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:45:51.557Z
+    durationMs: 747
+    attempts: 1
+---
+id: evt_zk527ugun3
+type: wiki.broadcast_sent
+at: 2026-12-05T19:46:21.580Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:46:21.578Z
+    durationMs: 768
+    attempts: 1
+---
+id: evt_zdr10q5wrq
+type: wiki.broadcast_sent
+at: 2026-12-05T19:46:51.620Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:46:51.616Z
+    durationMs: 807
+    attempts: 1
+---
+id: evt_s6bhm22nw6
+type: wiki.broadcast_sent
+at: 2026-12-05T19:47:21.611Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:47:21.606Z
+    durationMs: 798
+    attempts: 1
+---
+id: evt_j6sic195l8
+type: wiki.broadcast_sent
+at: 2026-12-05T19:47:51.949Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:47:51.948Z
+    durationMs: 1136
+    attempts: 1
+---
+id: evt_tc8zscncef
+type: wiki.broadcast_sent
+at: 2026-12-05T19:48:21.814Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:48:21.809Z
+    durationMs: 1001
+    attempts: 1
+---
+id: evt_5kp6l49508
+type: wiki.broadcast_sent
+at: 2026-12-05T19:48:51.790Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:48:51.789Z
+    durationMs: 977
+    attempts: 1
+---
+id: evt_bfgl8jvjy7
+type: wiki.broadcast_sent
+at: 2026-12-05T19:49:21.700Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:49:21.697Z
+    durationMs: 887
+    attempts: 1
+---
+id: evt_xbttjmcdf8
+type: wiki.broadcast_sent
+at: 2026-12-05T19:49:51.689Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:49:51.688Z
+    durationMs: 875
+    attempts: 1
+---
+id: evt_k6exc0t2aw
+type: wiki.broadcast_sent
+at: 2026-12-05T19:50:21.705Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:50:21.702Z
+    durationMs: 892
+    attempts: 1
+---
+id: evt_e6gfmrasb1
+type: wiki.broadcast_sent
+at: 2026-12-05T19:50:51.735Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:50:51.734Z
+    durationMs: 921
+    attempts: 1
+---
+id: evt_3qrgg13u6l
+type: wiki.broadcast_sent
+at: 2026-12-05T19:51:21.841Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:51:21.840Z
+    durationMs: 1027
+    attempts: 1
+---
+id: evt_3o3jyygccd
+type: wiki.broadcast_sent
+at: 2026-12-05T19:51:51.754Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:51:51.752Z
+    durationMs: 941
+    attempts: 1
+---
+id: evt_g4ij3f2ji5
+type: wiki.broadcast_sent
+at: 2026-12-05T19:52:21.899Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:52:21.895Z
+    durationMs: 1085
+    attempts: 1
+---
+id: evt_mbit129qac
+type: wiki.broadcast_sent
+at: 2026-12-05T19:52:51.772Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:52:51.771Z
+    durationMs: 958
+    attempts: 1
+---
+id: evt_71ky8i494a
+type: wiki.broadcast_sent
+at: 2026-12-05T19:53:21.776Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:53:21.773Z
+    durationMs: 962
+    attempts: 1
+---
+id: evt_jibpru9dny
+type: wiki.broadcast_sent
+at: 2026-12-05T19:53:51.797Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:53:51.794Z
+    durationMs: 981
+    attempts: 1
+---
+id: evt_s7mo3hwl44
+type: wiki.broadcast_sent
+at: 2026-12-05T19:54:21.860Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:54:21.856Z
+    durationMs: 1046
+    attempts: 1
+---
+id: evt_hless4ukj9
+type: wiki.broadcast_sent
+at: 2026-12-05T19:54:51.854Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:54:51.853Z
+    durationMs: 1038
+    attempts: 1
+---
+id: evt_wpz6iee0id
+type: wiki.broadcast_sent
+at: 2026-12-05T19:55:22.526Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:55:22.523Z
+    durationMs: 1711
+    attempts: 1
+---
+id: evt_feua8slw5z
+type: wiki.broadcast_sent
+at: 2026-12-05T19:55:52.753Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:55:52.747Z
+    durationMs: 1938
+    attempts: 1
+---
+id: evt_8tx4xp20f1
+type: wiki.broadcast_sent
+at: 2026-12-05T19:56:22.512Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:56:22.510Z
+    durationMs: 1698
+    attempts: 1
+---
+id: evt_uocfxw4tjl
+type: wiki.broadcast_sent
+at: 2026-12-05T19:56:52.434Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:56:52.434Z
+    durationMs: 1620
+    attempts: 1
+---
+id: evt_uatk9ff9nj
+type: wiki.broadcast_sent
+at: 2026-12-05T19:57:23.264Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:57:23.261Z
+    durationMs: 2448
+    attempts: 1
+---
+id: evt_j0dztmjz38
+type: wiki.broadcast_sent
+at: 2026-12-05T19:57:52.483Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:57:52.480Z
+    durationMs: 1666
+    attempts: 1
+---
+id: evt_t756anbfyz
+type: wiki.broadcast_sent
+at: 2026-12-05T19:58:22.558Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:58:22.556Z
+    durationMs: 1741
+    attempts: 1
+---
+id: evt_j85izvj8it
+type: wiki.broadcast_sent
+at: 2026-12-05T19:58:52.682Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:58:52.681Z
+    durationMs: 1865
+    attempts: 1
+---
+id: evt_teclqmx977
+type: wiki.broadcast_sent
+at: 2026-12-05T19:59:23.200Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:59:23.195Z
+    durationMs: 2379
+    attempts: 1
+---
+id: evt_h5a6162hpt
+type: wiki.broadcast_sent
+at: 2026-12-05T19:59:52.490Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T19:59:52.488Z
+    durationMs: 1670
+    attempts: 1
+---
+id: evt_3winz6nysk
+type: wiki.broadcast_sent
+at: 2026-12-05T20:00:22.558Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:00:22.558Z
+    durationMs: 1738
+    attempts: 1
+---
+id: evt_a4lvi20qxc
+type: wiki.broadcast_sent
+at: 2026-12-05T20:00:52.150Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:00:52.148Z
+    durationMs: 1330
+    attempts: 1
+---
+id: evt_g6ug3s0slv
+type: wiki.broadcast_sent
+at: 2026-12-05T20:01:22.241Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:01:22.238Z
+    durationMs: 1421
+    attempts: 1
+---
+id: evt_fi7hszu6e5
+type: wiki.broadcast_sent
+at: 2026-12-05T20:01:52.479Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:01:52.476Z
+    durationMs: 1656
+    attempts: 1
+---
+id: evt_hkr97nclwt
+type: wiki.broadcast_sent
+at: 2026-12-05T20:02:22.155Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:02:22.151Z
+    durationMs: 1335
+    attempts: 1
+---
+id: evt_ooe8kll72h
+type: wiki.broadcast_sent
+at: 2026-12-05T20:02:52.352Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:02:52.351Z
+    durationMs: 1530
+    attempts: 1
+---
+id: evt_ymqcjbxq7i
+type: wiki.broadcast_sent
+at: 2026-12-05T20:03:22.164Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:03:22.161Z
+    durationMs: 1343
+    attempts: 1
+---
+id: evt_1mcoctajx2
+type: wiki.broadcast_sent
+at: 2026-12-05T20:03:51.234Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:03:51.233Z
+    durationMs: 413
+    attempts: 1
+---
+id: evt_dvfxrueczj
+type: wiki.broadcast_sent
+at: 2026-12-05T20:04:21.261Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:04:21.260Z
+    durationMs: 440
+    attempts: 1
+---
+id: evt_1recxibere
+type: wiki.broadcast_sent
+at: 2026-12-05T20:04:51.226Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:04:51.223Z
+    durationMs: 405
+    attempts: 1
+---
+id: evt_sjbk0s5g93
+type: wiki.broadcast_sent
+at: 2026-12-05T20:05:21.209Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:05:21.208Z
+    durationMs: 388
+    attempts: 1
+---
+id: evt_qwuj3yp4ez
+type: wiki.broadcast_sent
+at: 2026-12-05T20:05:51.714Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:05:51.713Z
+    durationMs: 893
+    attempts: 1
+---
+id: evt_wurulubvj8
+type: wiki.broadcast_sent
+at: 2026-12-05T20:06:21.522Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:06:21.521Z
+    durationMs: 700
+    attempts: 1
+---
+id: evt_1r3mbq89o2
+type: wiki.broadcast_sent
+at: 2026-12-05T20:06:51.561Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:06:51.561Z
+    durationMs: 740
+    attempts: 1
+---
+id: evt_0xxce2m5oh
+type: wiki.broadcast_sent
+at: 2026-12-05T20:07:21.636Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:07:21.635Z
+    durationMs: 815
+    attempts: 1
+---
+id: evt_rq3gcti463
+type: wiki.broadcast_sent
+at: 2026-12-05T20:07:51.623Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:07:51.621Z
+    durationMs: 801
+    attempts: 1
+---
+id: evt_iqvy9vshqo
+type: wiki.broadcast_sent
+at: 2026-12-05T20:08:22.095Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:08:22.094Z
+    durationMs: 1274
+    attempts: 1
+---
+id: evt_dda07l2lt2
+type: wiki.broadcast_sent
+at: 2026-12-05T20:08:51.726Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:08:51.726Z
+    durationMs: 904
+    attempts: 1
+---
+id: evt_ede56fd9n9
+type: wiki.broadcast_sent
+at: 2026-12-05T20:09:21.616Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:09:21.615Z
+    durationMs: 794
+    attempts: 1
+---
+id: evt_ejbux6aoox
+type: wiki.broadcast_sent
+at: 2026-12-05T20:09:52.079Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:09:52.078Z
+    durationMs: 1257
+    attempts: 1
+---
+id: evt_iaei1ccf24
+type: wiki.broadcast_sent
+at: 2026-12-05T20:10:21.826Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:10:21.825Z
+    durationMs: 1001
+    attempts: 1
+---
+id: evt_7panpajlss
+type: wiki.broadcast_sent
+at: 2026-12-05T20:10:51.449Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:10:51.447Z
+    durationMs: 621
+    attempts: 1
+---
+id: evt_h1a3ys4sab
+type: wiki.broadcast_sent
+at: 2026-12-05T20:11:22.204Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:11:22.200Z
+    durationMs: 1369
+    attempts: 1
+---
+id: evt_lxus0c7zci
+type: wiki.broadcast_sent
+at: 2026-12-05T20:11:52.608Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:11:52.604Z
+    durationMs: 1772
+    attempts: 1
+---
+id: evt_vpd9216how
+type: wiki.broadcast_sent
+at: 2026-12-05T20:12:23.479Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:12:23.477Z
+    durationMs: 2638
+    attempts: 1
+---
+id: evt_ice2uiysx8
+type: wiki.broadcast_sent
+at: 2026-12-05T20:12:52.858Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:12:52.857Z
+    durationMs: 2021
+    attempts: 1
+---
+id: evt_vi4uand6ps
+type: wiki.broadcast_sent
+at: 2026-12-05T20:13:22.991Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:13:22.988Z
+    durationMs: 2154
+    attempts: 1
+---
+id: evt_1kar03yg6u
+type: wiki.broadcast_sent
+at: 2026-12-05T20:13:52.500Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:13:52.499Z
+    durationMs: 1664
+    attempts: 1
+---
+id: evt_jsci7mye17
+type: wiki.broadcast_sent
+at: 2026-12-05T20:14:22.741Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:14:22.739Z
+    durationMs: 1904
+    attempts: 1
+---
+id: evt_tykbw4xebu
+type: wiki.broadcast_sent
+at: 2026-12-05T20:14:52.523Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:14:52.523Z
+    durationMs: 1686
+    attempts: 1
+---
+id: evt_6pzhze0qrp
+type: wiki.broadcast_sent
+at: 2026-12-05T20:15:21.548Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:15:21.545Z
+    durationMs: 710
+    attempts: 1
+---
+id: evt_8aqjjif0nk
+type: wiki.broadcast_sent
+at: 2026-12-05T20:15:51.550Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:15:51.550Z
+    durationMs: 712
+    attempts: 1
+---
+id: evt_lot0i5er0y
+type: wiki.broadcast_sent
+at: 2026-12-05T20:16:21.265Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:16:21.261Z
+    durationMs: 426
+    attempts: 1
+---
+id: evt_jqkw2f52f3
+type: wiki.broadcast_sent
+at: 2026-12-05T20:16:51.258Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:16:51.255Z
+    durationMs: 419
+    attempts: 1
+---
+id: evt_ei428h3w5v
+type: wiki.broadcast_sent
+at: 2026-12-05T20:17:21.302Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:17:21.301Z
+    durationMs: 463
+    attempts: 1
+---
+id: evt_c27o32twj9
+type: wiki.broadcast_sent
+at: 2026-12-05T20:17:55.572Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:17:55.529Z
+    durationMs: 2791
+    attempts: 1
+---
+id: evt_xh4cyxme32
+type: wiki.broadcast_sent
+at: 2026-12-05T20:18:24.208Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:18:24.207Z
+    durationMs: 1448
+    attempts: 1
+---
+id: evt_nod9957bxl
+type: wiki.broadcast_sent
+at: 2026-12-05T20:18:54.374Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:18:54.369Z
+    durationMs: 1613
+    attempts: 1
+---
+id: evt_9cb9jjg08q
+type: wiki.broadcast_sent
+at: 2026-12-05T20:19:23.431Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:19:23.426Z
+    durationMs: 665
+    attempts: 1
+---
+id: evt_tru1ro445y
+type: wiki.broadcast_sent
+at: 2026-12-05T20:19:53.347Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:19:53.345Z
+    durationMs: 588
+    attempts: 1
+---
+id: evt_5wjnqhpv5f
+type: wiki.broadcast_sent
+at: 2026-12-05T20:20:23.158Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:20:23.157Z
+    durationMs: 398
+    attempts: 1
+---
+id: evt_v05w64h9zo
+type: wiki.broadcast_sent
+at: 2026-12-05T20:20:53.185Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:20:53.184Z
+    durationMs: 425
+    attempts: 1
+---
+id: evt_67dunkr7va
+type: wiki.broadcast_sent
+at: 2026-12-05T20:21:23.208Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:21:23.206Z
+    durationMs: 446
+    attempts: 1
+---
+id: evt_tnampexup8
+type: wiki.broadcast_sent
+at: 2026-12-05T20:21:53.228Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:21:53.224Z
+    durationMs: 465
+    attempts: 1
+---
+id: evt_z93qd10v2t
+type: wiki.broadcast_sent
+at: 2026-12-05T20:22:23.328Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:22:23.324Z
+    durationMs: 566
+    attempts: 1
+---
+id: evt_2uldhjt5br
+type: wiki.broadcast_sent
+at: 2026-12-05T20:22:53.446Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:22:53.443Z
+    durationMs: 683
+    attempts: 1
+---
+id: evt_cxxsnyjrn5
+type: wiki.broadcast_sent
+at: 2026-12-05T20:23:23.288Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:23:23.286Z
+    durationMs: 524
+    attempts: 1
+---
+id: evt_bqubuywi1d
+type: wiki.broadcast_sent
+at: 2026-12-05T20:23:53.548Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:23:53.546Z
+    durationMs: 785
+    attempts: 1
+---
+id: evt_jvxl58utz4
+type: wiki.broadcast_sent
+at: 2026-12-05T20:24:23.254Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:24:23.251Z
+    durationMs: 491
+    attempts: 1
+---
+id: evt_gynypy8s3p
+type: wiki.broadcast_sent
+at: 2026-12-05T20:24:53.258Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:24:53.257Z
+    durationMs: 495
+    attempts: 1
+---
+id: evt_uy4hqnue41
+type: wiki.broadcast_sent
+at: 2026-12-05T20:25:23.283Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:25:23.282Z
+    durationMs: 519
+    attempts: 1
+---
+id: evt_eg42fwx9g2
+type: wiki.broadcast_sent
+at: 2026-12-05T20:25:53.309Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:25:53.306Z
+    durationMs: 545
+    attempts: 1
+---
+id: evt_wew9f8hw2g
+type: wiki.broadcast_sent
+at: 2026-12-05T20:26:23.310Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:26:23.309Z
+    durationMs: 545
+    attempts: 1
+---
+id: evt_dyrf3s3bpx
+type: wiki.broadcast_sent
+at: 2026-12-05T20:26:53.328Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:26:53.324Z
+    durationMs: 562
+    attempts: 1
+---
+id: evt_yeudrzhe9k
+type: wiki.broadcast_sent
+at: 2026-12-05T20:27:23.665Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:27:23.663Z
+    durationMs: 899
+    attempts: 1
+---
+id: evt_oxlzoa6zma
+type: wiki.broadcast_sent
+at: 2026-12-05T20:27:53.438Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:27:53.437Z
+    durationMs: 672
+    attempts: 1
+---
+id: evt_as6ixh8ee3
+type: wiki.broadcast_sent
+at: 2026-12-05T20:28:23.646Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:28:23.645Z
+    durationMs: 880
+    attempts: 1
+---
+id: evt_6k9ojpsq1m
+type: wiki.broadcast_sent
+at: 2026-12-05T20:28:44.669Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:28:44.664Z
+    durationMs: 2446
+    attempts: 1
+---
+id: evt_pabbxgat2t
+type: wiki.broadcast_sent
+at: 2026-12-05T20:29:13.517Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:29:13.515Z
+    durationMs: 1310
+    attempts: 1
+---
+id: evt_uzrgpjga9w
+type: wiki.broadcast_sent
+at: 2026-12-05T20:29:43.656Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:29:43.599Z
+    durationMs: 1450
+    attempts: 1
+---
+id: evt_2nskztaquj
+type: wiki.broadcast_sent
+at: 2026-12-05T20:30:13.380Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:30:13.379Z
+    durationMs: 1175
+    attempts: 1
+---
+id: evt_na887o5fwa
+type: wiki.broadcast_sent
+at: 2026-12-05T20:30:43.364Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:30:43.362Z
+    durationMs: 1158
+    attempts: 1
+---
+id: evt_fyurhoeiq1
+type: wiki.broadcast_sent
+at: 2026-12-05T20:31:13.394Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:31:13.393Z
+    durationMs: 1188
+    attempts: 1
+---
+id: evt_w1nuxjcbrk
+type: wiki.broadcast_sent
+at: 2026-12-05T20:31:43.409Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:31:43.408Z
+    durationMs: 1204
+    attempts: 1
+---
+id: evt_kddzwow3yn
+type: wiki.broadcast_sent
+at: 2026-12-05T20:32:13.463Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:32:13.457Z
+    durationMs: 1257
+    attempts: 1
+---
+id: evt_devcq3byos
+type: wiki.broadcast_sent
+at: 2026-12-05T20:32:43.395Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:32:43.392Z
+    durationMs: 1188
+    attempts: 1
+---
+id: evt_we6c2wszhl
+type: wiki.broadcast_sent
+at: 2026-12-05T20:33:13.473Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:33:13.471Z
+    durationMs: 1265
+    attempts: 1
+---
+id: evt_b1wmiyxaox
+type: wiki.broadcast_sent
+at: 2026-12-05T20:33:43.460Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:33:43.458Z
+    durationMs: 1252
+    attempts: 1
+---
+id: evt_k0ndupfv2n
+type: wiki.broadcast_sent
+at: 2026-12-05T20:34:13.507Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:34:13.503Z
+    durationMs: 1298
+    attempts: 1
+---
+id: evt_n4wdo0ta4m
+type: wiki.broadcast_sent
+at: 2026-12-05T20:34:43.488Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:34:43.487Z
+    durationMs: 1279
+    attempts: 1
+---
+id: evt_xv1jngtekz
+type: wiki.broadcast_sent
+at: 2026-12-05T20:35:13.855Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:35:13.852Z
+    durationMs: 1645
+    attempts: 1
+---
+id: evt_j2k889w2y5
+type: wiki.broadcast_sent
+at: 2026-12-05T20:35:43.554Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:35:43.553Z
+    durationMs: 1344
+    attempts: 1
+---
+id: evt_70iy0nxrk5
+type: wiki.broadcast_sent
+at: 2026-12-05T20:36:13.548Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:36:13.546Z
+    durationMs: 1337
+    attempts: 1
+---
+id: evt_6t8xagkfsa
+type: wiki.broadcast_sent
+at: 2026-12-05T20:36:43.636Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:36:43.635Z
+    durationMs: 1426
+    attempts: 1
+---
+id: evt_dtdcizq880
+type: wiki.broadcast_sent
+at: 2026-12-05T20:37:13.581Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:37:13.579Z
+    durationMs: 1369
+    attempts: 1
+---
+id: evt_lf8vdjnsah
+type: wiki.broadcast_sent
+at: 2026-12-05T20:37:43.087Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:37:43.084Z
+    durationMs: 875
+    attempts: 1
+---
+id: evt_zdk6wqa13w
+type: wiki.broadcast_sent
+at: 2026-12-05T20:38:12.594Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:38:12.591Z
+    durationMs: 382
+    attempts: 1
+---
+id: evt_uhxmqqk0nz
+type: wiki.broadcast_sent
+at: 2026-12-05T20:38:42.590Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:38:42.586Z
+    durationMs: 377
+    attempts: 1
+---
+id: evt_ilx1a5gfoq
+type: wiki.broadcast_sent
+at: 2026-12-05T20:39:12.649Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:39:12.645Z
+    durationMs: 435
+    attempts: 1
+---
+id: evt_r094clfhti
+type: wiki.broadcast_sent
+at: 2026-12-05T20:39:42.640Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:39:42.639Z
+    durationMs: 426
+    attempts: 1
+---
+id: evt_a94hq90gws
+type: wiki.broadcast_sent
+at: 2026-12-05T20:40:12.667Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:40:12.666Z
+    durationMs: 452
+    attempts: 1
+---
+id: evt_13msa1bytp
+type: wiki.broadcast_sent
+at: 2026-12-05T20:40:42.790Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:40:42.789Z
+    durationMs: 576
+    attempts: 1
+---
+id: evt_2zyhjusn8q
+type: wiki.broadcast_sent
+at: 2026-12-05T20:41:12.735Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:41:12.729Z
+    durationMs: 518
+    attempts: 1
+---
+id: evt_1fip32htv7
+type: wiki.broadcast_sent
+at: 2026-12-05T20:41:42.802Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:41:42.802Z
+    durationMs: 587
+    attempts: 1
+---
+id: evt_asw3dagalv
+type: wiki.broadcast_sent
+at: 2026-12-05T20:42:12.059Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:42:12.052Z
+    durationMs: 2363
+    attempts: 1
+---
+id: evt_rqs2stcuxe
+type: wiki.broadcast_sent
+at: 2026-12-05T20:42:41.027Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:42:41.025Z
+    durationMs: 1353
+    attempts: 1
+---
+id: evt_izcxkhlmpo
+type: wiki.broadcast_sent
+at: 2026-12-05T20:43:10.972Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:43:10.970Z
+    durationMs: 1297
+    attempts: 1
+---
+id: evt_141gfwbh0j
+type: wiki.broadcast_sent
+at: 2026-12-05T20:43:40.936Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:43:40.934Z
+    durationMs: 1261
+    attempts: 1
+---
+id: evt_mwvgn9btb6
+type: wiki.broadcast_sent
+at: 2026-12-05T20:44:10.984Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:44:10.982Z
+    durationMs: 1309
+    attempts: 1
+---
+id: evt_v53qloeaik
+type: wiki.broadcast_sent
+at: 2026-12-05T20:44:40.984Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:44:40.980Z
+    durationMs: 1309
+    attempts: 1
+---
+id: evt_ny91mo8u7q
+type: wiki.broadcast_sent
+at: 2026-12-05T20:45:10.990Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:45:10.987Z
+    durationMs: 1315
+    attempts: 1
+---
+id: evt_yildned8zp
+type: wiki.broadcast_sent
+at: 2026-12-05T20:45:40.013Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:45:40.011Z
+    durationMs: 336
+    attempts: 1
+---
+id: evt_8wr4sspj1g
+type: wiki.broadcast_sent
+at: 2026-12-05T20:46:10.010Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:46:10.007Z
+    durationMs: 333
+    attempts: 1
+---
+id: evt_li2l7q1cr6
+type: wiki.broadcast_sent
+at: 2026-12-05T20:46:40.155Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:46:40.153Z
+    durationMs: 476
+    attempts: 1
+---
+id: evt_kr3kd3piqb
+type: wiki.broadcast_sent
+at: 2026-12-05T20:47:10.057Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:47:10.053Z
+    durationMs: 380
+    attempts: 1
+---
+id: evt_82poloft6y
+type: wiki.broadcast_sent
+at: 2026-12-05T20:47:40.073Z
+actor: null
+payload:
+  event: scheduler:taskExecuted
+  payload:
+    taskName: teammates-schedules
+    scriptPath: schedule-tick.cjs
+    status: completed
+    data:
+      app: teammates
+      beatAt: 2026-12-05T20:47:40.072Z
+    durationMs: 395
+    attempts: 1

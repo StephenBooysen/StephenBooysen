@@ -1,0 +1,26 @@
+---
+id: evt_smp00008
+type: item.created
+at: '2026-10-16T09:36:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-001
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00009
+type: item.created
+at: '2026-10-16T19:12:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-001
+  system: product
+  stage: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true

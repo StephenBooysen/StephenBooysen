@@ -1,0 +1,75 @@
+day: 2026-10-18
+version: 4
+source: '1796475964855:2244'
+builtAt: 2026-12-05T20:42:41.212Z
+facts:
+  - t: 1792281600000
+    k: created
+    item: SMP-DESIGN-003
+    stage: design
+  - t: 1792281600000
+    k: work
+    item: SMP-DESIGN-003
+    who: agent
+  - t: 1792283760000
+    k: work
+    item: SMP-DESIGN-002
+    who: agent
+  - t: 1792283760000
+    k: ask
+    item: SMP-DESIGN-002
+    key: apr_SMP-DESIGN-002
+    type: adr
+  - t: 1792298880000
+    k: created
+    item: SMP-BUILD-001
+    stage: build
+  - t: 1792298880000
+    k: work
+    item: SMP-BUILD-001
+    who: agent
+  - t: 1792316160000
+    k: created
+    item: SMP-PRODUCT-003
+    stage: product
+  - t: 1792316160000
+    k: work
+    item: SMP-PRODUCT-003
+    who: agent
+  - t: 1792333440000
+    k: created
+    item: SMP-ENGINEER-002
+    stage: engineer
+  - t: 1792333440000
+    k: work
+    item: SMP-ENGINEER-002
+    who: agent
+  - t: 1792333440000
+    k: created
+    item: SMP-TEST-001
+    stage: test
+  - t: 1792339200000
+    k: work
+    item: SMP-PR-B1
+    who: agent
+  - t: 1792339200000
+    k: open
+    key: smp_run_038
+    item: SMP-PR-B1
+  - t: 1792350720000
+    k: created
+    item: SMP-DESIGN-004
+    stage: design
+  - t: 1792350720000
+    k: work
+    item: SMP-DESIGN-004
+    who: agent
+  - t: 1792357200000
+    k: work
+    item: SMP-DESIGN-003
+    who: agent
+  - t: 1792357200000
+    k: ask
+    item: SMP-DESIGN-003
+    key: apr_SMP-DESIGN-003
+    type: adr

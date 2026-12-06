@@ -1,0 +1,118 @@
+---
+id: evt_smp00014
+type: item.created
+at: '2026-10-18T00:00:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-003
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00015
+type: approval.requested
+at: '2026-10-18T00:36:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-002
+  system: product
+  approvalId: apr_SMP-DESIGN-002
+  type: adr
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00016
+type: item.created
+at: '2026-10-18T04:48:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-BUILD-001
+  system: product
+  stage: build
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00017
+type: item.created
+at: '2026-10-18T09:36:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PRODUCT-003
+  system: product
+  stage: product
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00018
+type: item.created
+at: '2026-10-18T14:24:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-ENGINEER-002
+  system: product
+  stage: engineer
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00019
+type: item.created
+at: '2026-10-18T14:24:00.000Z'
+actor: system
+payload:
+  itemId: SMP-TEST-001
+  system: product
+  stage: test
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00020
+type: pr.opened
+at: '2026-10-18T16:00:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-PR-B1
+  system: factory
+  runId: smp_run_038
+  repo: web-storefront
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00021
+type: item.created
+at: '2026-10-18T19:12:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-004
+  system: product
+  stage: design
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true
+---
+id: evt_smp00022
+type: approval.requested
+at: '2026-10-18T21:00:00.000Z'
+actor: sample-agent
+payload:
+  itemId: SMP-DESIGN-003
+  system: product
+  approvalId: apr_SMP-DESIGN-003
+  type: adr
+  actorKind: agent
+  actorName: Sample agent
+  sampleHistory: true
+  sampleData: true

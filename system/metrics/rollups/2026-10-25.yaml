@@ -1,0 +1,66 @@
+day: 2026-10-25
+version: 4
+source: '1796475964994:1966'
+builtAt: 2026-12-05T20:42:41.227Z
+facts:
+  - t: 1792908000000
+    k: work
+    item: SMP-DESIGN-006
+    who: agent
+  - t: 1792908000000
+    k: ask
+    item: SMP-DESIGN-006
+    key: apr_SMP-DESIGN-006
+    type: adr
+  - t: 1792912320000
+    k: created
+    item: SMP-DESIGN-007
+    stage: design
+  - t: 1792912320000
+    k: work
+    item: SMP-DESIGN-007
+    who: agent
+  - t: 1792912320000
+    k: created
+    item: SMP-BUILD-005
+    stage: build
+  - t: 1792912320000
+    k: work
+    item: SMP-BUILD-005
+    who: agent
+  - t: 1792938240000
+    k: created
+    item: SMP-PRODUCT-007
+    stage: product
+  - t: 1792938240000
+    k: work
+    item: SMP-PRODUCT-007
+    who: agent
+  - t: 1792944000000
+    k: work
+    item: SMP-PR-B5
+    who: agent
+  - t: 1792944000000
+    k: open
+    key: smp_run_042
+    item: SMP-PR-B5
+  - t: 1792946880000
+    k: created
+    item: SMP-ENGINEER-006
+    stage: engineer
+  - t: 1792946880000
+    k: work
+    item: SMP-ENGINEER-006
+    who: agent
+  - t: 1792946880000
+    k: created
+    item: SMP-TEST-005
+    stage: test
+  - t: 1792961520000
+    k: created
+    item: SMP-PRODUCT-022
+    stage: product
+  - t: 1792961520000
+    k: work
+    item: SMP-PRODUCT-022
+    who: agent

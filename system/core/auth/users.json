@@ -1,0 +1,74 @@
+{
+  "admin@localhost": {
+    "id": "e15ad0100655f1801cb6b346e00bcc32",
+    "email": "admin@localhost",
+    "fullName": "Administrator",
+    "password": "$2b$12$XOj6S51mzx3.lxtDC8bTs.DC2T6MgMnT6sl0/DnHHnhF8GEIwzJHa",
+    "roles": [
+      "admin"
+    ],
+    "createdAt": "2026-12-05T13:06:07.441Z",
+    "lastLogin": null,
+    "isActive": true
+  },
+  "lerato-m@noobly.local": {
+    "id": "0a10c32d49307f58704eacb7554554c3",
+    "email": "lerato-m@noobly.local",
+    "fullName": "Lerato M.",
+    "password": "$2b$12$7LWrptaSQNbI5FETDutHcubdphazVFgDCDifoRoi38KjP62rUYRQO",
+    "roles": [
+      "user"
+    ],
+    "createdAt": "2026-12-05T13:06:09.020Z",
+    "lastLogin": null,
+    "isActive": true
+  },
+  "naledi-k@noobly.local": {
+    "id": "530c9c805c2df136ec092065b199fc0a",
+    "email": "naledi-k@noobly.local",
+    "fullName": "Naledi K.",
+    "password": "$2b$12$aI1g4pXDFZtt8I2vwKYoqu9KQDSxtREkaYeGZqfJ.JkcjzSIWzukm",
+    "roles": [
+      "user"
+    ],
+    "createdAt": "2026-12-05T13:06:09.763Z",
+    "lastLogin": null,
+    "isActive": true
+  },
+  "priya-s@noobly.local": {
+    "id": "a39c666e69783d16f1e41aa020823b43",
+    "email": "priya-s@noobly.local",
+    "fullName": "Priya S.",
+    "password": "$2b$12$qTf6U/FQhvp5yvgIMONCP.Ehxr4Q7fHpEKXiPumewi3awk1Z.A6Gy",
+    "roles": [
+      "user"
+    ],
+    "createdAt": "2026-12-05T13:06:10.384Z",
+    "lastLogin": null,
+    "isActive": true
+  },
+  "stevie@noobly.local": {
+    "id": "102d096c985b9f8543781a5c458bf1f2",
+    "email": "stevie@noobly.local",
+    "fullName": "Stevie",
+    "password": "$2b$12$xgsbLSNjGbg.JKMqCEM7VeP.LhyEqheKrJSUwrsqKuujTL65rD5O6",
+    "roles": [
+      "admin"
+    ],
+    "createdAt": "2026-12-05T13:06:11.018Z",
+    "lastLogin": null,
+    "isActive": true
+  },
+  "thabo-n@noobly.local": {
+    "id": "092f4af3090ada8e18b437097657720b",
+    "email": "thabo-n@noobly.local",
+    "fullName": "Thabo N.",
+    "password": "$2b$12$BObS.1sUjFh97I9E/sZ51ubrA289XuLem7fTABHv4Ngntax506tGy",
+    "roles": [
+      "user"
+    ],
+    "createdAt": "2026-12-05T13:06:11.552Z",
+    "lastLogin": null,
+    "isActive": true
+  }
+}

@@ -1,0 +1,81 @@
+themes:
+  - name: Leverage AI
+  - name: Build once
+  - name: Solve the every day
+portfolios:
+  - id: pfl_96mx538wtd
+    name: Kraal
+    themes:
+      - Leverage AI
+  - id: pfl_sx9colrelv
+    name: NooblyJS Core
+    themes:
+      - Build once
+      - use everywhere
+  - id: pfl_6vque464b4
+    name: NooblyJS Accelerators
+    themes:
+      - Build once
+      - use everywhere
+  - id: pfl_16gax9slon
+    name: NooblyJS Apps
+    themes:
+      - Build once
+      - use everywhere
+      - Solve the every day
+  - id: pfl_byzffwhcwa
+    name: Hero co Cloud Infrastrucuture
+    themes:
+      - Solve the every day
+  - id: pfl_personal
+    name: Personal Suite
+    themes:
+      - Solve the every day
+  - id: pfl_tlb16gkhtf
+    name: Games
+    themes:
+      - Solve the every day
+valueStreams: []
+products:
+  - name: Kraal
+    portfolio: Kraal
+  - name: NooblyJS Core
+    portfolio: NooblyJS Core
+  - name: NooblyJS Platform
+    portfolio: NooblyJS Core
+  - name: Customers accelerator
+    portfolio: NooblyJS Accelerators
+  - name: Payments accelerator
+    portfolio: NooblyJS Accelerators
+  - name: Analytics accelerator
+    portfolio: NooblyJS Accelerators
+  - name: Infrastructure accelerator
+    portfolio: NooblyJS Accelerators
+  - name: AI Factory
+    portfolio: NooblyJS Apps
+  - name: AI Harness
+    portfolio: NooblyJS Apps
+  - name: Blog
+    portfolio: NooblyJS Apps
+  - name: CMS
+    portfolio: NooblyJS Apps
+  - name: Wiki
+    portfolio: NooblyJS Apps
+  - name: AI Desktop
+    portfolio: NooblyJS Apps
+  - name: NooblyJS Cloud
+    portfolio: Hero co Cloud Infrastrucuture
+  - name: Goals and habits
+    portfolio: Personal Suite
+  - name: Learning
+    portfolio: Personal Suite
+  - name: Nourishment
+    portfolio: Personal Suite
+  - name: Exclusivity
+    portfolio: Personal Suite
+  - name: Wealth
+    portfolio: Personal Suite
+  - name: Scenewright
+    portfolio: Games
+  - name: Sandstone Depths
+    portfolio: Games

@@ -1,0 +1,29 @@
+roles:
+  - Product Owner
+  - Architect
+  - Engineer
+  - Tester
+  - DevOps
+  - Approver
+  - Security Lead
+  - Admin
+never_for_teammates:
+  - Approver
+  - Admin
+people:
+  lerato-m:
+    - Product Owner
+    - Approver
+  naledi-k:
+    - Product Owner
+  priya-s:
+    - Engineer
+  stevie:
+    - Admin
+    - Approver
+  thabo-n:
+    - Architect
+    - Approver
+groups: {}
+security_lead: '[PLACEHOLDER]'
+revision: 1

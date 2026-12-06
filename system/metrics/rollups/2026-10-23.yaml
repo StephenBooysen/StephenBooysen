@@ -1,0 +1,13 @@
+day: 2026-10-23
+version: 4
+source: '1796475964946:245'
+builtAt: 2026-12-05T20:42:41.243Z
+facts:
+  - t: 1792774080000
+    k: created
+    item: SMP-DESIGN-005
+    stage: design
+  - t: 1792774080000
+    k: work
+    item: SMP-DESIGN-005
+    who: agent
