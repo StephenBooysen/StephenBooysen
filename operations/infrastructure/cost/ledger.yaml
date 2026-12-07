@@ -1,8 +1,0 @@
----
-{ at: "2026-12-01T00:00:00.000Z", kind: staging, usd: 1230, note: month to date }
----
-{ at: "2026-12-01T00:00:00.000Z", kind: test, usd: 540, note: month to date }
----
-{ at: "2026-12-01T00:00:00.000Z", kind: dev, usd: 270, note: month to date }
----
-{ at: "2026-12-01T00:00:00.000Z", kind: preview, usd: 100, note: month to date }

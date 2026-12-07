@@ -1,205 +1,31 @@
 ---
-id: evt_16ww5odiz2
-type: session.signed_in
-at: 2026-12-07T05:12:37.199Z
+id: evt_gjeh552wyp
+type: person.created
+at: 2026-12-07T19:27:55.650Z
 actor: admin
 payload:
   personId: admin
-  method: dev-login
+  email: admin@localhost
+  accessRole: Viewer
+  source: sign-in
 ---
-id: evt_vrl0vu3aon
-type: drift.sweep_finished
-at: 2026-12-07T05:13:16.070Z
-actor: null
-payload:
-  system: infrastructure
-  checked: 5
-  found: 0
-  summary: 'checked 5 environments for drift: nothing new'
----
-id: evt_ogkwual4am
-type: session.signed_in
-at: 2026-12-07T06:17:20.295Z
-actor: admin
-payload:
-  personId: admin
-  method: dev-login
----
-id: evt_3ux6xj30nh
-type: catalogue.portfolio_renamed
-at: 2026-12-07T06:18:23.490Z
-actor: admin
-payload:
-  system: product
-  from: Hero co Cloud Infrastrucuture
-  portfolio: Kombuis Co Cloud Infrastructure
-  summary: renamed the portfolio Hero co Cloud Infrastrucuture to Kombuis Co Cloud Infrastructure
----
-id: evt_4f7yx8dc3y
-type: catalogue.portfolio_renamed
-at: 2026-12-07T06:19:40.479Z
-actor: admin
-payload:
-  system: product
-  from: Personal Suite
-  portfolio: Leef Co Life Management Tool
-  summary: renamed the portfolio Personal Suite to Leef Co Life Management Tool
----
-id: evt_rtu13q2kgx
-type: catalogue.product_renamed
-at: 2026-12-07T06:20:11.875Z
-actor: admin
-payload:
-  system: product
-  from: Nourishment
-  product: Kos - Fasting, Food etc
-  refiled: 0
-  summary: renamed the product Nourishment to Kos - Fasting, Food etc
----
-id: evt_14uwcypfta
-type: catalogue.product_renamed
-at: 2026-12-07T06:20:35.527Z
-actor: admin
-payload:
-  system: product
-  from: Learning
-  product: Leer - Learning and understanding
-  refiled: 0
-  summary: renamed the product Learning to Leer - Learning and understanding
----
-id: evt_tnit2rqdyx
-type: catalogue.product_renamed
-at: 2026-12-07T06:20:53.286Z
-actor: admin
-payload:
-  system: product
-  from: Wealth
-  product: Geld - Wealth Management
-  refiled: 0
-  summary: renamed the product Wealth to Geld - Wealth Management
----
-id: evt_4y5zbki2yb
-type: catalogue.product_renamed
-at: 2026-12-07T06:21:08.206Z
-actor: admin
-payload:
-  system: product
-  from: Goals and habits
-  product: Rugting - Goals and habits
-  refiled: 0
-  summary: renamed the product Goals and habits to Rugting - Goals and habits
----
-id: evt_mow93rrwe9
-type: catalogue.product_removed
-at: 2026-12-07T06:21:15.475Z
-actor: admin
-payload:
-  system: product
-  product: Exclusivity
-  summary: removed the product Exclusivity
----
-id: evt_yseovn65rg
-type: catalogue.product_added
-at: 2026-12-07T06:22:05.801Z
-actor: admin
-payload:
-  system: product
-  product: Omgee - Caring for your environment
-  portfolio: Leef Co Life Management Tool
-  valueStream: null
-  summary: added the product Omgee - Caring for your environment to Leef Co Life Management Tool
----
-id: evt_0toblt5ete
-type: catalogue.portfolio_renamed
-at: 2026-12-07T06:22:46.566Z
-actor: admin
-payload:
-  system: product
-  from: Games
-  portfolio: Spee Co The retro games solution
-  summary: renamed the portfolio Games to Spee Co The retro games solution
----
-id: evt_08knyhxnz9
-type: catalogue.portfolio_renamed
-at: 2026-12-07T06:22:53.736Z
-actor: admin
-payload:
-  system: product
-  from: Spee Co The retro games solution
-  portfolio: Speel Co The retro games solution
-  summary: renamed the portfolio Spee Co The retro games solution to Speel Co The retro games solution
----
-id: evt_ukxiko94ef
-type: catalogue.portfolio_renamed
-at: 2026-12-07T06:38:45.362Z
-actor: admin
-payload:
-  system: product
-  from: Kraal
-  portfolio: Kraal Co
-  summary: renamed the portfolio Kraal to Kraal Co
----
-id: evt_ruepi0i5qr
-type: catalogue.value_stream_added
-at: 2026-12-07T06:49:54.045Z
-actor: admin
-payload:
-  system: product
-  valueStream: Authentication
-  portfolio: NooblyJS Core
-  summary: added the value stream Authentication to NooblyJS Core
----
-id: evt_codbz91q01
-type: strategy.document_created
-at: 2026-12-07T07:05:13.762Z
-actor: admin
-payload:
-  system: product
-  id: std_32rovatf56
-  kind: vision
-  name: After work shoppier
-  summary: started the vision "After work shoppier"
----
-id: evt_psxgqkyxa2
+id: evt_7ldrjugpac
 type: profile.onboarded
-at: 2026-12-07T07:08:13.680Z
+at: 2026-12-07T19:28:08.751Z
 actor: admin
 payload:
   personId: admin
-  workRole: product-manager
+  workRole: architect
   teams: []
   changedRole: false
 ---
-id: evt_mtlcrzg95o
-type: session.signed_out
-at: 2026-12-07T07:09:21.413Z
+id: evt_u1avyzgldf
+type: profile.first_week_progressed
+at: 2026-12-07T19:28:08.821Z
 actor: admin
 payload:
   personId: admin
----
-id: evt_v47dfad989
-type: session.signed_in
-at: 2026-12-07T07:09:23.675Z
-actor: stevie
-payload:
-  personId: stevie
-  method: dev-login
----
-id: evt_s2t85d3nva
-type: profile.onboarded
-at: 2026-12-07T07:09:41.652Z
-actor: stevie
-payload:
-  personId: stevie
-  workRole: product-manager
-  teams:
-    - platform-team
-  changedRole: true
----
-id: evt_oyhltkyxup
-type: session.signed_in
-at: 2026-12-07T07:41:22.795Z
-actor: stevie
-payload:
-  personId: stevie
-  method: dev-login
+  tasks:
+    - pick-role-and-teams
+  done: 1
+  total: 1

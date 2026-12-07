@@ -1,3 +1,2 @@
-# The Product Factory's monthly agent budget, for development. When the platform shares its budgets
-# (NooblyJS Phase 9), that one is used instead. Sample figure from the PRD-031 seed story.
+# The Product Factory's monthly agent budget when it runs on its own. Hosted in Kraal, Platform's budget is used.
 monthlyUsd: 1500

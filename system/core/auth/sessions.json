@@ -1,1 +1,28 @@
-{}
+{
+  "57b0b8b3f96aeeebbc660c66652e8670a798286dc0fd01a63c9327bf6b38ad48": {
+    "token": "57b0b8b3f96aeeebbc660c66652e8670a798286dc0fd01a63c9327bf6b38ad48",
+    "userId": "07a12e6f4f5063826fbd206e965ddd2d",
+    "email": "admin@localhost",
+    "fullName": "Administrator",
+    "roles": [
+      "admin"
+    ],
+    "createdAt": "2026-12-07T19:27:54.080Z",
+    "expiresAt": "2026-12-08T19:27:54.080Z",
+    "epoch": 0,
+    "lastSeenAt": 1796671674080
+  },
+  "73502f0eedf4c33b898b884e9652e62bd33ef46a9f8d7cff5c9370565c1392fd": {
+    "token": "73502f0eedf4c33b898b884e9652e62bd33ef46a9f8d7cff5c9370565c1392fd",
+    "userId": "07a12e6f4f5063826fbd206e965ddd2d",
+    "email": "admin@localhost",
+    "fullName": "Administrator",
+    "roles": [
+      "admin"
+    ],
+    "createdAt": "2026-12-07T19:29:38.073Z",
+    "expiresAt": "2026-12-08T19:29:38.073Z",
+    "epoch": 0,
+    "lastSeenAt": 1796671778073
+  }
+}

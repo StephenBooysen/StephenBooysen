@@ -1,3 +1,65 @@
-2026-12-07T05:12:15.782Z - INFO - codespaces-94fa7c - mounted teammates at /teammates (data: /workspaces/codespaces-blank/StephenBooysen/teams/teammates)
-2026-12-07T06:17:10.397Z - INFO - codespaces-94fa7c - mounted teammates at /teammates (data: /workspaces/codespaces-blank/StephenBooysen/teams/teammates)
-2026-12-07T07:41:08.267Z - INFO - codespaces-94fa7c - mounted teammates at /teammates (data: /workspaces/codespaces-blank/StephenBooysen/teams/teammates)
+2026-12-07T19:27:29.450Z - INFO - stephen-air - mounted teammates at /teammates (data: /home/stephen/Code/StephenBooysen/teams/teammates)
+2026-12-07T19:27:32.981Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:28:03.078Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:28:33.150Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:29:03.202Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:29:08.912Z - INFO - stephen-air - mounted teammates at /teammates (data: /home/stephen/Code/StephenBooysen/teams/teammates)
+2026-12-07T19:29:13.008Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:29:43.107Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:30:13.334Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:30:43.263Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:31:13.314Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:31:42.268Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:32:12.278Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:32:42.314Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:33:12.324Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:33:42.335Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:34:12.400Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:34:42.699Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:35:13.911Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:35:43.843Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:36:12.751Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:36:42.810Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T19:37:12.897Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js

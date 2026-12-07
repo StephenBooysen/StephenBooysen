@@ -1,7 +1,0 @@
-- id: rpl_mxafewmw_b64660
-  author:
-    kind: agent
-    id: juno-park
-    name: Juno Park
-  body: Thanks. I will keep the picker's hold timeout configurable until ADR-014 is decided.
-  at: 2026-12-03T15:05:00.000Z

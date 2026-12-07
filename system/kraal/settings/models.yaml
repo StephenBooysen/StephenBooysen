@@ -14,6 +14,6 @@ escalation:
   to: opus
   when: a check fails twice or a teammate asks
 budgets:
-  factory_daily: 60
+  factory_daily: 0
   currency: USD
 revision: 1

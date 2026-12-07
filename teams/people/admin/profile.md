@@ -1,6 +1,6 @@
 ---
 person: admin
-workRole: product-manager
+workRole: architect
 teams: []
 tools: {}
 notifications:
@@ -9,12 +9,12 @@ notifications:
 onboarding:
   completed: true
   skipped: false
-  completedAt: 2026-12-05T16:22:22.801Z
-updatedAt: 2026-12-07T07:08:13.677Z
+  completedAt: 2026-12-07T19:28:08.735Z
+updatedAt: 2026-12-07T19:28:08.792Z
 firstWeek:
   done:
     pick-role-and-teams:
-      at: 2026-12-05T16:22:22.820Z
+      at: 2026-12-07T19:28:08.751Z
       event: profile.onboarded
 ---
 

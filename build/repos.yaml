@@ -1,5 +1,0 @@
-# Which folder is which repository (NooblyJS Phase 7). A work item names a repository; this file says where it is.
-#   name: folder (relative to this file, or absolute) or a clone URL
-# A work item whose repository is not listed here starts nothing: it waits, and says so.
-# Only the demo repository is set up. The real ones arrive with GitHub (NooblyJS Phase 12) [PLACEHOLDER].
-web-storefront: repos/web-storefront

@@ -1,86 +1,58 @@
-2026-12-07T05:12:15.246Z - INFO - codespaces-94fa7c - Sign-in method: local (+ development person picker)
-2026-12-07T05:12:15.379Z - WARN - codespaces-94fa7c - kraal: KRAAL_TOKEN_SECRET is not set, so factory tokens last until this process stops (development only).
-2026-12-07T05:12:15.394Z - INFO - codespaces-94fa7c - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
-2026-12-07T05:12:15.531Z - INFO - codespaces-94fa7c - mounted product at /product
-2026-12-07T05:12:15.546Z - INFO - codespaces-94fa7c - mounted design at /design
-2026-12-07T05:12:15.556Z - ERROR - codespaces-94fa7c - could not mount nooblyjs-ai-factory at /factory: Cannot find package 'nooblyjs-core' imported from /workspaces/codespaces-blank/nooblyjs-apps/nooblyjs-apps-ai-harness/src/config/defaults.js
-2026-12-07T05:12:15.576Z - INFO - codespaces-94fa7c - mounted security at /security
-2026-12-07T05:12:15.597Z - INFO - codespaces-94fa7c - mounted operations at /operations
-2026-12-07T05:12:15.788Z - INFO - codespaces-94fa7c - mounted teammates at /teammates
-2026-12-07T05:12:15.790Z - ERROR - codespaces-94fa7c - could not mount nooblyjs-ai-knowledge at /wiki: Cannot find package 'nooblyjs-ai-knowledge' imported from /workspaces/codespaces-blank/kraalco-coza/src/hosted-apps.js
-2026-12-07T05:12:15.851Z - INFO - codespaces-94fa7c - mounted infrastructure at /infrastructure
-2026-12-07T05:12:15.854Z - INFO - codespaces-94fa7c - [Startup] ✓ noobly:mount ready in 608ms
-2026-12-07T05:12:15.884Z - INFO - codespaces-94fa7c - Kraal is listening on http://127.0.0.1:11001 (data: /workspaces/codespaces-blank/StephenBooysen)
-2026-12-07T05:12:15.885Z - INFO - codespaces-94fa7c - Development sign-in is on: /login shows the person picker.
-2026-12-07T05:12:16.385Z - INFO - codespaces-94fa7c - ==============================================================================
-2026-12-07T05:12:16.385Z - INFO - codespaces-94fa7c -   STARTUP PROFILE
-2026-12-07T05:12:16.385Z - INFO - codespaces-94fa7c - ==============================================================================
-2026-12-07T05:12:16.385Z - INFO - codespaces-94fa7c -   modules loaded + logger ready                  1.23s
-2026-12-07T05:12:16.385Z - INFO - codespaces-94fa7c -   core services + sign-in ready                  1.39s
-2026-12-07T05:12:16.385Z - INFO - codespaces-94fa7c -   port bound                                     2.03s
-2026-12-07T05:12:16.385Z - INFO - codespaces-94fa7c -   last startup task settled                      2.00s
-2026-12-07T05:12:16.386Z - INFO - codespaces-94fa7c - ------------------------------------------------------------------------------
-2026-12-07T05:12:16.386Z - INFO - codespaces-94fa7c -   TASK                                    STATE        STARTED    DURATION
-2026-12-07T05:12:16.386Z - INFO - codespaces-94fa7c - + noobly:mount                            ready          1.40s       608ms
-2026-12-07T05:12:16.386Z - INFO - codespaces-94fa7c - ------------------------------------------------------------------------------
-2026-12-07T05:12:16.386Z - INFO - codespaces-94fa7c -   Slowest: noobly:mount 608ms
-2026-12-07T05:12:16.386Z - INFO - codespaces-94fa7c -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
-2026-12-07T05:12:16.386Z - INFO - codespaces-94fa7c -   Live profile: GET /api/startup
-2026-12-07T05:12:16.386Z - INFO - codespaces-94fa7c - ==============================================================================
-2026-12-07T06:17:10.028Z - INFO - codespaces-94fa7c - Sign-in method: local (+ development person picker)
-2026-12-07T06:17:10.144Z - WARN - codespaces-94fa7c - kraal: KRAAL_TOKEN_SECRET is not set, so factory tokens last until this process stops (development only).
-2026-12-07T06:17:10.155Z - INFO - codespaces-94fa7c - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
-2026-12-07T06:17:10.250Z - INFO - codespaces-94fa7c - mounted product at /product
-2026-12-07T06:17:10.260Z - INFO - codespaces-94fa7c - mounted design at /design
-2026-12-07T06:17:10.265Z - ERROR - codespaces-94fa7c - could not mount nooblyjs-ai-factory at /factory: Cannot find package 'nooblyjs-core' imported from /workspaces/codespaces-blank/nooblyjs-apps/nooblyjs-apps-ai-harness/src/config/defaults.js
-2026-12-07T06:17:10.278Z - INFO - codespaces-94fa7c - mounted security at /security
-2026-12-07T06:17:10.295Z - INFO - codespaces-94fa7c - mounted operations at /operations
-2026-12-07T06:17:10.398Z - INFO - codespaces-94fa7c - mounted teammates at /teammates
-2026-12-07T06:17:10.399Z - ERROR - codespaces-94fa7c - could not mount nooblyjs-ai-knowledge at /wiki: Cannot find package 'nooblyjs-ai-knowledge' imported from /workspaces/codespaces-blank/kraalco-coza/src/hosted-apps.js
-2026-12-07T06:17:10.425Z - INFO - codespaces-94fa7c - mounted infrastructure at /infrastructure
-2026-12-07T06:17:10.426Z - INFO - codespaces-94fa7c - [Startup] ✓ noobly:mount ready in 397ms
-2026-12-07T06:17:10.432Z - INFO - codespaces-94fa7c - Kraal is listening on http://127.0.0.1:11001 (data: /workspaces/codespaces-blank/StephenBooysen)
-2026-12-07T06:17:10.432Z - INFO - codespaces-94fa7c - Development sign-in is on: /login shows the person picker.
-2026-12-07T06:17:10.933Z - INFO - codespaces-94fa7c - ==============================================================================
-2026-12-07T06:17:10.933Z - INFO - codespaces-94fa7c -   STARTUP PROFILE
-2026-12-07T06:17:10.933Z - INFO - codespaces-94fa7c - ==============================================================================
-2026-12-07T06:17:10.933Z - INFO - codespaces-94fa7c -   modules loaded + logger ready                  643ms
-2026-12-07T06:17:10.933Z - INFO - codespaces-94fa7c -   core services + sign-in ready                  764ms
-2026-12-07T06:17:10.933Z - INFO - codespaces-94fa7c -   port bound                                     1.17s
-2026-12-07T06:17:10.933Z - INFO - codespaces-94fa7c -   last startup task settled                      1.16s
-2026-12-07T06:17:10.933Z - INFO - codespaces-94fa7c - ------------------------------------------------------------------------------
-2026-12-07T06:17:10.933Z - INFO - codespaces-94fa7c -   TASK                                    STATE        STARTED    DURATION
-2026-12-07T06:17:10.934Z - INFO - codespaces-94fa7c - + noobly:mount                            ready          764ms       397ms
-2026-12-07T06:17:10.934Z - INFO - codespaces-94fa7c - ------------------------------------------------------------------------------
-2026-12-07T06:17:10.934Z - INFO - codespaces-94fa7c -   Slowest: noobly:mount 397ms
-2026-12-07T06:17:10.934Z - INFO - codespaces-94fa7c -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
-2026-12-07T06:17:10.934Z - INFO - codespaces-94fa7c -   Live profile: GET /api/startup
-2026-12-07T06:17:10.934Z - INFO - codespaces-94fa7c - ==============================================================================
-2026-12-07T07:41:07.799Z - INFO - codespaces-94fa7c - Sign-in method: local (+ development person picker)
-2026-12-07T07:41:07.940Z - WARN - codespaces-94fa7c - kraal: KRAAL_TOKEN_SECRET is not set, so factory tokens last until this process stops (development only).
-2026-12-07T07:41:07.964Z - INFO - codespaces-94fa7c - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so only the /dev/teams simulator can reach it
-2026-12-07T07:41:08.083Z - INFO - codespaces-94fa7c - mounted product at /product
-2026-12-07T07:41:08.093Z - INFO - codespaces-94fa7c - mounted design at /design
-2026-12-07T07:41:08.105Z - ERROR - codespaces-94fa7c - could not mount nooblyjs-ai-factory at /factory: Cannot find package 'nooblyjs-core' imported from /workspaces/codespaces-blank/nooblyjs-apps/nooblyjs-apps-ai-harness/src/config/defaults.js
-2026-12-07T07:41:08.121Z - INFO - codespaces-94fa7c - mounted security at /security
-2026-12-07T07:41:08.141Z - INFO - codespaces-94fa7c - mounted operations at /operations
-2026-12-07T07:41:08.268Z - INFO - codespaces-94fa7c - mounted teammates at /teammates
-2026-12-07T07:41:08.293Z - INFO - codespaces-94fa7c - mounted infrastructure at /infrastructure
-2026-12-07T07:41:08.294Z - INFO - codespaces-94fa7c - [Startup] ✓ noobly:mount ready in 494ms
-2026-12-07T07:41:08.303Z - INFO - codespaces-94fa7c - Kraal is listening on http://127.0.0.1:11001 (data: /workspaces/codespaces-blank/StephenBooysen)
-2026-12-07T07:41:08.303Z - INFO - codespaces-94fa7c - Development sign-in is on: /login shows the person picker.
-2026-12-07T07:41:08.804Z - INFO - codespaces-94fa7c - ==============================================================================
-2026-12-07T07:41:08.804Z - INFO - codespaces-94fa7c -   STARTUP PROFILE
-2026-12-07T07:41:08.804Z - INFO - codespaces-94fa7c - ==============================================================================
-2026-12-07T07:41:08.804Z - INFO - codespaces-94fa7c -   modules loaded + logger ready                  577ms
-2026-12-07T07:41:08.804Z - INFO - codespaces-94fa7c -   core services + sign-in ready                  720ms
-2026-12-07T07:41:08.804Z - INFO - codespaces-94fa7c -   port bound                                     1.22s
-2026-12-07T07:41:08.805Z - INFO - codespaces-94fa7c -   last startup task settled                      1.21s
-2026-12-07T07:41:08.805Z - INFO - codespaces-94fa7c - ------------------------------------------------------------------------------
-2026-12-07T07:41:08.805Z - INFO - codespaces-94fa7c -   TASK                                    STATE        STARTED    DURATION
-2026-12-07T07:41:08.805Z - INFO - codespaces-94fa7c - + noobly:mount                            ready          720ms       494ms
-2026-12-07T07:41:08.805Z - INFO - codespaces-94fa7c - ------------------------------------------------------------------------------
-2026-12-07T07:41:08.805Z - INFO - codespaces-94fa7c -   Slowest: noobly:mount 494ms
-2026-12-07T07:41:08.805Z - INFO - codespaces-94fa7c -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
-2026-12-07T07:41:08.805Z - INFO - codespaces-94fa7c -   Live profile: GET /api/startup
-2026-12-07T07:41:08.805Z - INFO - codespaces-94fa7c - ==============================================================================
+2026-12-07T19:27:26.858Z - INFO - stephen-air - wrote the seed into /home/stephen/Code/StephenBooysen (16 files)
+2026-12-07T19:27:27.288Z - INFO - stephen-air - AI service: claude-code (the claude command on this computer)
+2026-12-07T19:27:27.832Z - INFO - stephen-air - Sign-in method: local
+2026-12-07T19:27:28.004Z - WARN - stephen-air - kraal: KRAAL_TOKEN_SECRET is not set, so factory tokens last until this process stops (development only).
+2026-12-07T19:27:28.016Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so Microsoft Teams is unavailable
+2026-12-07T19:27:28.253Z - INFO - stephen-air - mounted product at /product
+2026-12-07T19:27:28.303Z - INFO - stephen-air - mounted design at /design
+2026-12-07T19:27:28.611Z - ERROR - stephen-air - could not mount nooblyjs-ai-factory at /factory: Cannot find package 'nooblyjs-core' imported from /home/stephen/Code/nooblyjs-apps/nooblyjs-apps-ai-harness/src/core/events.js
+2026-12-07T19:27:28.672Z - INFO - stephen-air - mounted security at /security
+2026-12-07T19:27:28.742Z - INFO - stephen-air - mounted operations at /operations
+2026-12-07T19:27:29.453Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-07T19:27:29.614Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-07T19:27:29.617Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 1.78s
+2026-12-07T19:27:29.637Z - INFO - stephen-air - Kraal is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/StephenBooysen)
+2026-12-07T19:27:30.137Z - INFO - stephen-air - ==============================================================================
+2026-12-07T19:27:30.138Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-07T19:27:30.138Z - INFO - stephen-air - ==============================================================================
+2026-12-07T19:27:30.138Z - INFO - stephen-air -   modules loaded + logger ready                  1.59s
+2026-12-07T19:27:30.138Z - INFO - stephen-air -   core services + sign-in ready                  2.57s
+2026-12-07T19:27:30.138Z - INFO - stephen-air -   port bound                                     4.37s
+2026-12-07T19:27:30.138Z - INFO - stephen-air -   last startup task settled                      4.35s
+2026-12-07T19:27:30.138Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-07T19:27:30.139Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-07T19:27:30.139Z - INFO - stephen-air - + noobly:mount                            ready          2.57s       1.78s
+2026-12-07T19:27:30.139Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-07T19:27:30.139Z - INFO - stephen-air -   Slowest: noobly:mount 1.78s
+2026-12-07T19:27:30.139Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-07T19:27:30.139Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-07T19:27:30.139Z - INFO - stephen-air - ==============================================================================
+2026-12-07T19:27:55.653Z - INFO - stephen-air - created the Kraal record for admin@localhost (admin, Viewer) on first sign-in
+2026-12-07T19:29:07.346Z - INFO - stephen-air - AI service: claude-code (the claude command on this computer)
+2026-12-07T19:29:07.507Z - INFO - stephen-air - Sign-in method: local
+2026-12-07T19:29:07.780Z - WARN - stephen-air - kraal: KRAAL_TOKEN_SECRET is not set, so factory tokens last until this process stops (development only).
+2026-12-07T19:29:07.859Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so Microsoft Teams is unavailable
+2026-12-07T19:29:08.192Z - INFO - stephen-air - mounted product at /product
+2026-12-07T19:29:08.238Z - INFO - stephen-air - mounted design at /design
+2026-12-07T19:29:08.615Z - ERROR - stephen-air - could not mount nooblyjs-ai-factory at /factory: Cannot find package 'nooblyjs-core' imported from /home/stephen/Code/nooblyjs-apps/nooblyjs-apps-ai-harness/src/core/events.js
+2026-12-07T19:29:08.664Z - INFO - stephen-air - mounted security at /security
+2026-12-07T19:29:08.704Z - INFO - stephen-air - mounted operations at /operations
+2026-12-07T19:29:08.914Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-07T19:29:08.943Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-07T19:29:08.945Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 1.44s
+2026-12-07T19:29:08.957Z - INFO - stephen-air - Kraal is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/StephenBooysen)
+2026-12-07T19:29:09.459Z - INFO - stephen-air - ==============================================================================
+2026-12-07T19:29:09.459Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-07T19:29:09.460Z - INFO - stephen-air - ==============================================================================
+2026-12-07T19:29:09.460Z - INFO - stephen-air -   modules loaded + logger ready                  1.28s
+2026-12-07T19:29:09.460Z - INFO - stephen-air -   core services + sign-in ready                  1.79s
+2026-12-07T19:29:09.460Z - INFO - stephen-air -   port bound                                     3.24s
+2026-12-07T19:29:09.461Z - INFO - stephen-air -   last startup task settled                      3.22s
+2026-12-07T19:29:09.461Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-07T19:29:09.461Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-07T19:29:09.461Z - INFO - stephen-air - + noobly:mount                            ready          1.79s       1.44s
+2026-12-07T19:29:09.461Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-07T19:29:09.461Z - INFO - stephen-air -   Slowest: noobly:mount 1.44s
+2026-12-07T19:29:09.461Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-07T19:29:09.461Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-07T19:29:09.461Z - INFO - stephen-air - ==============================================================================

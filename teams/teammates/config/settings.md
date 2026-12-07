@@ -1,23 +1,14 @@
 ---
 owner:
-  id: stevie
-  name: Stevie
+  id: null
+  name: '[PLACEHOLDER]'
   title: Team owner
 budgets:
   week: 2100
   month: 9000
   quarter: 26000
 costCentres:
-  - Support
-  - Growth
-  - Sales
-  - Sales ops
-  - Web
-  - Platform
-  - Operations
-  - Delivery squad
-  - Checkout squad
-  - Platform team
+  - '[PLACEHOLDER]'
 billing:
   currency: USD
   tokensPerHour: 300000

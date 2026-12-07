@@ -1,5 +1,5 @@
 edition: standard
-instance_name: Acme Retail factory
+instance_name: '[PLACEHOLDER]'
 folder:
   products: products
   commons: commons
