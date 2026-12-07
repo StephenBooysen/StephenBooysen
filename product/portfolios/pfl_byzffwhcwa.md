@@ -1,7 +1,7 @@
 ---
 id: pfl_byzffwhcwa
 kind: portfolio
-name: Hero co Cloud Infrastrucuture
+name: Kombuis Co Cloud Infrastructure
 version: 1
 template: 1
 createdAt: 2026-12-06T03:42:25.535Z

@@ -1,14 +1,15 @@
 ---
 id: pfl_personal
 kind: portfolio
-name: Personal Suite
+name: Leef Co Life Management Tool
 version: 1
 template: 1
-createdAt: '2026-12-06T09:00:00.000Z'
+createdAt: 2026-12-06T09:00:00.000Z
 createdBy: null
-updatedAt: '2026-12-06T09:00:00.000Z'
+updatedAt: 2026-12-06T09:00:00.000Z
 updatedBy: null
 ---
+
 ## Key Partners
 
 None. Each app is local-first and needs no external infrastructure.

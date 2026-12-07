@@ -4,7 +4,7 @@ themes:
   - name: Solve the every day
 portfolios:
   - id: pfl_96mx538wtd
-    name: Kraal
+    name: Kraal Co
     themes:
       - Leverage AI
   - id: pfl_sx9colrelv
@@ -24,21 +24,24 @@ portfolios:
       - use everywhere
       - Solve the every day
   - id: pfl_byzffwhcwa
-    name: Hero co Cloud Infrastrucuture
+    name: Kombuis Co Cloud Infrastructure
     themes:
       - Solve the every day
   - id: pfl_personal
-    name: Personal Suite
+    name: Leef Co Life Management Tool
     themes:
       - Solve the every day
   - id: pfl_tlb16gkhtf
-    name: Games
+    name: Speel Co The retro games solution
     themes:
       - Solve the every day
-valueStreams: []
+valueStreams:
+  - id: vs_j2zpjvf26m
+    name: Authentication
+    portfolio: NooblyJS Core
 products:
   - name: Kraal
-    portfolio: Kraal
+    portfolio: Kraal Co
   - name: NooblyJS Core
     portfolio: NooblyJS Core
   - name: NooblyJS Platform
@@ -64,18 +67,18 @@ products:
   - name: AI Desktop
     portfolio: NooblyJS Apps
   - name: NooblyJS Cloud
-    portfolio: Hero co Cloud Infrastrucuture
-  - name: Goals and habits
-    portfolio: Personal Suite
-  - name: Learning
-    portfolio: Personal Suite
-  - name: Nourishment
-    portfolio: Personal Suite
-  - name: Exclusivity
-    portfolio: Personal Suite
-  - name: Wealth
-    portfolio: Personal Suite
+    portfolio: Kombuis Co Cloud Infrastructure
+  - name: Rugting - Goals and habits
+    portfolio: Leef Co Life Management Tool
+  - name: Leer - Learning and understanding
+    portfolio: Leef Co Life Management Tool
+  - name: Kos - Fasting, Food etc
+    portfolio: Leef Co Life Management Tool
+  - name: Geld - Wealth Management
+    portfolio: Leef Co Life Management Tool
   - name: Scenewright
-    portfolio: Games
+    portfolio: Speel Co The retro games solution
   - name: Sandstone Depths
-    portfolio: Games
+    portfolio: Speel Co The retro games solution
+  - name: Omgee - Caring for your environment
+    portfolio: Leef Co Life Management Tool

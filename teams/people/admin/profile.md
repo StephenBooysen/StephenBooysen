@@ -10,7 +10,7 @@ onboarding:
   completed: true
   skipped: false
   completedAt: 2026-12-05T16:22:22.801Z
-updatedAt: 2026-12-05T16:22:22.845Z
+updatedAt: 2026-12-07T07:08:13.677Z
 firstWeek:
   done:
     pick-role-and-teams:
