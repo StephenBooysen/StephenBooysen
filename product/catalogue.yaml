@@ -1,5 +1,89 @@
-# Strategic themes, portfolios, value streams and products. Add them on the Portfolios page.
-themes: []
-portfolios: []
-valueStreams: []
-products: []
+themes:
+  - name: Leverage AI
+    description: Make sure everything I build leverages or is built using AI
+  - name: Do no harm
+    description: Ensure whatever you build never does harm
+portfolios:
+  - id: pfl_iyaohuslq0
+    name: Kraal Co
+    description: Our Software Factory
+valueStreams:
+  - id: vs_vgzg0z2cud
+    name: Create a Product
+    portfolio: Kraal Co
+products:
+  - name: Product Management
+    portfolio: Kraal Co
+    valueStream: Create a Product
+  - name: Design
+    portfolio: Kraal Co
+  - name: Build
+    portfolio: Kraal Co
+  - name: Deployment
+    portfolio: Kraal Co
+  - name: Support
+    portfolio: Kraal Co
+  - name: Security
+    portfolio: Kraal Co
+epics:
+  - id: EPIC-001
+    kind: epic
+    name: Product Management Capability
+    portfolio: Kraal Co
+    valueStream: Create a Product
+  - id: EPIC-002
+    kind: epic
+    name: Product Design Capability
+    portfolio: Kraal Co
+    valueStream: Create a Product
+  - id: EPIC-003
+    kind: epic
+    name: Build Capability
+    portfolio: Kraal Co
+    valueStream: Create a Product
+  - id: EPIC-004
+    kind: epic
+    name: Deployment Capability
+    portfolio: Kraal Co
+    valueStream: Create a Product
+  - id: EPIC-005
+    kind: epic
+    name: Security Capability
+    portfolio: Kraal Co
+    valueStream: Create a Product
+  - id: EPIC-006
+    kind: epic
+    name: Support Capability
+    portfolio: Kraal Co
+    valueStream: Create a Product
+features:
+  - id: FEAT-001
+    name: Portfolio Management
+    epic: EPIC-001
+  - id: FEAT-002
+    name: Roadmaps
+    epic: EPIC-001
+  - id: FEAT-003
+    name: Feedback
+    epic: EPIC-001
+  - id: FEAT-004
+    name: Ideas
+    epic: EPIC-001
+  - id: FEAT-005
+    name: Product
+    epic: EPIC-001
+  - id: FEAT-006
+    name: Specification Design
+    epic: EPIC-001
+  - id: FEAT-007
+    name: UX Design
+    epic: EPIC-001
+  - id: FEAT-008
+    name: UI Design
+    epic: EPIC-001
+  - id: FEAT-009
+    name: Reviewing
+    epic: EPIC-001
+  - id: FEAT-010
+    name: Handoffs
+    epic: EPIC-001

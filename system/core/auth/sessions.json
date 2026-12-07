@@ -24,5 +24,31 @@
     "expiresAt": "2026-12-08T19:29:38.073Z",
     "epoch": 0,
     "lastSeenAt": 1796671778073
+  },
+  "63cc94c4341f0a4f5870ee508eb75bc3e030022d93e87d2f02ccaade04854b89": {
+    "token": "63cc94c4341f0a4f5870ee508eb75bc3e030022d93e87d2f02ccaade04854b89",
+    "userId": "07a12e6f4f5063826fbd206e965ddd2d",
+    "email": "admin@localhost",
+    "fullName": "Administrator",
+    "roles": [
+      "admin"
+    ],
+    "createdAt": "2026-12-07T19:38:21.957Z",
+    "expiresAt": "2026-12-08T19:38:21.957Z",
+    "epoch": 0,
+    "lastSeenAt": 1796672301957
+  },
+  "c9a7b3021d3e4e0cf6408ccb77ad19689ae89586718f100a1a527ce32ddff2e4": {
+    "token": "c9a7b3021d3e4e0cf6408ccb77ad19689ae89586718f100a1a527ce32ddff2e4",
+    "userId": "07a12e6f4f5063826fbd206e965ddd2d",
+    "email": "admin@localhost",
+    "fullName": "Administrator",
+    "roles": [
+      "admin"
+    ],
+    "createdAt": "2026-12-07T19:51:00.808Z",
+    "expiresAt": "2026-12-08T19:51:00.808Z",
+    "epoch": 0,
+    "lastSeenAt": 1796673060808
   }
 }

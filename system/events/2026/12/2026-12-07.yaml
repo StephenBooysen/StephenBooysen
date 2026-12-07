@@ -29,3 +29,364 @@ payload:
     - pick-role-and-teams
   done: 1
   total: 1
+---
+id: evt_bnrikrx665
+type: teammates.teammate_changed
+at: 2026-12-07T19:43:16.692Z
+actor: null
+payload:
+  live:
+    id: product-manager
+    status: task
+    currentTask: Hello
+---
+id: evt_wrztubv7mz
+type: teammates.timesheet_changed
+at: 2026-12-07T19:43:27.847Z
+actor: null
+payload:
+  live:
+    teammateId: product-manager
+    entryId: ts_mxdohcns_72eb3b
+    status: pending
+---
+id: evt_sn9lu9p5rv
+type: teammates.work_changed
+at: 2026-12-07T19:43:27.898Z
+actor: null
+payload:
+  live:
+    teammateId: product-manager
+    workId: wk_mxdoh41y_9b82e9
+    status: completed
+---
+id: evt_1tnlgemnog
+type: task.completed
+at: 2026-12-07T19:43:27.899Z
+actor: null
+payload:
+  teammate: product-manager
+  teammateName: Product Manager
+  workId: wk_mxdoh41y_9b82e9
+  title: Hello
+  status: succeeded
+  hours: 0.1
+  amount: 0.4
+  tokens: 1904
+  apiCost: 0
+  caller:
+    type: user
+    id: admin@localhost
+    name: Administrator
+  delegations: []
+  output: >-
+    Hey! 👋 I'm Product Manager, and I'm here to help you with strategic work.
+
+
+    I'm particularly good at:
+
+    - **Account briefs** – quick one-pagers on target companies (what they do, recent moves,
+    priorities, key contacts, and how to open the conversation)
+
+
+    I'm ready to jump in on whatever you need. What can I help you with today?
+---
+id: evt_16dh9i689e
+type: teammates.teammate_changed
+at: 2026-12-07T19:43:27.934Z
+actor: null
+payload:
+  live:
+    id: product-manager
+    status: available
+    currentTask: Ready for work
+---
+id: evt_mpo778mnif
+type: catalogue.portfolio_added
+at: 2026-12-07T19:52:50.942Z
+actor: admin
+payload:
+  system: product
+  portfolio: Kraal Co
+  summary: added the portfolio Kraal Co
+---
+id: evt_tp1h4n8z2l
+type: catalogue.product_added
+at: 2026-12-07T19:53:12.986Z
+actor: admin
+payload:
+  system: product
+  product: Product Management
+  portfolio: Kraal Co
+  valueStream: null
+  summary: added the product Product Management to Kraal Co
+---
+id: evt_iib9uig5fk
+type: catalogue.product_added
+at: 2026-12-07T19:53:28.678Z
+actor: admin
+payload:
+  system: product
+  product: Design
+  portfolio: Kraal Co
+  valueStream: null
+  summary: added the product Design to Kraal Co
+---
+id: evt_7m7apurqz9
+type: catalogue.product_added
+at: 2026-12-07T19:53:32.701Z
+actor: admin
+payload:
+  system: product
+  product: Build
+  portfolio: Kraal Co
+  valueStream: null
+  summary: added the product Build to Kraal Co
+---
+id: evt_hek15ng0s2
+type: catalogue.product_added
+at: 2026-12-07T19:53:38.807Z
+actor: admin
+payload:
+  system: product
+  product: Deployment
+  portfolio: Kraal Co
+  valueStream: null
+  summary: added the product Deployment to Kraal Co
+---
+id: evt_cyxubhv5az
+type: catalogue.product_added
+at: 2026-12-07T19:53:43.585Z
+actor: admin
+payload:
+  system: product
+  product: Support
+  portfolio: Kraal Co
+  valueStream: null
+  summary: added the product Support to Kraal Co
+---
+id: evt_2ltduihhd0
+type: catalogue.product_added
+at: 2026-12-07T19:53:48.964Z
+actor: admin
+payload:
+  system: product
+  product: Security
+  portfolio: Kraal Co
+  valueStream: null
+  summary: added the product Security to Kraal Co
+---
+id: evt_rjosskgdjp
+type: catalogue.value_stream_added
+at: 2026-12-07T19:54:05.711Z
+actor: admin
+payload:
+  system: product
+  valueStream: Create a Product
+  portfolio: Kraal Co
+  summary: added the value stream Create a Product to Kraal Co
+---
+id: evt_hiw8ac4794
+type: catalogue.product_moved
+at: 2026-12-07T19:54:30.659Z
+actor: admin
+payload:
+  system: product
+  product: Product Management
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: moved the product Product Management to Kraal Co · Create a Product
+---
+id: evt_68sgssszpq
+type: catalogue.epic_added
+at: 2026-12-07T19:55:05.134Z
+actor: admin
+payload:
+  system: product
+  id: EPIC-001
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: added the epic EPIC-001 · Product Management Capability under Kraal Co › Create a Product
+---
+id: evt_oha1gbp5f5
+type: catalogue.epic_added
+at: 2026-12-07T19:55:37.690Z
+actor: admin
+payload:
+  system: product
+  id: EPIC-002
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: added the epic EPIC-002 · Product Design Capability under Kraal Co › Create a Product
+---
+id: evt_z75o8vw3y5
+type: catalogue.epic_added
+at: 2026-12-07T19:56:08.576Z
+actor: admin
+payload:
+  system: product
+  id: EPIC-003
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: added the epic EPIC-003 · Build Capability under Kraal Co › Create a Product
+---
+id: evt_r1ygbav7b0
+type: catalogue.epic_added
+at: 2026-12-07T19:56:49.030Z
+actor: admin
+payload:
+  system: product
+  id: EPIC-004
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: added the epic EPIC-004 · Deployment Capability under Kraal Co › Create a Product
+---
+id: evt_ebnxjdbupc
+type: catalogue.epic_added
+at: 2026-12-07T19:57:11.739Z
+actor: admin
+payload:
+  system: product
+  id: EPIC-005
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: added the epic EPIC-005 · Security Capability under Kraal Co › Create a Product
+---
+id: evt_nvk0bqk7lt
+type: catalogue.epic_added
+at: 2026-12-07T19:57:23.546Z
+actor: admin
+payload:
+  system: product
+  id: EPIC-006
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: added the epic EPIC-006 · Support Capability under Kraal Co › Create a Product
+---
+id: evt_qnvw9nhq6i
+type: catalogue.feature_added
+at: 2026-12-07T20:07:36.329Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-001
+  epic: EPIC-001
+  summary: added the feature FEAT-001 · Portfolio Management under EPIC-001 · Product Management Capability
+---
+id: evt_ryxju2wnmm
+type: catalogue.feature_added
+at: 2026-12-07T20:07:44.234Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-002
+  epic: EPIC-001
+  summary: added the feature FEAT-002 · Roadmaps under EPIC-001 · Product Management Capability
+---
+id: evt_t2km87rhcn
+type: catalogue.feature_added
+at: 2026-12-07T20:07:50.147Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-003
+  epic: EPIC-001
+  summary: added the feature FEAT-003 · Feedback under EPIC-001 · Product Management Capability
+---
+id: evt_c7lhb09ebr
+type: catalogue.feature_added
+at: 2026-12-07T20:07:58.940Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-004
+  epic: EPIC-001
+  summary: added the feature FEAT-004 · Ideas under EPIC-001 · Product Management Capability
+---
+id: evt_z3dtoa4uk0
+type: catalogue.feature_added
+at: 2026-12-07T20:08:08.698Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-005
+  epic: EPIC-001
+  summary: added the feature FEAT-005 · Product under EPIC-001 · Product Management Capability
+---
+id: evt_a32dirf2ur
+type: catalogue.feature_added
+at: 2026-12-07T20:08:21.116Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-006
+  epic: EPIC-001
+  summary: added the feature FEAT-006 · Specification Design under EPIC-001 · Product Management Capability
+---
+id: evt_syvy3n6jyf
+type: catalogue.feature_added
+at: 2026-12-07T20:08:31.291Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-007
+  epic: EPIC-001
+  summary: added the feature FEAT-007 · UX Design under EPIC-001 · Product Management Capability
+---
+id: evt_f1mzmcdkl7
+type: catalogue.feature_added
+at: 2026-12-07T20:08:38.196Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-008
+  epic: EPIC-001
+  summary: added the feature FEAT-008 · UI Design under EPIC-001 · Product Management Capability
+---
+id: evt_jxydqxbqpo
+type: catalogue.feature_added
+at: 2026-12-07T20:08:45.647Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-009
+  epic: EPIC-001
+  summary: added the feature FEAT-009 · Reviewing under EPIC-001 · Product Management Capability
+---
+id: evt_5u9qxe6dfa
+type: catalogue.feature_added
+at: 2026-12-07T20:08:55.496Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-010
+  epic: EPIC-001
+  summary: added the feature FEAT-010 · Handoffs under EPIC-001 · Product Management Capability
+---
+id: evt_xvb6zblrb0
+type: catalogue.theme_added
+at: 2026-12-07T20:33:20.112Z
+actor: admin
+payload:
+  system: product
+  theme: Leverage AI
+  summary: added the strategic theme Leverage AI
+---
+id: evt_0fvsvih6sl
+type: catalogue.theme_added
+at: 2026-12-07T20:33:41.619Z
+actor: admin
+payload:
+  system: product
+  theme: Do no harm
+  summary: added the strategic theme Do no harm
+---
+id: evt_8to1j1nbfg
+type: objective.created
+at: 2026-12-07T20:34:29.212Z
+actor: admin
+payload:
+  objectiveId: OBJ-01
+  horizon: now
+  summary: set the objective OBJ-01 · By the end of 2026 have your first paid for product in Now

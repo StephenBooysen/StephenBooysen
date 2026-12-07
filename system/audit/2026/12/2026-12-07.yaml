@@ -15,3 +15,692 @@ target: admin
 status: 200
 workRole: architect
 teams: []
+---
+id: aud_2gd4qj2i88
+at: 2026-12-07T19:38:47.423Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/events
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_ooghbw7ym5
+at: 2026-12-07T19:38:47.443Z
+actor: admin
+action: access.refused
+target: /v1/events
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_flifb5qnj5
+at: 2026-12-07T19:38:47.447Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/teammates
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_ruwvzl4gc3
+at: 2026-12-07T19:38:47.449Z
+actor: admin
+action: access.refused
+target: /v1/teammates
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_4ioepcx2jl
+at: 2026-12-07T19:38:47.493Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/commons/channels
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_do5zr2239o
+at: 2026-12-07T19:38:47.495Z
+actor: admin
+action: access.refused
+target: /v1/commons/channels
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_jpyp6lqf41
+at: 2026-12-07T19:42:24.359Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/events
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_k20k180fj0
+at: 2026-12-07T19:42:24.361Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/teammates
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_lib9a3tnqx
+at: 2026-12-07T19:42:24.363Z
+actor: admin
+action: access.refused
+target: /v1/events
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_4meqksdii3
+at: 2026-12-07T19:42:24.364Z
+actor: admin
+action: access.refused
+target: /v1/teammates
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_q1504n0t67
+at: 2026-12-07T19:42:24.378Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/commons/channels
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_k9ldgrcofb
+at: 2026-12-07T19:42:24.380Z
+actor: admin
+action: access.refused
+target: /v1/commons/channels
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_m9l4filyrf
+at: 2026-12-07T19:42:26.882Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/events
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_luabcbozb5
+at: 2026-12-07T19:42:26.884Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/teammates
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_qjwv0faiew
+at: 2026-12-07T19:42:26.886Z
+actor: admin
+action: access.refused
+target: /v1/events
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_0euhm8j27i
+at: 2026-12-07T19:42:26.888Z
+actor: admin
+action: access.refused
+target: /v1/teammates
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_rvnu3vfhm9
+at: 2026-12-07T19:42:26.907Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/commons/channels
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_cgop1lwz2i
+at: 2026-12-07T19:42:26.909Z
+actor: admin
+action: access.refused
+target: /v1/commons/channels
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_ocfwx2wvx2
+at: 2026-12-07T19:43:11.079Z
+actor: admin
+action: POST /teammates/api/v1/teammates
+target: /teammates/api/v1/teammates
+status: 201
+---
+id: aud_js8p1uqh43
+at: 2026-12-07T19:43:27.936Z
+actor: admin
+action: POST /teammates/api/v1/teammates/product-manager/tasks
+target: /teammates/api/v1/teammates/product-manager/tasks
+status: 200
+---
+id: aud_ibu4jrfen4
+at: 2026-12-07T19:44:08.991Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/events
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_ppcx3nv3e7
+at: 2026-12-07T19:44:08.994Z
+actor: admin
+action: access.refused
+target: /v1/events
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_fo1b0yp41g
+at: 2026-12-07T19:44:08.997Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/teammates
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_2ixxwkg4nk
+at: 2026-12-07T19:44:09.000Z
+actor: admin
+action: access.refused
+target: /v1/teammates
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_nzj01uec93
+at: 2026-12-07T19:44:09.018Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/commons/channels
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_qx3qpqfkd6
+at: 2026-12-07T19:44:09.019Z
+actor: admin
+action: access.refused
+target: /v1/commons/channels
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_ovjeshzyqx
+at: 2026-12-07T19:44:11.984Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/events
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_szoklpmo0n
+at: 2026-12-07T19:44:11.986Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/teammates
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_m67qspto5g
+at: 2026-12-07T19:44:11.988Z
+actor: admin
+action: access.refused
+target: /v1/events
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_z5rgbnsbfd
+at: 2026-12-07T19:44:11.989Z
+actor: admin
+action: access.refused
+target: /v1/teammates
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_c1621yf5an
+at: 2026-12-07T19:44:12.013Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/commons/channels
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_4qyb91u4bv
+at: 2026-12-07T19:44:12.014Z
+actor: admin
+action: access.refused
+target: /v1/commons/channels
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_zfv51jib0d
+at: 2026-12-07T19:45:59.953Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/events
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_bguho39zyj
+at: 2026-12-07T19:45:59.954Z
+actor: admin
+action: access.refused
+target: /v1/events
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_gam27bk3s2
+at: 2026-12-07T19:45:59.955Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/teammates
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_irr70fs4hw
+at: 2026-12-07T19:45:59.958Z
+actor: admin
+action: access.refused
+target: /v1/teammates
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_mkn0zah9mx
+at: 2026-12-07T19:45:59.970Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/commons/channels
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_qs8cdbnwy1
+at: 2026-12-07T19:45:59.974Z
+actor: admin
+action: access.refused
+target: /v1/commons/channels
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_i5odrxla8o
+at: 2026-12-07T19:50:40.136Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/teammates
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_pieu5y64iy
+at: 2026-12-07T19:50:40.150Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/events
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_hfzjqu2bgm
+at: 2026-12-07T19:50:40.159Z
+actor: admin
+action: access.refused
+target: /v1/teammates
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_vo6sv6r2v2
+at: 2026-12-07T19:50:40.164Z
+actor: admin
+action: access.refused
+target: /v1/events
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_06on7nqwka
+at: 2026-12-07T19:50:40.235Z
+actor: admin
+action: access.refused
+actor_kind: person
+permission: read
+path: /v1/commons/channels
+method: GET
+reason: This needs the read permission, which your roles do not give.
+system: kraal
+---
+id: aud_7cx1m73xsr
+at: 2026-12-07T19:50:40.242Z
+actor: admin
+action: access.refused
+target: /v1/commons/channels
+status: 403
+actor_kind: person
+via: session
+permission: read
+reason: lacks read
+---
+id: aud_b315d40wwd
+at: 2026-12-07T19:52:50.957Z
+actor: admin
+action: POST /product/api/v1/catalogue/portfolios
+target: /product/api/v1/catalogue/portfolios
+status: 201
+---
+id: aud_fgi6rc5zyl
+at: 2026-12-07T19:53:13.013Z
+actor: admin
+action: POST /product/api/v1/catalogue/products
+target: /product/api/v1/catalogue/products
+status: 201
+---
+id: aud_kqw5307aol
+at: 2026-12-07T19:53:28.697Z
+actor: admin
+action: POST /product/api/v1/catalogue/products
+target: /product/api/v1/catalogue/products
+status: 201
+---
+id: aud_bvl1hou7xp
+at: 2026-12-07T19:53:32.725Z
+actor: admin
+action: POST /product/api/v1/catalogue/products
+target: /product/api/v1/catalogue/products
+status: 201
+---
+id: aud_x3mtagyoje
+at: 2026-12-07T19:53:38.828Z
+actor: admin
+action: POST /product/api/v1/catalogue/products
+target: /product/api/v1/catalogue/products
+status: 201
+---
+id: aud_vczqikak9g
+at: 2026-12-07T19:53:43.600Z
+actor: admin
+action: POST /product/api/v1/catalogue/products
+target: /product/api/v1/catalogue/products
+status: 201
+---
+id: aud_oxs8dk64vx
+at: 2026-12-07T19:53:48.974Z
+actor: admin
+action: POST /product/api/v1/catalogue/products
+target: /product/api/v1/catalogue/products
+status: 201
+---
+id: aud_0vwed7xolp
+at: 2026-12-07T19:54:05.735Z
+actor: admin
+action: POST /product/api/v1/catalogue/value-streams
+target: /product/api/v1/catalogue/value-streams
+status: 201
+---
+id: aud_xs3t0alajx
+at: 2026-12-07T19:54:30.682Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Product%20Management
+target: /product/api/v1/catalogue/products/Product%20Management
+status: 200
+---
+id: aud_w7b9yfpnwx
+at: 2026-12-07T19:55:05.144Z
+actor: admin
+action: POST /product/api/v1/catalogue/epics
+target: /product/api/v1/catalogue/epics
+status: 201
+---
+id: aud_03qz8jknja
+at: 2026-12-07T19:55:37.696Z
+actor: admin
+action: POST /product/api/v1/catalogue/epics
+target: /product/api/v1/catalogue/epics
+status: 201
+---
+id: aud_iuka1q7ykl
+at: 2026-12-07T19:56:08.584Z
+actor: admin
+action: POST /product/api/v1/catalogue/epics
+target: /product/api/v1/catalogue/epics
+status: 201
+---
+id: aud_oe3ha9hrx2
+at: 2026-12-07T19:56:49.038Z
+actor: admin
+action: POST /product/api/v1/catalogue/epics
+target: /product/api/v1/catalogue/epics
+status: 201
+---
+id: aud_frhzej1lnk
+at: 2026-12-07T19:57:11.743Z
+actor: admin
+action: POST /product/api/v1/catalogue/epics
+target: /product/api/v1/catalogue/epics
+status: 201
+---
+id: aud_wtp14gd4xr
+at: 2026-12-07T19:57:23.553Z
+actor: admin
+action: POST /product/api/v1/catalogue/epics
+target: /product/api/v1/catalogue/epics
+status: 201
+---
+id: aud_wxwhpvqvir
+at: 2026-12-07T20:07:36.340Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_xgdr81ypmb
+at: 2026-12-07T20:07:44.238Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_09edf6lmpo
+at: 2026-12-07T20:07:50.154Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_znzvecd9hq
+at: 2026-12-07T20:07:58.949Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_1bsxbaagis
+at: 2026-12-07T20:08:08.709Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_y73xapuan4
+at: 2026-12-07T20:08:21.126Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_b62qxovp7e
+at: 2026-12-07T20:08:31.299Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_mbrtb9vy8c
+at: 2026-12-07T20:08:38.204Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_0sn9qb73z6
+at: 2026-12-07T20:08:45.654Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_0eb7rtexwf
+at: 2026-12-07T20:08:55.508Z
+actor: admin
+action: POST /product/api/v1/catalogue/features
+target: /product/api/v1/catalogue/features
+status: 201
+---
+id: aud_dxqcftpiac
+at: 2026-12-07T20:33:20.134Z
+actor: admin
+action: POST /product/api/v1/catalogue/themes
+target: /product/api/v1/catalogue/themes
+status: 201
+---
+id: aud_qap4157o65
+at: 2026-12-07T20:33:41.628Z
+actor: admin
+action: POST /product/api/v1/catalogue/themes
+target: /product/api/v1/catalogue/themes
+status: 201
+---
+id: aud_c0t1wjtf7x
+at: 2026-12-07T20:34:29.210Z
+actor: admin
+action: objective.created
+target: OBJ-01
+system: product
+horizon: now
+---
+id: aud_7et758tkt4
+at: 2026-12-07T20:34:29.228Z
+actor: admin
+action: POST /product/api/v1/objectives
+target: /product/api/v1/objectives
+status: 201
+---
+id: aud_fn79jphgxf
+at: 2026-12-07T20:49:56.241Z
+actor: admin
+action: POST /v1/commons/channels
+target: /v1/commons/channels
+status: 201
+actor_kind: person
+via: session

@@ -10,7 +10,9 @@ roles:
 never_for_teammates:
   - Approver
   - Admin
-people: {}
+people:
+  admin:
+    - Admin
 groups: {}
 security_lead: '[PLACEHOLDER]'
-revision: 1
+revision: 2
