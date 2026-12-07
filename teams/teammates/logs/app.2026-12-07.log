@@ -510,3 +510,24 @@ Require stack:
 2026-12-07T20:51:28.393Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
 Require stack:
 - /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T20:51:58.430Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T20:52:28.394Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T20:52:58.428Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T20:53:28.554Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T20:53:58.465Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T20:54:28.517Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
+2026-12-07T20:54:58.809Z - WARN - stephen-air - [schedule] scheduler beat reported error: Cannot find module '/home/stephen/Code/kraalco-coza/activities/schedule-tick.cjs'
+Require stack:
+- /home/stephen/Code/nooblyjs-core/src/working/providers/workerScript.js
