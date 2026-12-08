@@ -16,6 +16,7 @@ npm install
 
 # Install Stephen Booysen
 cd /workspaces/codespaces-blank/
+git clone git@github.com:StephenBooysen/StephenBooysen.git
 git clone git@github.com:StephenBooysen/kombuisco-coza.git
 git clone git@github.com:StephenBooysen/kraalco-coza.git
 git clone git@github.com:StephenBooysen/speelco-coza.git
