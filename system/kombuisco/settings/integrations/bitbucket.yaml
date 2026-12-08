@@ -1,0 +1,15 @@
+workspace: '[PLACEHOLDER]'
+token_ref: BITBUCKET_API_TOKEN
+write_token_ref: BITBUCKET_WRITE_API_TOKEN
+client_secret_ref: KOMBUISCO_SERVICE_BITBUCKET_SECRET
+scopes:
+  - read
+  - write
+owns:
+  factory:
+    - acceptance_criteria
+    - approvals
+  bitbucket:
+    - pull_request_state
+    - build_status
+revision: 1

@@ -2,7 +2,7 @@
 id: vs_6sal6305nc
 kind: value-stream
 name: Build a Product
-portfolio: Kraal Co
+portfolio: Kombuis Co - Software Factory
 version: 1
 template: 1
 createdAt: 2026-12-08T03:21:41.347Z

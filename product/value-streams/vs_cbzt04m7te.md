@@ -2,7 +2,7 @@
 id: vs_cbzt04m7te
 kind: value-stream
 name: Deploy a Product
-portfolio: Kraal Co
+portfolio: Kombuis Co - Software Factory
 version: 1
 template: 1
 createdAt: 2026-12-08T03:21:53.063Z

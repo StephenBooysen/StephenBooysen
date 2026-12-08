@@ -2,7 +2,7 @@
 id: vs_spd5lqiofa
 kind: value-stream
 name: Monitor a Product
-portfolio: Kraal Co
+portfolio: Kombuis Co - Software Factory
 version: 1
 template: 1
 createdAt: 2026-12-08T03:22:18.419Z

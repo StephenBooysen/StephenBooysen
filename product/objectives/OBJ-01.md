@@ -2,7 +2,7 @@
 id: OBJ-01
 title: By the end of 2026 have your first paid for product
 horizon: now
-portfolio: Kraal Co
+portfolio: Kombuis Co - Software Factory
 themes:
   - Leverage AI
   - Do no harm

@@ -5,48 +5,52 @@ themes:
     description: Ensure whatever you build never does harm
 portfolios:
   - id: pfl_iyaohuslq0
-    name: Kraal Co
+    name: Kombuis Co - Software Factory
     description: Our Software Factory
+    themes:
+      - Leverage AI
+  - id: pfl_2ma8hdkras
+    name: Kraal Co - Cloud as a Service
     themes:
       - Leverage AI
 valueStreams:
   - id: vs_vgzg0z2cud
     name: Create a Product
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
   - id: vs_xueno3bd3y
     name: Design an Product
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
   - id: vs_6sal6305nc
     name: Build a Product
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
   - id: vs_cbzt04m7te
     name: Deploy a Product
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
   - id: vs_spd5lqiofa
     name: Monitor a Product
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
   - id: vs_vpf1q2hj0o
     name: Secure a Product
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
 products:
   - name: Product Management
-    portfolio: Kraal Co
-    valueStream: Create a Product
-  - name: Design
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
     valueStream: Design an Product
+  - name: Design
+    portfolio: Kombuis Co - Software Factory
+    valueStream: Create a Product
   - name: Build
     description: Build a product
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
     valueStream: Build a Product
   - name: Deployment
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
     valueStream: Deploy a Product
   - name: Support
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
     valueStream: Monitor a Product
   - name: Security
-    portfolio: Kraal Co
+    portfolio: Kombuis Co - Software Factory
     valueStream: Secure a Product
 epics:
   - id: EPIC-001

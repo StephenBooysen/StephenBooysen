@@ -2,7 +2,7 @@
 id: vs_vpf1q2hj0o
 kind: value-stream
 name: Secure a Product
-portfolio: Kraal Co
+portfolio: Kombuis Co - Software Factory
 version: 1
 template: 1
 createdAt: 2026-12-08T03:22:27.159Z

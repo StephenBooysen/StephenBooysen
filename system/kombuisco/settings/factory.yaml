@@ -1,0 +1,9 @@
+edition: standard
+instance_name: '[PLACEHOLDER]'
+folder:
+  products: products
+  commons: commons
+  runs: runs
+  events: events
+note: The factory folder is the only store (APP-1). Settings are YAML; every other record is markdown with front matter.
+revision: 1

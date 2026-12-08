@@ -1,0 +1,18 @@
+roles:
+  - Product Owner
+  - Architect
+  - Engineer
+  - Tester
+  - DevOps
+  - Approver
+  - Security Lead
+  - Admin
+never_for_teammates:
+  - Approver
+  - Admin
+people:
+  admin:
+    - Admin
+groups: {}
+security_lead: '[PLACEHOLDER]'
+revision: 1

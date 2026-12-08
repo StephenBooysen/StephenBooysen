@@ -2,7 +2,7 @@
 id: OBJ-02
 title: By February 2027 have 10 Cusomer
 horizon: next
-portfolio: Kraal Co
+portfolio: Kombuis Co - Software Factory
 themes:
   - Leverage AI
 links: []

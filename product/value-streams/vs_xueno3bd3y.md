@@ -2,7 +2,7 @@
 id: vs_xueno3bd3y
 kind: value-stream
 name: Design an Product
-portfolio: Kraal Co
+portfolio: Kombuis Co - Software Factory
 version: 1
 template: 1
 createdAt: 2026-12-08T03:21:28.990Z

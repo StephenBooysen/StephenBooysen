@@ -1,0 +1,15 @@
+edition: standard
+provider: google
+local_sign_in: true
+token_minutes: 15
+refresh_days: 7
+google:
+  allowed_domains: []
+  client_id_ref: GOOGLE_AUTH_CLIENTID
+  client_secret_ref: GOOGLE_AUTH_SECRET
+  redirect_uris: []
+entra:
+  tenant_id_ref: AZURE_AD_TENANT_ID
+  client_id_ref: AZURE_AD_CLIENT_ID
+  client_secret_ref: AZURE_AD_SECRET
+revision: 1

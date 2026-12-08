@@ -288,3 +288,239 @@ actor: admin
 payload:
   personId: admin
   method: dev-login
+---
+id: evt_zbbdzcq73c
+type: teammates.board_changed
+at: 2026-12-08T17:07:41.903Z
+actor: null
+payload:
+  live:
+    change: post_created
+    postId: pst_mxeycvxn_edcc10
+    kind: note
+    state: closed
+---
+id: evt_u4q9swy0fv
+type: board.post_created
+at: 2026-12-08T17:07:41.905Z
+actor: product-manager
+payload:
+  postId: pst_mxeycvxn_edcc10
+  kind: note
+  state: closed
+  topics:
+    - team:placeholder
+    - '#standup'
+  author:
+    kind: agent
+    id: product-manager
+    name: Product Manager
+  preview: |-
+    Stand-up · Tue 8 Dec
+    Done: Hello.
+    Doing: nothing on the board right now.
+    Blocked: nothing.
+  change: post_created
+---
+id: evt_52dk655wfz
+type: drift.sweep_finished
+at: 2026-12-08T17:09:40.082Z
+actor: null
+payload:
+  system: infrastructure
+  checked: 0
+  found: 0
+  summary: 'checked 0 environments for drift: nothing new'
+---
+id: evt_xzxa06kdyu
+type: session.signed_in
+at: 2026-12-08T17:17:11.922Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_pwsu0chy23
+type: session.signed_in
+at: 2026-12-08T18:21:03.632Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_d6uaixh14w
+type: session.signed_in
+at: 2026-12-08T18:31:46.393Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_4h8ml8mx21
+type: session.signed_in
+at: 2026-12-08T19:00:34.299Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_hrbahy70y1
+type: value_stream.updated
+at: 2026-12-08T19:06:07.607Z
+actor: admin
+payload:
+  system: product
+  valueStream: Create a Product
+  id: vs_vgzg0z2cud
+  version: 3
+  summary: updated the value stream Create a Product (version 3)
+---
+id: evt_3ny4dgbgbz
+type: session.signed_in
+at: 2026-12-08T19:12:08.875Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_c5uoj0nr3i
+type: session.signed_in
+at: 2026-12-08T19:22:22.642Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_j9iitg7wnr
+type: session.signed_in
+at: 2026-12-08T19:31:19.417Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_hdwdtuj4qz
+type: session.signed_in
+at: 2026-12-08T19:45:06.835Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_sjmhsuft1t
+type: session.signed_in
+at: 2026-12-08T19:49:20.556Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_lz1i8fie7s
+type: session.signed_in
+at: 2026-12-08T19:49:36.779Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_b7ftjs1gqx
+type: catalogue.product_moved
+at: 2026-12-08T19:49:58.127Z
+actor: admin
+payload:
+  system: product
+  product: Design
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: moved the product Design to Kraal Co · Create a Product
+---
+id: evt_k1uspnp4x9
+type: catalogue.product_moved
+at: 2026-12-08T19:50:05.481Z
+actor: admin
+payload:
+  system: product
+  product: Product Management
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Design an Product
+  summary: moved the product Product Management to Kraal Co · Design an Product
+---
+id: evt_wmequ0c9e0
+type: session.signed_in
+at: 2026-12-08T19:53:20.275Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_mqtytu2g98
+type: session.signed_in
+at: 2026-12-08T19:54:42.031Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_euaf41iqjd
+type: session.signed_in
+at: 2026-12-08T19:55:43.619Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_pvgv8iyt92
+type: catalogue.portfolio_renamed
+at: 2026-12-08T19:58:47.151Z
+actor: admin
+payload:
+  system: product
+  from: Kraal Co
+  portfolio: Kombuis Co - Software Factory
+  summary: renamed the portfolio Kraal Co to Kombuis Co - Software Factory
+---
+id: evt_pnn55vdv00
+type: session.signed_in
+at: 2026-12-08T20:00:09.748Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_ramnwtvyfm
+type: session.signed_in
+at: 2026-12-08T20:01:48.722Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_n7toqn79xx
+type: catalogue.portfolio_added
+at: 2026-12-08T20:02:10.074Z
+actor: admin
+payload:
+  system: product
+  portfolio: Kraal Co - Cloud as a Service
+  summary: added the portfolio Kraal Co - Cloud as a Service
+---
+id: evt_dummrpafkx
+type: catalogue.portfolio_themes_changed
+at: 2026-12-08T20:02:14.984Z
+actor: admin
+payload:
+  system: product
+  portfolio: Kraal Co - Cloud as a Service
+  themes:
+    - Leverage AI
+  summary: linked Kraal Co - Cloud as a Service to Leverage AI
+---
+id: evt_cd2jnh5prq
+type: session.signed_in
+at: 2026-12-08T20:02:32.140Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
