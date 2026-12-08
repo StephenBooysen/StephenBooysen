@@ -19,4 +19,16 @@ cd /workspaces/codespaces-blank/
 git clone git@github.com:StephenBooysen/kombuisco-coza.git
 git clone git@github.com:StephenBooysen/kraalco-coza.git
 git clone git@github.com:StephenBooysen/speelco-coza.git
-git clone git@github.com:StephenBooysen/exclusivity-life.git
+git clone git@github.com:StephenBooysen/leefco-coza.git
+
+cd /workspaces/codespaces-blank/kombuisco-coza
+npm install
+
+cd /workspaces/codespaces-blank//kraalco-coza
+npm install
+
+cd /workspaces/codespaces-blank/speelco-coza
+npm install
+
+cd /workspaces/codespaces-blank/leefco-coza
+npm install
