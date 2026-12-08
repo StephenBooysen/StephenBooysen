@@ -7,9 +7,26 @@ portfolios:
   - id: pfl_iyaohuslq0
     name: Kraal Co
     description: Our Software Factory
+    themes:
+      - Leverage AI
 valueStreams:
   - id: vs_vgzg0z2cud
     name: Create a Product
+    portfolio: Kraal Co
+  - id: vs_xueno3bd3y
+    name: Design an Product
+    portfolio: Kraal Co
+  - id: vs_6sal6305nc
+    name: Build a Product
+    portfolio: Kraal Co
+  - id: vs_cbzt04m7te
+    name: Deploy a Product
+    portfolio: Kraal Co
+  - id: vs_spd5lqiofa
+    name: Monitor a Product
+    portfolio: Kraal Co
+  - id: vs_vpf1q2hj0o
+    name: Secure a Product
     portfolio: Kraal Co
 products:
   - name: Product Management
@@ -17,14 +34,20 @@ products:
     valueStream: Create a Product
   - name: Design
     portfolio: Kraal Co
+    valueStream: Design an Product
   - name: Build
+    description: Build a product
     portfolio: Kraal Co
+    valueStream: Build a Product
   - name: Deployment
     portfolio: Kraal Co
+    valueStream: Deploy a Product
   - name: Support
     portfolio: Kraal Co
+    valueStream: Monitor a Product
   - name: Security
     portfolio: Kraal Co
+    valueStream: Secure a Product
 epics:
   - id: EPIC-001
     kind: epic

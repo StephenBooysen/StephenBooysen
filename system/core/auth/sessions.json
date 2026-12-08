@@ -50,5 +50,18 @@
     "expiresAt": "2026-12-08T19:51:00.808Z",
     "epoch": 0,
     "lastSeenAt": 1796673060808
+  },
+  "8feefe5e922d4fe99545f21571c4555387fb0af89d92e31caacbf80b7b40d590": {
+    "token": "8feefe5e922d4fe99545f21571c4555387fb0af89d92e31caacbf80b7b40d590",
+    "userId": "07a12e6f4f5063826fbd206e965ddd2d",
+    "email": "admin@localhost",
+    "fullName": "Administrator",
+    "roles": [
+      "admin"
+    ],
+    "createdAt": "2026-12-07T20:57:09.237Z",
+    "expiresAt": "2026-12-08T20:57:09.237Z",
+    "epoch": 0,
+    "lastSeenAt": 1796677029237
   }
 }

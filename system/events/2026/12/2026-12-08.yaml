@@ -1,0 +1,282 @@
+---
+id: evt_w5zp5q6pm0
+type: drift.sweep_finished
+at: 2026-12-08T02:55:17.201Z
+actor: null
+payload:
+  system: infrastructure
+  checked: 0
+  found: 0
+  summary: 'checked 0 environments for drift: nothing new'
+---
+id: evt_nwxkfpatuy
+type: catalogue.product_moved
+at: 2026-12-08T03:12:05.523Z
+actor: admin
+payload:
+  system: product
+  product: Build
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: moved the product Build to Kraal Co · Create a Product
+---
+id: evt_8dyzbnlwba
+type: catalogue.portfolio_themes_changed
+at: 2026-12-08T03:12:39.522Z
+actor: admin
+payload:
+  system: product
+  portfolio: Kraal Co
+  themes:
+    - Leverage AI
+    - Do no harm
+  summary: linked Kraal Co to Leverage AI, Do no harm
+---
+id: evt_nat58ceyqv
+type: objective.updated
+at: 2026-12-08T03:14:32.576Z
+actor: admin
+payload:
+  objectiveId: OBJ-01
+  fields:
+    - links
+  summary: changed OBJ-01's links
+---
+id: evt_9jte6mbcut
+type: catalogue.value_stream_added
+at: 2026-12-08T03:21:29.006Z
+actor: admin
+payload:
+  system: product
+  valueStream: Design an Product
+  portfolio: Kraal Co
+  summary: added the value stream Design an Product to Kraal Co
+---
+id: evt_wsrblbn7l5
+type: catalogue.value_stream_added
+at: 2026-12-08T03:21:41.360Z
+actor: admin
+payload:
+  system: product
+  valueStream: Build a Product
+  portfolio: Kraal Co
+  summary: added the value stream Build a Product to Kraal Co
+---
+id: evt_tuybq75b4r
+type: catalogue.value_stream_added
+at: 2026-12-08T03:21:53.078Z
+actor: admin
+payload:
+  system: product
+  valueStream: Deploy a Product
+  portfolio: Kraal Co
+  summary: added the value stream Deploy a Product to Kraal Co
+---
+id: evt_ukdmf8v695
+type: catalogue.value_stream_added
+at: 2026-12-08T03:22:18.434Z
+actor: admin
+payload:
+  system: product
+  valueStream: Monitor a Product
+  portfolio: Kraal Co
+  summary: added the value stream Monitor a Product to Kraal Co
+---
+id: evt_5ttey0abti
+type: catalogue.value_stream_added
+at: 2026-12-08T03:22:27.171Z
+actor: admin
+payload:
+  system: product
+  valueStream: Secure a Product
+  portfolio: Kraal Co
+  summary: added the value stream Secure a Product to Kraal Co
+---
+id: evt_j0cyfsabi9
+type: catalogue.portfolio_themes_changed
+at: 2026-12-08T03:27:51.949Z
+actor: admin
+payload:
+  system: product
+  portfolio: Kraal Co
+  themes:
+    - Leverage AI
+  summary: linked Kraal Co to Leverage AI
+---
+id: evt_op531kn7g7
+type: catalogue.product_described
+at: 2026-12-08T03:30:05.387Z
+actor: admin
+payload:
+  system: product
+  product: Build
+  summary: described the product Build
+---
+id: evt_nf62q0xn6h
+type: objective.updated
+at: 2026-12-08T03:48:05.033Z
+actor: admin
+payload:
+  objectiveId: OBJ-01
+  fields:
+    - keyResults
+  summary: 'added the key result KR-01-1 to OBJ-01: Code Deployed, 0 → 100%'
+---
+id: evt_zxg6ebevz6
+type: objective.key_result_measured
+at: 2026-12-08T03:48:16.268Z
+actor: admin
+payload:
+  objectiveId: OBJ-01
+  keyResult: KR-01-1
+  value: '10'
+  from: typed
+  summary: KR-01-1 of OBJ-01 is 10 (typed)
+---
+id: evt_d6wcyu2ddb
+type: objective.key_result_measured
+at: 2026-12-08T03:48:24.692Z
+actor: admin
+payload:
+  objectiveId: OBJ-01
+  keyResult: KR-01-1
+  value: '50'
+  from: typed
+  summary: KR-01-1 of OBJ-01 is 50 (typed)
+---
+id: evt_2wt7g6nipl
+type: objective.key_result_measured
+at: 2026-12-08T03:48:28.890Z
+actor: admin
+payload:
+  objectiveId: OBJ-01
+  keyResult: KR-01-1
+  value: '100'
+  from: typed
+  summary: KR-01-1 of OBJ-01 is 100 (typed)
+---
+id: evt_pp96vfxd3g
+type: objective.updated
+at: 2026-12-08T03:48:53.810Z
+actor: admin
+payload:
+  objectiveId: OBJ-01
+  fields:
+    - keyResults
+  summary: 'added the key result KR-01-2 to OBJ-01: Rolled out to customers, 0 → 100'
+---
+id: evt_l7nbc1fz52
+type: objective.key_result_measured
+at: 2026-12-08T03:49:09.121Z
+actor: admin
+payload:
+  objectiveId: OBJ-01
+  keyResult: KR-01-2
+  value: '10'
+  from: typed
+  summary: KR-01-2 of OBJ-01 is 10 (typed)
+---
+id: evt_3mz2tsox8c
+type: catalogue.product_moved
+at: 2026-12-08T03:49:39.150Z
+actor: admin
+payload:
+  system: product
+  product: Build
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Build a Product
+  summary: moved the product Build to Kraal Co · Build a Product
+---
+id: evt_9wkpk517v0
+type: catalogue.product_moved
+at: 2026-12-08T03:49:41.303Z
+actor: admin
+payload:
+  system: product
+  product: Product Management
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: null
+  summary: moved the product Product Management to Kraal Co
+---
+id: evt_gxkvsaow5d
+type: catalogue.product_moved
+at: 2026-12-08T03:49:45.060Z
+actor: admin
+payload:
+  system: product
+  product: Deployment
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Deploy a Product
+  summary: moved the product Deployment to Kraal Co · Deploy a Product
+---
+id: evt_hxwn728i40
+type: catalogue.product_moved
+at: 2026-12-08T03:49:48.055Z
+actor: admin
+payload:
+  system: product
+  product: Design
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Design an Product
+  summary: moved the product Design to Kraal Co · Design an Product
+---
+id: evt_c5ou0ayqds
+type: catalogue.product_moved
+at: 2026-12-08T03:49:56.469Z
+actor: admin
+payload:
+  system: product
+  product: Product Management
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Create a Product
+  summary: moved the product Product Management to Kraal Co · Create a Product
+---
+id: evt_rpsthucdj8
+type: catalogue.product_moved
+at: 2026-12-08T03:49:58.231Z
+actor: admin
+payload:
+  system: product
+  product: Security
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Secure a Product
+  summary: moved the product Security to Kraal Co · Secure a Product
+---
+id: evt_a58wqyd0ba
+type: catalogue.product_moved
+at: 2026-12-08T03:50:00.238Z
+actor: admin
+payload:
+  system: product
+  product: Support
+  from: Kraal Co
+  portfolio: Kraal Co
+  valueStream: Monitor a Product
+  summary: moved the product Support to Kraal Co · Monitor a Product
+---
+id: evt_12d9vnozpq
+type: objective.created
+at: 2026-12-08T03:50:54.021Z
+actor: admin
+payload:
+  objectiveId: OBJ-02
+  horizon: next
+  summary: set the objective OBJ-02 · By February 2027 have 10 Cusomer in Next
+---
+id: evt_usqzkap8ga
+type: value_stream.updated
+at: 2026-12-08T03:51:28.373Z
+actor: admin
+payload:
+  system: product
+  valueStream: Create a Product
+  id: vs_vgzg0z2cud
+  version: 2
+  summary: updated the value stream Create a Product (version 2)

@@ -113,3 +113,31 @@
 2026-12-07T19:50:53.095Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
 2026-12-07T19:50:53.095Z - INFO - stephen-air -   Live profile: GET /api/startup
 2026-12-07T19:50:53.095Z - INFO - stephen-air - ==============================================================================
+2026-12-07T20:57:01.324Z - INFO - stephen-air - AI service: claude-code (the claude command on this computer)
+2026-12-07T20:57:01.600Z - INFO - stephen-air - Sign-in method: local
+2026-12-07T20:57:01.686Z - WARN - stephen-air - kraal: KRAAL_TOKEN_SECRET is not set, so factory tokens last until this process stops (development only).
+2026-12-07T20:57:01.705Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so Microsoft Teams is unavailable
+2026-12-07T20:57:01.815Z - INFO - stephen-air - mounted product at /product
+2026-12-07T20:57:01.841Z - INFO - stephen-air - mounted design at /design
+2026-12-07T20:57:02.414Z - ERROR - stephen-air - could not mount nooblyjs-ai-factory at /factory: Cannot find package 'nooblyjs-core' imported from /home/stephen/Code/nooblyjs-apps/nooblyjs-apps-ai-harness/src/core/events.js
+2026-12-07T20:57:02.464Z - INFO - stephen-air - mounted security at /security
+2026-12-07T20:57:02.513Z - INFO - stephen-air - mounted operations at /operations
+2026-12-07T20:57:02.852Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-07T20:57:02.919Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-07T20:57:02.921Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 1.32s
+2026-12-07T20:57:02.936Z - INFO - stephen-air - Kraal is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/StephenBooysen)
+2026-12-07T20:57:03.437Z - INFO - stephen-air - ==============================================================================
+2026-12-07T20:57:03.437Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-07T20:57:03.437Z - INFO - stephen-air - ==============================================================================
+2026-12-07T20:57:03.438Z - INFO - stephen-air -   modules loaded + logger ready                  1.55s
+2026-12-07T20:57:03.438Z - INFO - stephen-air -   core services + sign-in ready                  2.56s
+2026-12-07T20:57:03.438Z - INFO - stephen-air -   port bound                                     3.90s
+2026-12-07T20:57:03.439Z - INFO - stephen-air -   last startup task settled                      3.88s
+2026-12-07T20:57:03.439Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-07T20:57:03.439Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-07T20:57:03.439Z - INFO - stephen-air - + noobly:mount                            ready          2.56s       1.32s
+2026-12-07T20:57:03.439Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-07T20:57:03.439Z - INFO - stephen-air -   Slowest: noobly:mount 1.32s
+2026-12-07T20:57:03.440Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-07T20:57:03.440Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-07T20:57:03.440Z - INFO - stephen-air - ==============================================================================

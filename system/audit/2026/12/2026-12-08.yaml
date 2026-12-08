@@ -1,0 +1,250 @@
+---
+id: aud_gt2amc2p4l
+at: 2026-12-08T03:12:05.552Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Build
+target: /product/api/v1/catalogue/products/Build
+status: 200
+---
+id: aud_gndoeju7mr
+at: 2026-12-08T03:12:39.584Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/portfolios/Kraal%20Co
+target: /product/api/v1/catalogue/portfolios/Kraal%20Co
+status: 200
+---
+id: aud_5p3uqs5uxu
+at: 2026-12-08T03:14:32.572Z
+actor: admin
+action: objective.updated
+target: OBJ-01
+system: product
+fields:
+  - links
+---
+id: aud_lknvty3is9
+at: 2026-12-08T03:14:32.582Z
+actor: admin
+action: PATCH /product/api/v1/objectives/OBJ-01
+target: /product/api/v1/objectives/OBJ-01
+status: 200
+---
+id: aud_qi1hfswbhs
+at: 2026-12-08T03:21:29.031Z
+actor: admin
+action: POST /product/api/v1/catalogue/value-streams
+target: /product/api/v1/catalogue/value-streams
+status: 201
+---
+id: aud_yp9cnmi7u5
+at: 2026-12-08T03:21:41.384Z
+actor: admin
+action: POST /product/api/v1/catalogue/value-streams
+target: /product/api/v1/catalogue/value-streams
+status: 201
+---
+id: aud_riiz9t7hvb
+at: 2026-12-08T03:21:53.100Z
+actor: admin
+action: POST /product/api/v1/catalogue/value-streams
+target: /product/api/v1/catalogue/value-streams
+status: 201
+---
+id: aud_ds0ui8w2dd
+at: 2026-12-08T03:22:18.457Z
+actor: admin
+action: POST /product/api/v1/catalogue/value-streams
+target: /product/api/v1/catalogue/value-streams
+status: 201
+---
+id: aud_bezt6g1ds0
+at: 2026-12-08T03:22:27.195Z
+actor: admin
+action: POST /product/api/v1/catalogue/value-streams
+target: /product/api/v1/catalogue/value-streams
+status: 201
+---
+id: aud_xqgum8ii1b
+at: 2026-12-08T03:27:51.959Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/portfolios/Kraal%20Co
+target: /product/api/v1/catalogue/portfolios/Kraal%20Co
+status: 200
+---
+id: aud_ufu3ipa1pw
+at: 2026-12-08T03:30:05.411Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Build
+target: /product/api/v1/catalogue/products/Build
+status: 200
+---
+id: aud_0zc6a1qtwg
+at: 2026-12-08T03:48:05.028Z
+actor: admin
+action: objective.key_result_added
+target: OBJ-01
+system: product
+keyResult: KR-01-1
+source: typed
+---
+id: aud_ukjy2jyrfu
+at: 2026-12-08T03:48:05.052Z
+actor: admin
+action: POST /product/api/v1/objectives/OBJ-01/key-results
+target: /product/api/v1/objectives/OBJ-01/key-results
+status: 201
+---
+id: aud_ujvydvfmj9
+at: 2026-12-08T03:48:16.266Z
+actor: admin
+action: objective.key_result_measured
+target: OBJ-01
+system: product
+keyResult: KR-01-1
+value: '10'
+from: typed
+---
+id: aud_k9clj1v96f
+at: 2026-12-08T03:48:16.282Z
+actor: admin
+action: POST /product/api/v1/objectives/OBJ-01/key-results/KR-01-1/readings
+target: /product/api/v1/objectives/OBJ-01/key-results/KR-01-1/readings
+status: 200
+---
+id: aud_y3z7cy582h
+at: 2026-12-08T03:48:24.690Z
+actor: admin
+action: objective.key_result_measured
+target: OBJ-01
+system: product
+keyResult: KR-01-1
+value: '50'
+from: typed
+---
+id: aud_nq6zwl0bvs
+at: 2026-12-08T03:48:24.706Z
+actor: admin
+action: POST /product/api/v1/objectives/OBJ-01/key-results/KR-01-1/readings
+target: /product/api/v1/objectives/OBJ-01/key-results/KR-01-1/readings
+status: 200
+---
+id: aud_hvwa3f58nf
+at: 2026-12-08T03:48:28.888Z
+actor: admin
+action: objective.key_result_measured
+target: OBJ-01
+system: product
+keyResult: KR-01-1
+value: '100'
+from: typed
+---
+id: aud_v0hyj81ov8
+at: 2026-12-08T03:48:28.900Z
+actor: admin
+action: POST /product/api/v1/objectives/OBJ-01/key-results/KR-01-1/readings
+target: /product/api/v1/objectives/OBJ-01/key-results/KR-01-1/readings
+status: 200
+---
+id: aud_ejg49u3tck
+at: 2026-12-08T03:48:53.808Z
+actor: admin
+action: objective.key_result_added
+target: OBJ-01
+system: product
+keyResult: KR-01-2
+source: typed
+---
+id: aud_fx9f0j7ffe
+at: 2026-12-08T03:48:53.820Z
+actor: admin
+action: POST /product/api/v1/objectives/OBJ-01/key-results
+target: /product/api/v1/objectives/OBJ-01/key-results
+status: 201
+---
+id: aud_589qth1hsx
+at: 2026-12-08T03:49:09.120Z
+actor: admin
+action: objective.key_result_measured
+target: OBJ-01
+system: product
+keyResult: KR-01-2
+value: '10'
+from: typed
+---
+id: aud_t67szw5etn
+at: 2026-12-08T03:49:09.126Z
+actor: admin
+action: POST /product/api/v1/objectives/OBJ-01/key-results/KR-01-2/readings
+target: /product/api/v1/objectives/OBJ-01/key-results/KR-01-2/readings
+status: 200
+---
+id: aud_if68whyzxs
+at: 2026-12-08T03:49:39.182Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Build
+target: /product/api/v1/catalogue/products/Build
+status: 200
+---
+id: aud_muxjebi1hy
+at: 2026-12-08T03:49:41.314Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Product%20Management
+target: /product/api/v1/catalogue/products/Product%20Management
+status: 200
+---
+id: aud_duoeuo4d9w
+at: 2026-12-08T03:49:45.077Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Deployment
+target: /product/api/v1/catalogue/products/Deployment
+status: 200
+---
+id: aud_ohpvs25njw
+at: 2026-12-08T03:49:48.067Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Design
+target: /product/api/v1/catalogue/products/Design
+status: 200
+---
+id: aud_nlv1aedpef
+at: 2026-12-08T03:49:56.514Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Product%20Management
+target: /product/api/v1/catalogue/products/Product%20Management
+status: 200
+---
+id: aud_asxhe8xfal
+at: 2026-12-08T03:49:58.263Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Security
+target: /product/api/v1/catalogue/products/Security
+status: 200
+---
+id: aud_iczbt4gdhc
+at: 2026-12-08T03:50:00.251Z
+actor: admin
+action: PATCH /product/api/v1/catalogue/products/Support
+target: /product/api/v1/catalogue/products/Support
+status: 200
+---
+id: aud_q2hiz27v8h
+at: 2026-12-08T03:50:54.018Z
+actor: admin
+action: objective.created
+target: OBJ-02
+system: product
+horizon: next
+---
+id: aud_xkm0pbbecd
+at: 2026-12-08T03:50:54.035Z
+actor: admin
+action: POST /product/api/v1/objectives
+target: /product/api/v1/objectives
+status: 201
+---
+id: aud_uwh4dcd8bd
+at: 2026-12-08T03:51:28.400Z
+actor: admin
+action: PUT /product/api/v1/value-streams/vs_vgzg0z2cud
+target: /product/api/v1/value-streams/vs_vgzg0z2cud
+status: 200
