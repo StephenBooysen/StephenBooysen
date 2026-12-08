@@ -280,3 +280,11 @@ payload:
   id: vs_vgzg0z2cud
   version: 2
   summary: updated the value stream Create a Product (version 2)
+---
+id: evt_c6x3pshoc4
+type: session.signed_in
+at: 2026-12-08T05:32:37.836Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login

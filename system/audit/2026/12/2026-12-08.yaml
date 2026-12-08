@@ -248,3 +248,11 @@ actor: admin
 action: PUT /product/api/v1/value-streams/vs_vgzg0z2cud
 target: /product/api/v1/value-streams/vs_vgzg0z2cud
 status: 200
+---
+id: aud_8drj2sdiez
+at: 2026-12-08T05:32:37.840Z
+actor: admin
+action: session.signed_in
+target: admin
+status: 302
+method: dev-login

@@ -1,0 +1,30 @@
+2026-12-08T05:31:38.575Z - INFO - codespaces-440363 - made the folders /workspaces/codespaces-blank/StephenBooysen was missing: build
+2026-12-08T05:31:38.946Z - INFO - codespaces-440363 - Sign-in method: local (+ development person picker)
+2026-12-08T05:31:39.008Z - WARN - codespaces-440363 - kraal: KRAAL_TOKEN_SECRET is not set, so factory tokens last until this process stops (development only).
+2026-12-08T05:31:39.023Z - INFO - codespaces-440363 - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so Microsoft Teams is unavailable
+2026-12-08T05:31:39.124Z - INFO - codespaces-440363 - mounted product at /product
+2026-12-08T05:31:39.137Z - INFO - codespaces-440363 - mounted design at /design
+2026-12-08T05:31:39.165Z - ERROR - codespaces-440363 - could not mount nooblyjs-ai-factory at /factory: Cannot find package 'nooblyjs-core' imported from /workspaces/codespaces-blank/nooblyjs-apps/nooblyjs-apps-ai-harness/src/config/defaults.js
+2026-12-08T05:31:39.196Z - INFO - codespaces-440363 - mounted security at /security
+2026-12-08T05:31:39.228Z - INFO - codespaces-440363 - mounted operations at /operations
+2026-12-08T05:31:39.354Z - INFO - codespaces-440363 - mounted teammates at /teammates
+2026-12-08T05:31:39.390Z - INFO - codespaces-440363 - mounted infrastructure at /infrastructure
+2026-12-08T05:31:39.391Z - INFO - codespaces-440363 - [Startup] ✓ noobly:mount ready in 444ms
+2026-12-08T05:31:39.399Z - INFO - codespaces-440363 - Kraal is listening on http://127.0.0.1:11001 (data: /workspaces/codespaces-blank/StephenBooysen)
+2026-12-08T05:31:39.399Z - INFO - codespaces-440363 - Development sign-in is on: /login shows the person picker.
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 - ==============================================================================
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 -   STARTUP PROFILE
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 - ==============================================================================
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 -   modules loaded + logger ready                  1.35s
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 -   core services + sign-in ready                  1.72s
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 -   port bound                                     2.17s
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 -   last startup task settled                      2.17s
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 - ------------------------------------------------------------------------------
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 -   TASK                                    STATE        STARTED    DURATION
+2026-12-08T05:31:39.900Z - INFO - codespaces-440363 - + noobly:mount                            ready          1.72s       444ms
+2026-12-08T05:31:39.901Z - INFO - codespaces-440363 - ------------------------------------------------------------------------------
+2026-12-08T05:31:39.901Z - INFO - codespaces-440363 -   Slowest: noobly:mount 444ms
+2026-12-08T05:31:39.901Z - INFO - codespaces-440363 -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-08T05:31:39.901Z - INFO - codespaces-440363 -   Live profile: GET /api/startup
+2026-12-08T05:31:39.901Z - INFO - codespaces-440363 - ==============================================================================
+2026-12-08T06:34:29.933Z - WARN - codespaces-440363 - status() of home left out: took longer than 1 s
