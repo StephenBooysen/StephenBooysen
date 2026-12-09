@@ -524,3 +524,56 @@ actor: admin
 payload:
   personId: admin
   method: dev-login
+---
+id: evt_frdprifi4y
+type: session.signed_in
+at: 2026-12-08T20:05:18.653Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_1h7b2dmou4
+type: session.signed_in
+at: 2026-12-08T20:07:10.752Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_al39v1kgoo
+type: catalogue.epic_added
+at: 2026-12-08T20:07:24.495Z
+actor: admin
+payload:
+  system: product
+  id: EPIC-007
+  portfolio: Kombuis Co - Software Factory
+  valueStream: null
+  summary: added the epic EPIC-007 · My Epic under Kombuis Co - Software Factory
+---
+id: evt_ptsqmxkqqu
+type: catalogue.feature_added
+at: 2026-12-08T20:07:55.387Z
+actor: admin
+payload:
+  system: product
+  id: FEAT-011
+  epic: EPIC-007
+  summary: added the feature FEAT-011 · My Feature under EPIC-007 · My Epic
+---
+id: evt_odhys1c34b
+type: session.signed_in
+at: 2026-12-08T20:09:12.501Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_nlgh11c6y9
+type: session.signed_in
+at: 2026-12-08T20:14:19.476Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login

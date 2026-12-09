@@ -83,6 +83,10 @@ epics:
     name: Support Capability
     portfolio: Kraal Co
     valueStream: Create a Product
+  - id: EPIC-007
+    kind: epic
+    name: My Epic
+    portfolio: Kombuis Co - Software Factory
 features:
   - id: FEAT-001
     name: Portfolio Management
@@ -114,3 +118,6 @@ features:
   - id: FEAT-010
     name: Handoffs
     epic: EPIC-001
+  - id: FEAT-011
+    name: My Feature
+    epic: EPIC-007

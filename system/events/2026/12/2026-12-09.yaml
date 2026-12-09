@@ -1,0 +1,18 @@
+---
+id: evt_8hnxkpohpm
+type: session.signed_in
+at: 2026-12-09T04:45:49.293Z
+actor: admin
+payload:
+  personId: admin
+  method: dev-login
+---
+id: evt_bm155pmxay
+type: drift.sweep_finished
+at: 2026-12-09T04:46:30.961Z
+actor: null
+payload:
+  system: infrastructure
+  checked: 0
+  found: 0
+  summary: 'checked 0 environments for drift: nothing new'

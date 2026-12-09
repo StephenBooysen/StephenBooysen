@@ -1,0 +1,31 @@
+2026-12-09T04:45:29.516Z - INFO - stephen-air - Sign-in method: local (+ development person picker)
+2026-12-09T04:45:29.621Z - WARN - stephen-air - kombuisco: KOMBUISCO_TOKEN_SECRET is not set, so factory tokens last until this process stops (development only).
+2026-12-09T04:45:29.638Z - INFO - stephen-air - Teams bot: no bot registered (TEAMS_BOT_APP_ID), so Microsoft Teams is unavailable
+2026-12-09T04:45:29.924Z - INFO - stephen-air - product: restored its missing default files (portfolios.yaml, products.yaml, themes.yaml)
+2026-12-09T04:45:29.925Z - INFO - stephen-air - mounted product at /product
+2026-12-09T04:45:29.962Z - INFO - stephen-air - mounted design at /design
+2026-12-09T04:45:30.468Z - INFO - stephen-air - mounted factory at /factory
+2026-12-09T04:45:30.508Z - INFO - stephen-air - mounted security at /security
+2026-12-09T04:45:30.555Z - INFO - stephen-air - mounted operations at /operations
+2026-12-09T04:45:30.899Z - INFO - stephen-air - mounted teammates at /teammates
+2026-12-09T04:45:30.960Z - INFO - stephen-air - mounted infrastructure at /infrastructure
+2026-12-09T04:45:31.837Z - INFO - stephen-air - kombuisco: imported the Product catalogue into the portfolio layer (K09): 2 portfolios, 2 themes, 6 value streams, 6 products, 0 portfolio epics, 2 goals
+2026-12-09T04:45:31.862Z - INFO - stephen-air - shell.yaml: 5 app pages are on no studio's sidebar (/home/overview, /home/lifecycle, /home/teams, /product/strategy, /factory/campaigns); they open from links
+2026-12-09T04:45:31.864Z - INFO - stephen-air - [Startup] ✓ noobly:mount ready in 2.35s
+2026-12-09T04:45:31.879Z - INFO - stephen-air - Kombuis is listening on http://127.0.0.1:11001 (data: /home/stephen/Code/StephenBooysen)
+2026-12-09T04:45:31.879Z - INFO - stephen-air - Development sign-in is on: /login shows the person picker.
+2026-12-09T04:45:32.381Z - INFO - stephen-air - ==============================================================================
+2026-12-09T04:45:32.382Z - INFO - stephen-air -   STARTUP PROFILE
+2026-12-09T04:45:32.382Z - INFO - stephen-air - ==============================================================================
+2026-12-09T04:45:32.383Z - INFO - stephen-air -   modules loaded + logger ready                  2.12s
+2026-12-09T04:45:32.383Z - INFO - stephen-air -   core services + sign-in ready                  2.56s
+2026-12-09T04:45:32.383Z - INFO - stephen-air -   port bound                                     4.92s
+2026-12-09T04:45:32.384Z - INFO - stephen-air -   last startup task settled                      4.90s
+2026-12-09T04:45:32.384Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-09T04:45:32.384Z - INFO - stephen-air -   TASK                                    STATE        STARTED    DURATION
+2026-12-09T04:45:32.385Z - INFO - stephen-air - + noobly:mount                            ready          2.56s       2.35s
+2026-12-09T04:45:32.385Z - INFO - stephen-air - ------------------------------------------------------------------------------
+2026-12-09T04:45:32.386Z - INFO - stephen-air -   Slowest: noobly:mount 2.35s
+2026-12-09T04:45:32.386Z - INFO - stephen-air -   Tasks run concurrently — durations overlap and do NOT sum to total startup time.
+2026-12-09T04:45:32.386Z - INFO - stephen-air -   Live profile: GET /api/startup
+2026-12-09T04:45:32.386Z - INFO - stephen-air - ==============================================================================
