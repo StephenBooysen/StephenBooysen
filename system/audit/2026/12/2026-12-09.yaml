@@ -6,3 +6,11 @@ action: session.signed_in
 target: admin
 status: 302
 method: dev-login
+---
+id: aud_fvfay758yt
+at: 2026-12-09T18:41:39.786Z
+actor: admin
+action: session.signed_in
+target: admin
+status: 302
+method: dev-login

@@ -1,15 +1,1 @@
-{
-  "4aef2d14326ae6aeb806446edbe7e7342a15aaff6d3a206dfa65a5dd56b393c6": {
-    "token": "4aef2d14326ae6aeb806446edbe7e7342a15aaff6d3a206dfa65a5dd56b393c6",
-    "userId": "07a12e6f4f5063826fbd206e965ddd2d",
-    "email": "admin@localhost",
-    "fullName": "Administrator",
-    "roles": [
-      "admin"
-    ],
-    "createdAt": "2026-12-08T17:09:53.785Z",
-    "expiresAt": "2026-12-09T17:09:53.785Z",
-    "epoch": 0,
-    "lastSeenAt": 1796749793785
-  }
-}
+{}
